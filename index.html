@@ -80,7 +80,7 @@ body.showroom.gfull #tl, body.showroom.gfull #tr, body.showroom.gfull #prompt, b
 .modal.gfull .gnav:hover { background: #ffb01f; color: #1a1206; }
 .modal.gfull .gnav.prev { left: 14px; } .modal.gfull .gnav.next { right: 14px; }
 .modal.gfull .gcount { display: block; position: fixed; left: 50%; transform: translateX(-50%); bottom: 186px; font-family: var(--f-display); font-size: 13px; letter-spacing: 0.14em; color: #e9d7b6; background: rgba(12,11,18,0.7); padding: 3px 12px; border-radius: 999px; }
-</style><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#0b0d12"><meta name="description" content="Reta 43: jogo de arrancada com carros brasileiros, no navegador. Prepare o carro na oficina e corra com os amigos."><script>window.R43_SITE="125"</script></head><body><title>Reta 43</title>
+</style><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#0b0d12"><meta name="description" content="Reta 43: jogo de arrancada com carros brasileiros, no navegador. Prepare o carro na oficina e corra com os amigos."><script>window.R43_SITE="126"</script></head><body><title>Reta 43</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -823,6 +823,31 @@ body.naConta #ov { z-index: 7; }
 .cform input:focus-visible { outline: 2px solid var(--amber); outline-offset: 1px; }
 .cmsg { min-height: 1.4em; font-size: 14px; margin: 0; color: #ffb454; }
 .cmsg.bom { color: #5fd68a; }
+
+/* v126: eventos ao vivo, a Lista, desafio da semana e suspensão a ar */
+#dkAr { display: none; } body.temAr #dkAr { display: block; }
+#arPan { display: none; position: absolute; right: 54px; bottom: 0; width: 236px; padding: 10px 12px 11px; background: rgba(14,16,22,.95); border: 1px solid rgba(255,255,255,.16); border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.5); color: #fff; pointer-events: auto; user-select: none; -webkit-user-select: none; touch-action: none; }
+body.temAr #arPan.open { display: block; }
+#arPan header { display: flex; justify-content: space-between; align-items: center; font-size: 13px; margin-bottom: 8px; } #arPan header button { width: 26px; height: 26px; font-size: 18px; line-height: 1; background: none; border: 0; color: #9fb3c8; cursor: pointer; }
+#arPan .arq { display: grid; grid-template-columns: 1fr 1.2fr 1fr; gap: 8px; } #arPan .arc { display: flex; flex-direction: column; align-items: center; gap: 5px; } #arPan .arc span { font-size: 10.5px; color: #9fb3c8; white-space: nowrap; } #arPan .arc.g { justify-content: space-between; } #arPan .arc em { font-style: normal; font-weight: 800; font-size: 13px; }
+#arPan .arc button { width: 100%; height: 38px; border-radius: 9px; border: 1px solid rgba(255,255,255,.16); background: #232833; color: #fff; font-size: 15px; cursor: pointer; } #arPan .arc.g button { height: 50px; } #arPan button:active { background: linear-gradient(180deg, #ff8a2a, #ff5a1f); }
+#arPan .arb { width: 18px; height: 54px; border-radius: 9px; background: #0a0c11; border: 1px solid #333a48; display: flex; align-items: flex-end; overflow: hidden; } #arPan .arb i { display: block; width: 100%; background: linear-gradient(180deg, #7fd4ff, #1f7fe0); }
+#arPan .arp { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px; } #arPan .arp button { height: 32px; border-radius: 8px; border: 1px solid rgba(255,255,255,.14); background: #1a1e27; color: #fff; font: 700 12px/1 inherit; cursor: pointer; } #arPan small { display: block; margin-top: 8px; font-size: 11px; color: #9fb3c8; min-height: 14px; }
+#vivo { position: fixed; z-index: 6; right: max(12px, env(safe-area-inset-right)); top: max(14px, env(safe-area-inset-top)); width: min(310px, calc(100vw - 90px)); padding: 12px 14px 13px; border-radius: 14px; background: rgba(13,15,21,.94); border: 1px solid rgba(255,255,255,.14); border-right: 4px solid #ff5a1f; color: #fff; box-shadow: 0 14px 40px rgba(0,0,0,.5); display: none; } #vivo.on { display: block; animation: vivoEntra .35s cubic-bezier(.2,.9,.3,1.1); }
+@keyframes vivoEntra { from { transform: translateX(30px); opacity: 0; } } @media (prefers-reduced-motion: reduce) { #vivo.on { animation: none; } }
+#vivo .vt { display: flex; align-items: center; gap: 8px; } #vivo .vt i { white-space: nowrap; font: 800 10px/1 inherit; letter-spacing: .06em; background: #e0301e; padding: 4px 6px; border-radius: 5px; } #vivo .vt b { font-size: 15.5px; line-height: 1.2; } #vivo p { margin: 7px 0 8px; font-size: 13px; line-height: 1.4; color: #cdd6e0; }
+#vivo .vf { display: flex; justify-content: space-between; font-weight: 800; font-size: 14px; } #vivo .vp { color: #ffd21a; } #vivo .vc { color: #9fb3c8; font-variant-numeric: tabular-nums; } #vivo .vb { display: flex; gap: 8px; margin-top: 10px; } #vivo .vb .btn { flex: 1; padding: 8px 6px; font-size: 12.5px; }
+@media (max-height: 640px) { #vivo { width: 280px; padding: 9px 11px 10px; } #vivo p { margin: 5px 0 6px; font-size: 12px; line-height: 1.32; } #vivo .vt b { font-size: 14px; } #vivo .vb { margin-top: 7px; } #vivo .vb .btn { padding: 6px 4px; font-size: 11.5px; } }
+body.mapOn #vivo { right: 222px; }
+@media (max-height: 480px) { #dock { top: 8px; } #tr, #vivo { right: 62px; } body.mapOn #vivo { right: 212px; } #arPan { position: fixed; right: 66px; top: 6px; bottom: auto; width: 214px; padding: 7px 10px 8px; } #arPan header { margin-bottom: 4px; } #arPan .arc button { height: 34px; } #arPan .arc.g button { height: 42px; } #arPan .arp { margin-top: 6px; } #arPan .arp button { height: 30px; } #arPan small { margin-top: 5px; } }
+.lista .lb .btn { white-space: normal; text-align: center; }
+body:has(#ov:not([hidden])) #vivo { display: none; }
+.lista { margin-top: 16px; } .lista .lt { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; } .lista .lt b { font: 900 30px/1 var(--f-display); letter-spacing: -.01em; } .lista .lt span { color: #ffd21a; font-weight: 700; font-size: 14px; }
+.lista .lg { display: grid; gap: 3px; } .lista .lr { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; grid-template-areas: "n b e" "n s e"; align-items: center; column-gap: 10px; padding: 6px 12px 6px 6px; background: rgba(255,255,255,.045); border-radius: 8px; } .lista .lr i { grid-area: n; font: 900 24px/1 var(--f-display); text-align: center; color: #8d9fb1; } .lista .lr b { grid-area: b; font-size: 14px; } .lista .lr span { grid-area: s; font-size: 12px; color: #9fb3c8; } .lista .lr em { grid-area: e; font-style: normal; font-weight: 700; font-size: 12.5px; color: #9fb3c8; }
+.lista .lr.p1 i { color: #ffd21a; } .lista .lr.p2 i { color: #d5dbe2; } .lista .lr.p3 i { color: #e0924a; } .lista .lr.eu { background: linear-gradient(90deg, rgba(255,106,31,.34), rgba(255,106,31,.1)); } .lista .lr.eu i { color: #fff; } .lista .lr.alvo { outline: 1px solid #ffd21a; } .lista .lr.alvo em { color: #ffd21a; } .lista .lx { margin: 8px 0 2px; font-size: 12px; color: #8d9fb1; }
+.lb { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 6px; }
+.semana { padding: 14px 16px; border-radius: 12px; background: linear-gradient(135deg, #17324f, #14202f 70%); } .semana .st i { display: block; font: 800 11px/1 inherit; color: #8fd0ff; } .semana .st b { display: block; font: 900 27px/1.1 var(--f-display); margin: 5px 0 3px; } .semana .st span { font-size: 13px; color: #c3d0dd; } .semana .note.sim { color: #6fe09a; } .semana .note.nao { color: #ffb37a; }
+.semana .sm { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0 6px; } .semana .md { padding: 8px 10px; border-radius: 9px; background: rgba(0,0,0,.28); border-top: 3px solid #888; opacity: .82; } .semana .md b { display: block; font-size: 17px; font-variant-numeric: tabular-nums; } .semana .md span { font-size: 11.5px; color: #b9c6d3; } .semana .md.ouro { border-color: #ffd21a; } .semana .md.prata { border-color: #cfd6dd; } .semana .md.bronze { border-color: #d98845; } .semana .md.ok { opacity: 1; background: rgba(255,255,255,.12); }
 </style>
 
 <script>document.body.classList.add('pre');
@@ -848,6 +873,13 @@ addEventListener('unhandledrejection', function (e) { window.__showErr('promise:
   <button id="dkCar" type="button" title="Meus carros: escolha um para aparecer do seu lado"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 30l3.2-9.2A4 4 0 0 1 16 18h16a4 4 0 0 1 3.8 2.8L39 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><rect x="6" y="29" width="36" height="9" rx="3" fill="currentColor"/><circle cx="14" cy="38" r="4.2" fill="#10151c" stroke="currentColor" stroke-width="2.4"/><circle cx="34" cy="38" r="4.2" fill="#10151c" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 21.5h17l1.8 6h-20.6z" fill="#7fd0ff" opacity=".85"/></svg></button>
   <button id="dkTp" type="button" title="Teleporte: cidades e lugares"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5c-7.2 0-13 5.6-13 12.6C11 27 24 43 24 43s13-16 13-25.4C37 10.6 31.2 5 24 5z" fill="currentColor"/><circle cx="24" cy="17.5" r="5" fill="#10151c"/></svg></button>
   <button id="dkEng" type="button" title="Ligar / desligar o motor"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12.5a15 15 0 1 0 14 0" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/><path d="M24 6v17" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg></button>
+  <button id="dkAr" type="button" title="Suspensão a ar"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l8 9H16zM24 44l8-9H16z" fill="currentColor"/><path d="M15 18h18M15 24h18M15 30h18" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></button>
+  <div id="arPan"><header><b>Suspensão a ar</b><button type="button" data-a="x" aria-label="Fechar">×</button></header>
+    <div class="arq"><div class="arc"><button type="button" data-a="f,1" aria-label="Levantar a frente">▲</button><div class="arb" id="arF"><i></i></div><button type="button" data-a="f,-1" aria-label="Abaixar a frente">▼</button><span>Frente</span></div>
+      <div class="arc g"><button type="button" data-a="t,1" aria-label="Levantar tudo">▲</button><em>Tudo</em><button type="button" data-a="t,-1" aria-label="Abaixar tudo">▼</button><span>Quatro rodas</span></div>
+      <div class="arc"><button type="button" data-a="r,1" aria-label="Levantar a traseira">▲</button><div class="arb" id="arR"><i></i></div><button type="button" data-a="r,-1" aria-label="Abaixar a traseira">▼</button><span>Traseira</span></div></div>
+    <div class="arp"><button type="button" data-a="p,0,0">No chão</button><button type="button" data-a="p,0.36,0.36">Rodar</button><button type="button" data-a="p,1,1">No alto</button><button type="button" data-a="p,0,0.75">Empinado</button></div>
+    <small id="arT"></small></div>
   <div id="dkMenu" class="dkmenu"></div>
 </div>
 <div id="ft" class="hud" title="Clique na tela (ou U) para trocar a tela · I abre a injeção">
@@ -913,7 +945,7 @@ addEventListener('unhandledrejection', function (e) { window.__showErr('promise:
     <p>Arrancada com clássicos brasileiros. Saia do box, pare no retângulo verde ou azul, segure o 2-step e solte no verde. O dinheiro das passadas vira peça na oficina.</p>
     <button class="btn pri" id="enter">Entrar no autódromo</button>
     <div><button class="lnk" id="contaBt" type="button">Entrar na minha conta</button></div>
-    <div class="ver" id="verTag">Versão 125 · se aparecer número menor, aperte F5</div>
+    <div class="ver" id="verTag">Versão 126 · se aparecer número menor, aperte F5</div>
     <div class="load" id="loadMsg"><span id="loadTxt">Carregando os modelos 3D…</span><i><b id="loadBar"></b></i></div>
     <div class="err" id="startErr" hidden></div>
     <details class="cred"><summary>Créditos dos modelos 3D</summary><p id="credList"></p></details>
@@ -2149,8 +2181,8 @@ const FX = (() => {
 function r43img(u) { return (typeof window !== 'undefined' && window.R43_IMG && window.R43_IMG[u]) || u; }
 const MODELS = (() => {
   const T = THREE;
-  const URLS = {"gtr": "m/gtr.json", "m3": "m/m3.json", "golf7": "m/golf7.json", "audi": "m/audi.json", "a3": "m/a3.json", "a3l": "m/a3l.json", "golgti": "m/golgti.json", "civic8": "m/civic8.json", "camaro6": "m/camaro6.json", "marea": "m/marea.json", "corvette": "m/corvette.json", "m4": "m/m4.json", "e2_b16": "m/e2_b16.json", "e2_lstt": "m/e2_lstt.json", "e2_sbcsc": "m/e2_sbcsc.json", "e2_v454": "m/e2_v454.json", "e2_air": "m/e2_air.json", "golbola": "m/golgti.json", "gol4": "m/gol4.json", "w_audi": "m/w_audi.json", "w_m3": "m/w_m3.json", "w_golf7": "m/w_golf7.json", "bancada": "m/bancada.json", "banco": "m/banco.json", "caixa": "m/caixa.json", "camaro": "m/camaro.json", "carrinho": "m/carrinho.json", "cavalete": "m/cavalete.json", "charger": "m/charger.json", "chevette": "m/chevette.json", "civic": "m/civic.json", "compressor": "m/compressor.json", "cones": "m/cones.json", "dart": "m/dart.json", "e30": "m/e30.json", "escort": "m/escort.json", "fusca": "m/fusca.json", "gaveteiro": "m/gaveteiro.json", "gol": "m/gol.json", "golf": "m/golf.json", "i4": "m/i4.json", "kadett": "m/kadett.json", "macaco": "m/macaco.json", "monza": "m/monza.json", "opala": "m/opala.json", "caravan": "m/caravan.json", "passat": "m/passat.json", "pine": "m/pine.json", "pine2": "m/pine2.json", "pneus": "m/pneus.json", "oficina": "m/oficina.json", "arvores": "m/arvores.json", "praca": "m/praca.json", "rackpneu": "m/rackpneu.json", "rim3": "m/rim3.json", "rim4": "m/rim4.json", "rim5": "m/rim5.json", "rim6": "m/rim6.json", "rim7": "m/rim7.json", "rim8": "m/rim8.json", "rim9": "m/rim9.json", "tambor": "m/tambor.json", "turbo": "m/turbo.json", "uno": "m/uno.json", "v8": "m/v8.json", "volante": "m/volante.json", "v_esp3": "m/v_esp3.json", "v_concha": "m/v_concha.json", "v_madeira": "m/v_madeira.json", "v_antigo": "m/v_antigo.json", "supra": "m/supra.json", "voyage": "m/voyage.json", "saveiro": "m/saveiro.json", "nova": "m/nova.json", "blower": "m/blower.json", "fiat147": "m/fiat147.json", "corcel": "m/corcel.json", "r34": "m/r34.json", "rx7": "m/rx7.json", "e2jz": "m/e2jz.json", "e13b": "m/e13b.json", "tribuna": "m/tribuna.json", "tribunac": "m/tribunac.json", "pine3": "m/pine3.json", "pilhapneu": "m/pilhapneu.json", "barreira": "m/barreira.json", "poste": "m/poste.json", "grade": "m/grade.json", "banquinho": "m/banquinho.json", "povo": "m/povo.json", "tilia1": "m/tilia1.json", "tilia2": "m/tilia2.json", "w_camaro": "m/w_camaro.json", "w_charger": "m/w_charger.json", "w_chevette": "m/w_chevette.json", "w_escort": "m/w_escort.json", "w_fiat147": "m/w_fiat147.json", "w_opala": "m/w_opala.json", "w_r34": "m/w_r34.json", "w_rx7": "m/w_rx7.json", "w_supra": "m/w_supra.json", "arqkit": "m/arqkit.json", "rua116": "m/rua116.json", "povo2": "m/povo2.json", "motores": "m/motores.json", "aerokit": "m/aerokit.json", "v_actros": "m/v_actros.json", "v_scania": "m/v_scania.json", "v_g7": "m/v_g7.json", "v_amarok": "m/v_amarok.json", "v_s10": "m/v_s10.json", "v_corrida": "m/v_corrida.json", "pontas": "m/pontas.json", "escada": "m/escada.json", "redes": "m/redes.json", "in_opala": "m/in_opala.json", "in_caravan": "m/in_caravan.json", "in_monza": "m/in_monza.json", "in_uno": "m/in_uno.json", "in_passat": "m/in_passat.json", "in_golbola": "m/in_golbola.json", "in_golgti": "m/in_golgti.json", "in_r34": "m/in_r34.json", "in_corvette": "m/in_corvette.json", "in_rx7": "m/in_rx7.json", "in_civic": "m/in_civic.json", "in_dart": "m/in_dart.json", "in_golf": "m/in_golf.json", "in_m3": "m/in_m3.json", "in_m4": "m/in_m4.json", "in_a3l": "m/in_a3l.json", "rd_10jan": "m/rd_10jan.json", "rd_a3": "m/rd_a3.json", "rd_autodrag": "m/rd_autodrag.json", "rd_base": "m/rd_base.json", "rd_bbslm": "m/rd_bbslm.json", "rd_bbsra": "m/rd_bbsra.json", "rd_bbsrs": "m/rd_bbsrs.json", "rd_beadlock": "m/rd_beadlock.json", "rd_billet6": "m/rd_billet6.json", "rd_classica": "m/rd_classica.json", "rd_convo": "m/rd_convo.json", "rd_convobl": "m/rd_convobl.json", "rd_cruz": "m/rd_cruz.json", "rd_curva": "m/rd_curva.json", "rd_drag5": "m/rd_drag5.json", "rd_e30": "m/rd_e30.json", "rd_estrela": "m/rd_estrela.json", "rd_estrelabl": "m/rd_estrelabl.json", "rd_ferro": "m/rd_ferro.json", "rd_fina12": "m/rd_fina12.json", "rd_funda5": "m/rd_funda5.json", "rd_gol": "m/rd_gol.json", "rd_golgti": "m/rd_golgti.json", "rd_kadett": "m/rd_kadett.json", "rd_magnum": "m/rd_magnum.json", "rd_monza": "m/rd_monza.json", "rd_orbital": "m/rd_orbital.json", "rd_petala": "m/rd_petala.json", "rd_pingo": "m/rd_pingo.json", "rd_prato": "m/rd_prato.json", "rd_prostar": "m/rd_prostar.json", "rd_prostar10": "m/rd_prostar10.json", "rd_ralinho": "m/rd_ralinho.json", "rd_rasgos": "m/rd_rasgos.json", "rd_rts": "m/rd_rts.json", "rd_trevo": "m/rd_trevo.json", "rd_turbina": "m/rd_turbina.json", "rd_uno": "m/rd_uno.json", "rd_vsplit": "m/rd_vsplit.json"};
-  const MH = {"m/gtr.json": ["8f4c16f496", 1065677], "m/m3.json": ["ad1da6c20d", 427068], "m/golf7.json": ["ad770741df", 3356717], "m/audi.json": ["2ba27fe72d", 798565], "m/a3.json": ["ec4d92d630", 453118], "m/a3l.json": ["d08ddebbdf", 326784], "m/golgti.json": ["664ddc40f3", 416546], "m/civic8.json": ["7220a15cfc", 1070409], "m/camaro6.json": ["7cd44e3f4b", 776862], "m/marea.json": ["945e03a5de", 974211], "m/corvette.json": ["6cb2c0e44f", 814261], "m/m4.json": ["727da8f5ff", 1035731], "m/e2_b16.json": ["116126ee22", 805110], "m/e2_lstt.json": ["06830d1530", 965298], "m/e2_sbcsc.json": ["26e57088a1", 1119505], "m/e2_v454.json": ["4986d630be", 596276], "m/e2_air.json": ["5eddf88eb6", 930173], "m/gol4.json": ["4a392910c9", 1154037], "m/w_audi.json": ["82a1e74db4", 50400], "m/w_m3.json": ["943214bf09", 36040], "m/w_golf7.json": ["247d9933bc", 111789], "m/bancada.json": ["1f7f32f6c9", 1384321], "m/banco.json": ["115aaba7c2", 119420], "m/caixa.json": ["ba6be8b9af", 127414], "m/camaro.json": ["2c58eca243", 2298139], "m/carrinho.json": ["4a0248cd67", 143362], "m/cavalete.json": ["c321d81b9b", 132854], "m/charger.json": ["c508e44887", 618729], "m/chevette.json": ["8a94d7d8c8", 1286395], "m/civic.json": ["0bd30b7f38", 120547], "m/compressor.json": ["e6cf601f84", 281118], "m/cones.json": ["6e79f80f8f", 142640], "m/dart.json": ["b331a79bdf", 427941], "m/e30.json": ["2703388718", 1843367], "m/escort.json": ["282dc2bed9", 967850], "m/fusca.json": ["caa427dae4", 2048161], "m/gaveteiro.json": ["15f3cc8f74", 75222], "m/gol.json": ["143752e0b9", 1840819], "m/golf.json": ["04a1b696d1", 496405], "m/i4.json": ["dccb8b010c", 1048537], "m/kadett.json": ["a11aee4f27", 855529], "m/macaco.json": ["0356628fe3", 188521], "m/monza.json": ["943d431f9d", 272839], "m/opala.json": ["60a98c7bda", 756391], "m/caravan.json": ["342b1821de", 568063], "m/passat.json": ["d853bb33e7", 36852], "m/pine.json": ["788bf3e185", 330345], "m/pine2.json": ["32e4f29278", 438651], "m/pneus.json": ["0835ce1e5e", 76039], "m/oficina.json": ["6200d1ee55", 210255], "m/arvores.json": ["3a948f2c53", 92434], "m/praca.json": ["e97494e665", 98273], "m/rackpneu.json": ["aa8c76ed62", 135636], "m/rim3.json": ["0a5af6c487", 63115], "m/rim4.json": ["225aae5fd8", 112022], "m/rim5.json": ["e0a0912fe4", 69293], "m/rim6.json": ["06d71cde82", 100470], "m/rim7.json": ["475a1c3f72", 65813], "m/rim8.json": ["0491e18fa5", 64112], "m/rim9.json": ["cbc2cb41c3", 136930], "m/tambor.json": ["b09e2dcca7", 77978], "m/turbo.json": ["c2eff21809", 144238], "m/uno.json": ["edcde5cf58", 415103], "m/v8.json": ["3ee639db4e", 1447779], "m/volante.json": ["d2063c43d4", 189029], "m/v_esp3.json": ["c1c730e23c", 99030], "m/v_concha.json": ["937b399133", 80532], "m/v_madeira.json": ["0f85df1c56", 93733], "m/v_antigo.json": ["1502e02ed6", 167873], "m/supra.json": ["66d6f52baf", 1619790], "m/voyage.json": ["f0e555ce71", 1310523], "m/saveiro.json": ["f40baafdff", 756476], "m/nova.json": ["ab4382298a", 1502210], "m/blower.json": ["bd4ff04f9c", 629178], "m/fiat147.json": ["ac27255f4e", 987529], "m/corcel.json": ["d8c5e1f22c", 154340], "m/r34.json": ["bad309f98c", 853040], "m/rx7.json": ["f9e1a47b10", 661102], "m/e2jz.json": ["581c5a2bba", 1247505], "m/e13b.json": ["70bc3bd817", 446825], "m/tribuna.json": ["4e09a3e32d", 111969], "m/tribunac.json": ["904675c750", 123537], "m/pine3.json": ["dfa269f4dc", 341117], "m/pilhapneu.json": ["c1b106ba80", 179166], "m/barreira.json": ["1063e8c375", 38053], "m/poste.json": ["7003abbaf9", 9321], "m/grade.json": ["3481433b05", 50908], "m/banquinho.json": ["d472a84db7", 8742], "m/povo.json": ["22930e6fce", 59614], "m/tilia1.json": ["3f19df50a1", 599437], "m/tilia2.json": ["5b97fd373d", 597578], "m/w_camaro.json": ["8f5e464dd9", 91571], "m/w_charger.json": ["6f10fb0342", 92431], "m/w_chevette.json": ["94264092a0", 62352], "m/w_escort.json": ["0e311aed0e", 35835], "m/w_fiat147.json": ["b5eccf71c6", 44551], "m/w_opala.json": ["809b834296", 55818], "m/w_r34.json": ["801a17e4da", 85172], "m/w_rx7.json": ["dec2788cbe", 28864], "m/w_supra.json": ["32f145fee9", 102163], "m/arqkit.json": ["49ecdb70df", 80982], "m/rua116.json": ["e622f51734", 60292], "m/povo2.json": ["2b26dd0b4d", 78780], "m/motores.json": ["37a36373e5", 558954], "m/aerokit.json": ["d8daa61fd3", 153199], "m/v_actros.json": ["c17c9d5eb7", 289064], "m/v_scania.json": ["8c46a4f2fb", 1058144], "m/v_g7.json": ["35b1dc79c2", 524134], "m/v_amarok.json": ["c9f8e097dd", 332269], "m/v_s10.json": ["44f67e1f1e", 804618], "m/v_corrida.json": ["c926036b25", 231557], "m/pontas.json": ["256b98d17a", 82374], "m/escada.json": ["931d78f3bc", 90143], "m/redes.json": ["27e81072b4", 441300], "m/in_opala.json": ["211b3ca644", 481336], "m/in_caravan.json": ["be6a468f7e", 483645], "m/in_monza.json": ["92c1eaf223", 491054], "m/in_uno.json": ["72328c50f4", 478147], "m/in_passat.json": ["49866cc4dd", 474509], "m/in_golbola.json": ["6ffe78a191", 494236], "m/in_golgti.json": ["9d4d908121", 500949], "m/in_r34.json": ["09eb6c36e0", 497993], "m/in_corvette.json": ["9ebc8821e0", 477673], "m/in_rx7.json": ["8e069e40b3", 475454], "m/in_civic.json": ["28e8f37be3", 497748], "m/in_dart.json": ["76afeba75a", 475283], "m/in_golf.json": ["2ed04512e2", 500897], "m/in_m3.json": ["0f720dd424", 535457], "m/in_m4.json": ["f407d57cf7", 534246], "m/in_a3l.json": ["59df270b0e", 511483], "m/rd_10jan.json": ["d15261dfe8", 85499], "m/rd_a3.json": ["0109815b83", 91665], "m/rd_autodrag.json": ["212569d637", 58196], "m/rd_base.json": ["6b6db3b9b8", 11660], "m/rd_bbslm.json": ["63a9f73faf", 128160], "m/rd_bbsra.json": ["7dc319d0b7", 119665], "m/rd_bbsrs.json": ["0dbef2ce24", 134236], "m/rd_beadlock.json": ["bdfcc2208d", 107447], "m/rd_billet6.json": ["fbaf74574c", 94115], "m/rd_classica.json": ["ec575becce", 89023], "m/rd_convo.json": ["e80d88a344", 82996], "m/rd_convobl.json": ["57e7c273a6", 97280], "m/rd_cruz.json": ["8f3c852db8", 69837], "m/rd_curva.json": ["fc632062c7", 87900], "m/rd_drag5.json": ["8e663bb6bf", 90518], "m/rd_e30.json": ["1d4cad055d", 113838], "m/rd_estrela.json": ["04f77061fb", 88682], "m/rd_estrelabl.json": ["04333596d5", 102955], "m/rd_ferro.json": ["44154b65c9", 62125], "m/rd_fina12.json": ["78eb32a4a9", 83471], "m/rd_funda5.json": ["6fe489ad59", 83801], "m/rd_gol.json": ["a35b52f039", 81883], "m/rd_golgti.json": ["09223652b0", 82811], "m/rd_kadett.json": ["45a2230f50", 73786], "m/rd_magnum.json": ["242b3a918d", 96095], "m/rd_monza.json": ["237a02d746", 87923], "m/rd_orbital.json": ["83bcfe4f30", 87616], "m/rd_petala.json": ["fa7ca2bd1a", 88566], "m/rd_pingo.json": ["3dd4cb884c", 83423], "m/rd_prato.json": ["534ab2ac2b", 91536], "m/rd_prostar.json": ["1c9553e30f", 90339], "m/rd_prostar10.json": ["d8489e44ff", 89674], "m/rd_ralinho.json": ["4ef7775faf", 119388], "m/rd_rasgos.json": ["7ceb1580e4", 94812], "m/rd_rts.json": ["6b8931ab27", 95813], "m/rd_trevo.json": ["55c2b13c6b", 92606], "m/rd_turbina.json": ["1343379316", 90154], "m/rd_uno.json": ["9f7c6ae053", 71292], "m/rd_vsplit.json": ["bbea55dacd", 106726], "m/vitrine.json": ["3fd2020dad", 684325]};
+  const URLS = {"vivo": "m/vivo.json", "gtr": "m/gtr.json", "m3": "m/m3.json", "golf7": "m/golf7.json", "audi": "m/audi.json", "a3": "m/a3.json", "a3l": "m/a3l.json", "golgti": "m/golgti.json", "civic8": "m/civic8.json", "camaro6": "m/camaro6.json", "marea": "m/marea.json", "corvette": "m/corvette.json", "m4": "m/m4.json", "e2_b16": "m/e2_b16.json", "e2_lstt": "m/e2_lstt.json", "e2_sbcsc": "m/e2_sbcsc.json", "e2_v454": "m/e2_v454.json", "e2_air": "m/e2_air.json", "golbola": "m/golgti.json", "gol4": "m/gol4.json", "w_audi": "m/w_audi.json", "w_m3": "m/w_m3.json", "w_golf7": "m/w_golf7.json", "bancada": "m/bancada.json", "banco": "m/banco.json", "caixa": "m/caixa.json", "camaro": "m/camaro.json", "carrinho": "m/carrinho.json", "cavalete": "m/cavalete.json", "charger": "m/charger.json", "chevette": "m/chevette.json", "civic": "m/civic.json", "compressor": "m/compressor.json", "cones": "m/cones.json", "dart": "m/dart.json", "e30": "m/e30.json", "escort": "m/escort.json", "fusca": "m/fusca.json", "gaveteiro": "m/gaveteiro.json", "gol": "m/gol.json", "golf": "m/golf.json", "i4": "m/i4.json", "kadett": "m/kadett.json", "macaco": "m/macaco.json", "monza": "m/monza.json", "opala": "m/opala.json", "caravan": "m/caravan.json", "passat": "m/passat.json", "pine": "m/pine.json", "pine2": "m/pine2.json", "pneus": "m/pneus.json", "oficina": "m/oficina.json", "arvores": "m/arvores.json", "praca": "m/praca.json", "rackpneu": "m/rackpneu.json", "rim3": "m/rim3.json", "rim4": "m/rim4.json", "rim5": "m/rim5.json", "rim6": "m/rim6.json", "rim7": "m/rim7.json", "rim8": "m/rim8.json", "rim9": "m/rim9.json", "tambor": "m/tambor.json", "turbo": "m/turbo.json", "uno": "m/uno.json", "v8": "m/v8.json", "volante": "m/volante.json", "v_esp3": "m/v_esp3.json", "v_concha": "m/v_concha.json", "v_madeira": "m/v_madeira.json", "v_antigo": "m/v_antigo.json", "supra": "m/supra.json", "voyage": "m/voyage.json", "saveiro": "m/saveiro.json", "nova": "m/nova.json", "blower": "m/blower.json", "fiat147": "m/fiat147.json", "corcel": "m/corcel.json", "r34": "m/r34.json", "rx7": "m/rx7.json", "e2jz": "m/e2jz.json", "e13b": "m/e13b.json", "tribuna": "m/tribuna.json", "tribunac": "m/tribunac.json", "pine3": "m/pine3.json", "pilhapneu": "m/pilhapneu.json", "barreira": "m/barreira.json", "poste": "m/poste.json", "grade": "m/grade.json", "banquinho": "m/banquinho.json", "povo": "m/povo.json", "tilia1": "m/tilia1.json", "tilia2": "m/tilia2.json", "w_camaro": "m/w_camaro.json", "w_charger": "m/w_charger.json", "w_chevette": "m/w_chevette.json", "w_escort": "m/w_escort.json", "w_fiat147": "m/w_fiat147.json", "w_opala": "m/w_opala.json", "w_r34": "m/w_r34.json", "w_rx7": "m/w_rx7.json", "w_supra": "m/w_supra.json", "arqkit": "m/arqkit.json", "rua116": "m/rua116.json", "povo2": "m/povo2.json", "motores": "m/motores.json", "aerokit": "m/aerokit.json", "v_actros": "m/v_actros.json", "v_scania": "m/v_scania.json", "v_g7": "m/v_g7.json", "v_amarok": "m/v_amarok.json", "v_s10": "m/v_s10.json", "v_corrida": "m/v_corrida.json", "pontas": "m/pontas.json", "escada": "m/escada.json", "redes": "m/redes.json", "in_opala": "m/in_opala.json", "in_caravan": "m/in_caravan.json", "in_monza": "m/in_monza.json", "in_uno": "m/in_uno.json", "in_passat": "m/in_passat.json", "in_golbola": "m/in_golbola.json", "in_golgti": "m/in_golgti.json", "in_r34": "m/in_r34.json", "in_corvette": "m/in_corvette.json", "in_rx7": "m/in_rx7.json", "in_civic": "m/in_civic.json", "in_dart": "m/in_dart.json", "in_golf": "m/in_golf.json", "in_m3": "m/in_m3.json", "in_m4": "m/in_m4.json", "in_a3l": "m/in_a3l.json", "rd_10jan": "m/rd_10jan.json", "rd_a3": "m/rd_a3.json", "rd_autodrag": "m/rd_autodrag.json", "rd_base": "m/rd_base.json", "rd_bbslm": "m/rd_bbslm.json", "rd_bbsra": "m/rd_bbsra.json", "rd_bbsrs": "m/rd_bbsrs.json", "rd_beadlock": "m/rd_beadlock.json", "rd_billet6": "m/rd_billet6.json", "rd_classica": "m/rd_classica.json", "rd_convo": "m/rd_convo.json", "rd_convobl": "m/rd_convobl.json", "rd_cruz": "m/rd_cruz.json", "rd_curva": "m/rd_curva.json", "rd_drag5": "m/rd_drag5.json", "rd_e30": "m/rd_e30.json", "rd_estrela": "m/rd_estrela.json", "rd_estrelabl": "m/rd_estrelabl.json", "rd_ferro": "m/rd_ferro.json", "rd_fina12": "m/rd_fina12.json", "rd_funda5": "m/rd_funda5.json", "rd_gol": "m/rd_gol.json", "rd_golgti": "m/rd_golgti.json", "rd_kadett": "m/rd_kadett.json", "rd_magnum": "m/rd_magnum.json", "rd_monza": "m/rd_monza.json", "rd_orbital": "m/rd_orbital.json", "rd_petala": "m/rd_petala.json", "rd_pingo": "m/rd_pingo.json", "rd_prato": "m/rd_prato.json", "rd_prostar": "m/rd_prostar.json", "rd_prostar10": "m/rd_prostar10.json", "rd_ralinho": "m/rd_ralinho.json", "rd_rasgos": "m/rd_rasgos.json", "rd_rts": "m/rd_rts.json", "rd_trevo": "m/rd_trevo.json", "rd_turbina": "m/rd_turbina.json", "rd_uno": "m/rd_uno.json", "rd_vsplit": "m/rd_vsplit.json"};
+  const MH = {"m/vivo.json": ["c296a119ae", 573482], "m/gtr.json": ["8f4c16f496", 1065677], "m/m3.json": ["ad1da6c20d", 427068], "m/golf7.json": ["ad770741df", 3356717], "m/audi.json": ["2ba27fe72d", 798565], "m/a3.json": ["ec4d92d630", 453118], "m/a3l.json": ["d08ddebbdf", 326784], "m/golgti.json": ["664ddc40f3", 416546], "m/civic8.json": ["7220a15cfc", 1070409], "m/camaro6.json": ["7cd44e3f4b", 776862], "m/marea.json": ["945e03a5de", 974211], "m/corvette.json": ["6cb2c0e44f", 814261], "m/m4.json": ["727da8f5ff", 1035731], "m/e2_b16.json": ["116126ee22", 805110], "m/e2_lstt.json": ["06830d1530", 965298], "m/e2_sbcsc.json": ["26e57088a1", 1119505], "m/e2_v454.json": ["4986d630be", 596276], "m/e2_air.json": ["5eddf88eb6", 930173], "m/gol4.json": ["4a392910c9", 1154037], "m/w_audi.json": ["82a1e74db4", 50400], "m/w_m3.json": ["943214bf09", 36040], "m/w_golf7.json": ["247d9933bc", 111789], "m/bancada.json": ["1f7f32f6c9", 1384321], "m/banco.json": ["115aaba7c2", 119420], "m/caixa.json": ["ba6be8b9af", 127414], "m/camaro.json": ["2c58eca243", 2298139], "m/carrinho.json": ["4a0248cd67", 143362], "m/cavalete.json": ["c321d81b9b", 132854], "m/charger.json": ["c508e44887", 618729], "m/chevette.json": ["8a94d7d8c8", 1286395], "m/civic.json": ["0bd30b7f38", 120547], "m/compressor.json": ["e6cf601f84", 281118], "m/cones.json": ["6e79f80f8f", 142640], "m/dart.json": ["b331a79bdf", 427941], "m/e30.json": ["2703388718", 1843367], "m/escort.json": ["282dc2bed9", 967850], "m/fusca.json": ["caa427dae4", 2048161], "m/gaveteiro.json": ["15f3cc8f74", 75222], "m/gol.json": ["143752e0b9", 1840819], "m/golf.json": ["04a1b696d1", 496405], "m/i4.json": ["dccb8b010c", 1048537], "m/kadett.json": ["a11aee4f27", 855529], "m/macaco.json": ["0356628fe3", 188521], "m/monza.json": ["943d431f9d", 272839], "m/opala.json": ["60a98c7bda", 756391], "m/caravan.json": ["342b1821de", 568063], "m/passat.json": ["d853bb33e7", 36852], "m/pine.json": ["788bf3e185", 330345], "m/pine2.json": ["32e4f29278", 438651], "m/pneus.json": ["0835ce1e5e", 76039], "m/oficina.json": ["6200d1ee55", 210255], "m/arvores.json": ["3a948f2c53", 92434], "m/praca.json": ["e97494e665", 98273], "m/rackpneu.json": ["aa8c76ed62", 135636], "m/rim3.json": ["0a5af6c487", 63115], "m/rim4.json": ["225aae5fd8", 112022], "m/rim5.json": ["e0a0912fe4", 69293], "m/rim6.json": ["06d71cde82", 100470], "m/rim7.json": ["475a1c3f72", 65813], "m/rim8.json": ["0491e18fa5", 64112], "m/rim9.json": ["cbc2cb41c3", 136930], "m/tambor.json": ["b09e2dcca7", 77978], "m/turbo.json": ["c2eff21809", 144238], "m/uno.json": ["edcde5cf58", 415103], "m/v8.json": ["3ee639db4e", 1447779], "m/volante.json": ["d2063c43d4", 189029], "m/v_esp3.json": ["c1c730e23c", 99030], "m/v_concha.json": ["937b399133", 80532], "m/v_madeira.json": ["0f85df1c56", 93733], "m/v_antigo.json": ["1502e02ed6", 167873], "m/supra.json": ["66d6f52baf", 1619790], "m/voyage.json": ["f0e555ce71", 1310523], "m/saveiro.json": ["f40baafdff", 756476], "m/nova.json": ["ab4382298a", 1502210], "m/blower.json": ["bd4ff04f9c", 629178], "m/fiat147.json": ["ac27255f4e", 987529], "m/corcel.json": ["d8c5e1f22c", 154340], "m/r34.json": ["bad309f98c", 853040], "m/rx7.json": ["f9e1a47b10", 661102], "m/e2jz.json": ["581c5a2bba", 1247505], "m/e13b.json": ["70bc3bd817", 446825], "m/tribuna.json": ["4e09a3e32d", 111969], "m/tribunac.json": ["904675c750", 123537], "m/pine3.json": ["dfa269f4dc", 341117], "m/pilhapneu.json": ["c1b106ba80", 179166], "m/barreira.json": ["1063e8c375", 38053], "m/poste.json": ["7003abbaf9", 9321], "m/grade.json": ["3481433b05", 50908], "m/banquinho.json": ["d472a84db7", 8742], "m/povo.json": ["22930e6fce", 59614], "m/tilia1.json": ["3f19df50a1", 599437], "m/tilia2.json": ["5b97fd373d", 597578], "m/w_camaro.json": ["8f5e464dd9", 91571], "m/w_charger.json": ["6f10fb0342", 92431], "m/w_chevette.json": ["94264092a0", 62352], "m/w_escort.json": ["0e311aed0e", 35835], "m/w_fiat147.json": ["b5eccf71c6", 44551], "m/w_opala.json": ["809b834296", 55818], "m/w_r34.json": ["801a17e4da", 85172], "m/w_rx7.json": ["dec2788cbe", 28864], "m/w_supra.json": ["32f145fee9", 102163], "m/arqkit.json": ["49ecdb70df", 80982], "m/rua116.json": ["e622f51734", 60292], "m/povo2.json": ["2b26dd0b4d", 78780], "m/motores.json": ["37a36373e5", 558954], "m/aerokit.json": ["d8daa61fd3", 153199], "m/v_actros.json": ["c17c9d5eb7", 289064], "m/v_scania.json": ["8c46a4f2fb", 1058144], "m/v_g7.json": ["35b1dc79c2", 524134], "m/v_amarok.json": ["c9f8e097dd", 332269], "m/v_s10.json": ["44f67e1f1e", 804618], "m/v_corrida.json": ["c926036b25", 231557], "m/pontas.json": ["256b98d17a", 82374], "m/escada.json": ["931d78f3bc", 90143], "m/redes.json": ["27e81072b4", 441300], "m/in_opala.json": ["211b3ca644", 481336], "m/in_caravan.json": ["be6a468f7e", 483645], "m/in_monza.json": ["92c1eaf223", 491054], "m/in_uno.json": ["72328c50f4", 478147], "m/in_passat.json": ["49866cc4dd", 474509], "m/in_golbola.json": ["6ffe78a191", 494236], "m/in_golgti.json": ["9d4d908121", 500949], "m/in_r34.json": ["09eb6c36e0", 497993], "m/in_corvette.json": ["9ebc8821e0", 477673], "m/in_rx7.json": ["8e069e40b3", 475454], "m/in_civic.json": ["28e8f37be3", 497748], "m/in_dart.json": ["76afeba75a", 475283], "m/in_golf.json": ["2ed04512e2", 500897], "m/in_m3.json": ["0f720dd424", 535457], "m/in_m4.json": ["f407d57cf7", 534246], "m/in_a3l.json": ["59df270b0e", 511483], "m/rd_10jan.json": ["d15261dfe8", 85499], "m/rd_a3.json": ["0109815b83", 91665], "m/rd_autodrag.json": ["212569d637", 58196], "m/rd_base.json": ["6b6db3b9b8", 11660], "m/rd_bbslm.json": ["63a9f73faf", 128160], "m/rd_bbsra.json": ["7dc319d0b7", 119665], "m/rd_bbsrs.json": ["0dbef2ce24", 134236], "m/rd_beadlock.json": ["bdfcc2208d", 107447], "m/rd_billet6.json": ["fbaf74574c", 94115], "m/rd_classica.json": ["ec575becce", 89023], "m/rd_convo.json": ["e80d88a344", 82996], "m/rd_convobl.json": ["57e7c273a6", 97280], "m/rd_cruz.json": ["8f3c852db8", 69837], "m/rd_curva.json": ["fc632062c7", 87900], "m/rd_drag5.json": ["8e663bb6bf", 90518], "m/rd_e30.json": ["1d4cad055d", 113838], "m/rd_estrela.json": ["04f77061fb", 88682], "m/rd_estrelabl.json": ["04333596d5", 102955], "m/rd_ferro.json": ["44154b65c9", 62125], "m/rd_fina12.json": ["78eb32a4a9", 83471], "m/rd_funda5.json": ["6fe489ad59", 83801], "m/rd_gol.json": ["a35b52f039", 81883], "m/rd_golgti.json": ["09223652b0", 82811], "m/rd_kadett.json": ["45a2230f50", 73786], "m/rd_magnum.json": ["242b3a918d", 96095], "m/rd_monza.json": ["237a02d746", 87923], "m/rd_orbital.json": ["83bcfe4f30", 87616], "m/rd_petala.json": ["fa7ca2bd1a", 88566], "m/rd_pingo.json": ["3dd4cb884c", 83423], "m/rd_prato.json": ["534ab2ac2b", 91536], "m/rd_prostar.json": ["1c9553e30f", 90339], "m/rd_prostar10.json": ["d8489e44ff", 89674], "m/rd_ralinho.json": ["4ef7775faf", 119388], "m/rd_rasgos.json": ["7ceb1580e4", 94812], "m/rd_rts.json": ["6b8931ab27", 95813], "m/rd_trevo.json": ["55c2b13c6b", 92606], "m/rd_turbina.json": ["1343379316", 90154], "m/rd_uno.json": ["9f7c6ae053", 71292], "m/rd_vsplit.json": ["bbea55dacd", 106726], "m/vitrine.json": ["3fd2020dad", 684325]};
   // dados medidos no preparo dos modelos (escala do jogo)
   const CAR = {
     caravan:  { r: 0.305, track: 1.35, trackF: 1.451, trackR: 1.47 },
@@ -3851,7 +3883,7 @@ const SHOP = (() => {
       { id: 'arr', nome: 'Kit arrancada (molas, amortecedores, buchas)', preco: 4200, fx: '+5% de tração (dianteira +4%)' },
       { id: 'escada', nome: 'Barras de tração tipo escada (ladder bar) com coilover de arrancada', preco: 7800, fx: '+8% de tração. O eixo empurra a carroceria para cima e planta o pneu na largada. Só tração traseira' },
       { id: 'link4', nome: '4-link com coilovers de duplo ajuste (Pro Mod)', preco: 12500, fx: '+10% de tração com a traseira bem controlada. Só tração traseira ou 4x4' },
-      { id: 'ar', nome: 'Suspensão a ar (bolsas) com rebaixamento', preco: 6900, mass: 8, fx: '−1% de tração (a bolsa cede na largada), +8 kg. Carro bem baixo, estilo rebaixado' },
+      { id: 'ar', nome: 'Suspensão a ar (bolsas, compressor e cilindro)', preco: 6900, mass: 8, fx: '−1% de tração (a bolsa cede na largada), +8 kg. Sobe e desce na hora, em qualquer lugar: teclas = e − ou o botão da suspensão no canto' },
       { id: 'arrwb', nome: 'Kit arrancada + barra anti-empinamento', preco: 6200, fx: '+9% de tração. Só tração traseira', old: true } ] },
     { id: 'wbar', nome: 'Barra anti-empinamento (wheelie bar)', grupo: 'Chassi', opts: [
       { id: 'none', nome: 'Sem barra', preco: 0, fx: 'Com muita força o carro empina, o piloto tira o pé e perde tempo' },
@@ -3902,7 +3934,8 @@ const SHOP = (() => {
     { id: 'som', nome: 'Som automotivo', grupo: 'Chassi', opts: [
       { id: 'none', nome: 'Sem som', preco: 0, fx: '' },
       { id: 'trio', nome: 'Caixa com 2 subwoofers de 12" e módulo', preco: 2400, mass: 28, fx: '+28 kg. Toca a música que você escolher (J liga e desliga)' },
-      { id: 'paredao', nome: 'Paredão no porta-malas (4 subs de 15" e cornetas)', preco: 6800, mass: 70, fx: '+70 kg. Grave que treme o carro e a câmera' } ] },
+      { id: 'paredao', nome: 'Paredão no porta-malas (4 subs de 15" e cornetas)', preco: 6800, mass: 70, fx: '+70 kg. Grave que treme o carro e a câmera' },
+      { id: 'carreta', nome: 'Carretinha com paredão (4 subs de 15", 4 médios, cornetas)', preco: 14500, mass: 18, fx: '+18 kg de engate e fiação no carro. A carretinha anda engatada atrás de você; na arrancada, no racha e na oficina ela fica esperando no paddock' } ] },
     { id: 'peso', nome: 'Alívio de peso', grupo: 'Chassi', opts: [
       { id: 'orig', nome: 'Original', preco: 0, fx: '' },
       { id: 's1', nome: 'Stage 1: bancos traseiros, carpete e estepe', preco: 1500, fx: '−40 kg' },
@@ -6091,6 +6124,50 @@ const INTERIOR = (() => {
       if (q) { o.material = q; o.receiveShadow = true; } }); }
   return { S, POS, detalha, relogiosNat, tem, peca, ponteiros, grao, trama, felpa };
 })();
+// v126: sujeira de estrada e espuma do lava-jato, por carro. A conta é feita no espaço do carro: pó embaixo e atrás das rodas, uma camada fina em cima
+const SUJO = (() => {
+  const T = THREE; let tex = null;
+  // manchas de barro em textura que emenda (3 escalas nos canais R, G e B)
+  function manchas() { if (tex) return tex; const N = 128, d = new Uint8Array(N * N * 4); let s = 11; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+    const camada = (g) => { const G = Array.from({ length: g * g }, rnd), f = (i, j) => G[((j % g + g) % g) * g + ((i % g + g) % g)]; return (x, y) => { const u = x / N * g, v = y / N * g, i = Math.floor(u), j = Math.floor(v), a = u - i, b = v - j, q = a * a * (3 - 2 * a), w = b * b * (3 - 2 * b); return (f(i, j) * (1 - q) + f(i + 1, j) * q) * (1 - w) + (f(i, j + 1) * (1 - q) + f(i + 1, j + 1) * q) * w; }; };
+    const A = [camada(4), camada(9), camada(19)], B = [camada(16), camada(37), camada(61)], C = camada(64);
+    for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) { const k = (y * N + x) * 4; d[k] = 255 * (A[0](x, y) * 0.5 + A[1](x, y) * 0.32 + A[2](x, y) * 0.18); d[k + 1] = 255 * (B[0](x, y) * 0.4 + B[1](x, y) * 0.35 + B[2](x, y) * 0.25); d[k + 2] = 255 * Math.pow(C(x, y), 3); d[k + 3] = 255; }
+    tex = new T.DataTexture(d, N, N, T.RGBAFormat); tex.wrapS = tex.wrapT = T.RepeatWrapping; tex.magFilter = T.LinearFilter; tex.minFilter = T.LinearMipmapLinearFilter; tex.generateMipmaps = true; tex.needsUpdate = true; return tex; }
+  const FV = 'varying vec3 vSj; uniform mat4 uSjI;\n', FF = 'varying vec3 vSj; uniform float uSj; uniform float uEsp; uniform vec4 uSjR; uniform sampler2D uSjT; float sjK = 0.0; float sjE = 0.0;\n';
+  function patch(m, U) { if (m.userData.sujo) return; m.userData.sujo = 1; const old = m.onBeforeCompile, k0 = m.customProgramCacheKey();
+    m.onBeforeCompile = (sh, r) => { if (old) old.call(m, sh, r); Object.assign(sh.uniforms, U);
+      sh.vertexShader = FV + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n vSj = (uSjI * (modelMatrix * vec4(transformed, 1.0))).xyz;');
+      sh.fragmentShader = FF + sh.fragmentShader.replace('#include <roughnessmap_fragment>', `
+        if (uSj > 0.01 || uEsp > 0.01) { vec3 q = vSj, gn = abs(normalize(cross(dFdx(q), dFdy(q)))), w = pow(gn, vec3(4.0)); w /= (w.x + w.y + w.z);
+          vec3 a = texture2D(uSjT, q.zy * 0.31).rgb * w.x + texture2D(uSjT, q.xz * 0.31).rgb * w.y + texture2D(uSjT, q.xy * 0.31).rgb * w.z, b = texture2D(uSjT, q.zy * 1.7 + 0.3).rgb * w.x + texture2D(uSjT, q.xz * 1.7 + 0.3).rgb * w.y + texture2D(uSjT, q.xy * 1.7 + 0.3).rgb * w.z;
+          float baixo = smoothstep(0.92, 0.18, q.y), topo = w.y * smoothstep(0.45, 0.8, q.y);
+          float dF = q.z - uSjR.x - 0.42, dR = q.z - uSjR.y - 0.42, roda = max(exp(-dF * dF * 7.0), exp(-dR * dR * 7.0)) * smoothstep(1.0, 0.35, q.y) * w.x;
+          float tras = smoothstep(uSjR.w - 0.45, uSjR.w - 0.05, q.z) * smoothstep(1.25, 0.6, q.y);
+          float g = 0.22 + baixo * 0.95 + roda * 0.75 + tras * 0.55 + topo * 0.18, n = a.r * 0.62 + b.r * 0.38;
+          sjK = clamp(smoothstep(1.02 - uSj * g * 0.98, 1.36 - uSj * g * 0.8, n + 0.18) * (0.55 + 0.45 * uSj) + uSj * g * 0.26 * (0.7 + 0.6 * b.g), 0.0, 0.94);
+          sjK = max(sjK, uSj * baixo * smoothstep(0.42, 0.75, b.b) * 0.9);
+          diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.34, 0.262, 0.178) * (0.72 + 0.5 * b.g), sjK);
+          if (uEsp > 0.01) { sjE = smoothstep(0.98 - uEsp * 1.15, 1.42 - uEsp * 1.15, a.g * 0.5 + b.g * 0.4 + 0.12); diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.93, 0.95, 0.97) * (0.86 + 0.2 * b.g), sjE); }
+        }
+        #include <roughnessmap_fragment>
+        roughnessFactor = mix(roughnessFactor, 0.93, max(sjK, sjE));`).replace('#include <metalnessmap_fragment>', '#include <metalnessmap_fragment>\n metalnessFactor *= 1.0 - max(sjK, sjE);').replace('#include <lights_physical_fragment>', '#include <lights_physical_fragment>\n#ifdef CLEARCOAT\n material.clearcoat *= 1.0 - max(sjK, sjE);\n#endif'); };
+    m.customProgramCacheKey = () => 'suj' + k0; m.needsUpdate = true; }
+  // liga a sujeira nas peças pintadas deste carro (cada carro tem a pintura dele, então um carro sujo não suja o igual do lado)
+  function liga(car) { if (!car || !car.body) return; const U = { uSj: { value: 0 }, uEsp: { value: 0 }, uSjI: { value: new T.Matrix4() }, uSjR: { value: new T.Vector4(-1.25, 1.25, -2, 2) }, uSjT: { value: manchas() } };
+    const L = car.len || 4; U.uSjR.value.set(car.zF != null ? car.zF : -L * 0.31, car.zR != null ? car.zR : L * 0.31, -L / 2, L / 2);
+    const vis = new Set(); car.body.traverse((o) => { const m = o.isMesh && o.material; if (!m || Array.isArray(m) || vis.has(m)) return; vis.add(m); if (m.userData && m.userData.finId && !m.transparent) patch(m, U); });
+    fora(car, U);
+    car.suja = (v, e) => { U.uSj.value = (v || 0) * 0.84; U.uEsp.value = e || 0; if (v > 0.01 || e > 0.01) U.uSjI.value.copy(car.body.matrixWorld).invert(); }; car.sujaV = () => U.uSj.value / 0.84; }
+  // plástico e cromado de fora (para-choque, saia, moldura): também suja. Só a peça que fica quase toda na casca de fora ganha um material próprio
+  const FORA = new Map();
+  function fora(car, U) { car.root.updateMatrixWorld(true); const inv = new T.Matrix4().copy(car.body.matrixWorld).invert(), mm = new T.Matrix4(), v = new T.Vector3(), L = car.len || 4, W = (car.w || 1.7) / 2, novo = new Map();
+    car.body.traverse((o) => { const m = o.isMesh && o.visible && o.material; if (!m || Array.isArray(m) || !m.isMeshStandardMaterial || m.transparent || (m.userData && (m.userData.finId || m.userData.glass || m.userData.sujo || m.userData.tail)) || m.emissiveMap || (m.emissive && m.emissive.getHex()) || o.isInstancedMesh || o.userData.cat === 'painel' || o.userData.cat === 'banco') return;
+      const a = o.geometry && o.geometry.attributes.position; if (!a || a.count < 12) return; const k = o.geometry.uuid + '|' + (car.len || 0).toFixed(2); let f = FORA.get(k);
+      if (f === undefined) { mm.multiplyMatrices(inv, o.matrixWorld); const ar = a.isInterleavedBufferAttribute ? a.data.array : a.array, s = !a.normalized ? 1 : ar instanceof Int16Array ? 1 / 32767 : ar instanceof Uint16Array ? 1 / 65535 : ar instanceof Int8Array ? 1 / 127 : 1, st = Math.max(1, Math.floor(a.count / 240)); let n = 0, c = 0;
+        for (let i = 0; i < a.count; i += st) { v.set(a.getX(i) * s, a.getY(i) * s, a.getZ(i) * s).applyMatrix4(mm); c++; if (v.y > 0.08 && v.y < 0.85 && (Math.abs(v.z) > L / 2 - 0.42 || Math.abs(v.x) > W - 0.16)) n++; } f = n / c > 0.62; FORA.set(k, f); if (FORA.size > 900) FORA.clear(); }
+      if (!f) return; let q = novo.get(m); if (!q) { q = m.clone(); q.onBeforeCompile = m.onBeforeCompile; q.customProgramCacheKey = m.customProgramCacheKey; q.userData = Object.assign({}, m.userData, { keep: false }); patch(q, U); novo.set(m, q); } o.material = q; }); }
+  return { liga, manchas };
+})();
 /* ===== Reta 43 — modelos 3D dos carros e das rodas =====
    Carroceria feita a partir do perfil lateral de cada carro (medidas reais aproximadas),
    extrudada na largura com cantos arredondados, caixas de roda recortadas, estufa de vidro,
@@ -7398,8 +7475,9 @@ const CARS3D = (() => {
       const box = new T.Group(), car3 = new T.MeshStandardMaterial({ color: 0x1a1b1e, roughness: 0.95 }), ring = new T.MeshStandardMaterial({ color: 0x9aa0a6, metalness: 0.9, roughness: 0.25 });
       const coneM = new T.MeshStandardMaterial({ color: 0x0c0c0e, roughness: 0.6 }), led = new T.MeshBasicMaterial({ color: 0x2a8cff });
       const b0 = new T.Mesh(new T.BoxGeometry(W2, H, D), car3); b0.position.y = H / 2; box.add(b0);
-      const cones = [], n = big ? 4 : 2, rr = big ? 0.15 : 0.135;
+      const cones = [], n = big ? 4 : 2, rr = big ? 0.15 : 0.135, SN = typeof MODELS !== 'undefined' && MODELS.has('vivo') ? MODELS.scenes.vivo : null;
       for (let i = 0; i < n; i++) { const x = (i - (n - 1) / 2) * (W2 / n), y = big ? H * 0.42 : H / 2;
+        if (SN) { for (const nm of ['sn_aro', 'sn_cone']) { const q = new T.Group(); q.add(SN.getObjectByName(nm).clone(true)); q.scale.setScalar(rr + 0.012); q.position.set(x, y, -D / 2); box.add(q); if (nm === 'sn_cone') cones.push(q); } const lr = new T.Mesh(new T.TorusGeometry(rr + 0.022, 0.005, 6, 28), led); lr.position.set(x, y, -D / 2 - 0.004); box.add(lr); continue; }   // v126: alto-falante de verdade (Blender)
         const rim = new T.Mesh(new T.TorusGeometry(rr, 0.016, 8, 24), ring); rim.position.set(x, y, -D / 2 - 0.005); box.add(rim);
         const lr = new T.Mesh(new T.TorusGeometry(rr + 0.022, 0.006, 6, 24), led); lr.position.set(x, y, -D / 2 - 0.004); box.add(lr);
         const cn = new T.Mesh(new T.ConeGeometry(rr * 0.95, 0.09, 24, 1, true), coneM); cn.material.side = T.DoubleSide; cn.rotation.x = Math.PI / 2; cn.position.set(x, y, -D / 2 + 0.04); box.add(cn);
@@ -7679,7 +7757,7 @@ const CARS3D = (() => {
     const [m, f] = MODELS.anota(() => { const q = makeCar0(carId, color, look);
       if (NOVOI[id] && !(look && look.low)) MODELS.has('in_' + id);
       if (novo && look && look.engine) { const c = P.carById(id); MODELS.has('pontas'); MODELS.has(look.volD && VOL3D[look.volD] ? VOL3D[look.volD] : parseInt(c && c.ano) < 1980 ? 'v_antigo' : 'v_esp3'); }   // já pede junto o que só descobriria na segunda montagem
-      return q; }); m.falta = f; return m; }
+      return q; }); m.falta = f; if (!(look && look.low) && typeof SUJO !== 'undefined') try { const wf = m.wheels && m.wheels.find((q) => q.front), wr = m.wheels && m.wheels.find((q) => !q.front); if (wf && wr) { m.zF = wf.g.position.z; m.zR = wr.g.position.z; } if (m.wheels) { const mn = (f) => Math.max(-0.05, Math.min(0, 0.015 - Math.min(9, ...m.wheels.filter((q) => !!q.front === f).map((q) => (q.folga == null ? 9 : q.folga))))); m.arMin = [mn(true), mn(false)]; } SUJO.liga(m); } catch (e) { console.warn('sujeira', e && e.message); } return m; }
   // v124: a escada do Uno (blend/escada.py). As travessas esticam na largura do teto e a garra desce até a borda
   const pecaEsc = (n) => { const q = MODELS.scenes.escada.getObjectByName(n); if (!q) return null; const o = new T.Group(); o.add(q.clone(true)); return o; };
   function tetoEscada(env, v, len) {
@@ -7725,7 +7803,7 @@ const CARS3D = (() => {
     const prog = look.ecu === 'prog';
     const bl = { rF: +rF.toFixed(3), rR: +rR.toFixed(3), scoop: look.turbo && look.turbo !== 'na' || ['v8302', 'v8318', 'ls60'].includes(look.motor), ic: look.ic && look.ic !== 'none',
                  wbar: look.susp === 'arrwb', cage: look.gaiola ? look.gaiola !== 'none' : pneu.startsWith('sl'), peso: look.banco && look.banco !== 'orig' ? 's3' : (look.peso === 's3' ? 's2' : look.peso || 'orig'), ecu: prog, chute: look.chute, low: !!look.low,
-                 nitro: !!(look.nitro && look.nitro !== 'none'), lam: look.sonda === 'wb', som: look.som && look.som !== 'none' ? look.som : null };
+                 nitro: !!(look.nitro && look.nitro !== 'none'), lam: look.sonda === 'wb', som: look.som && look.som !== 'none' && look.som !== 'carreta' ? look.som : null };
     const finId = PFIN[look.fin] ? look.fin : 'metal';
     const paint = applyFin(new T.MeshPhysicalMaterial({ color, side: T.DoubleSide }), finId, color);
     const paintX = applyFin(new T.MeshPhysicalMaterial({ color, vertexColors: true }), finId, color);
@@ -8776,7 +8854,7 @@ const CARS3D = (() => {
     // caixas de roda: meia-casca escura por cima de cada pneu, por dentro da lataria (nada de ver o banco pelo para-lama)
     if (env) for (const w of wheels) {
       w.g.getWorldPosition(wp); const h = wp.clone().applyMatrix4(invB), ax = Math.abs(h.x);
-      let R = w.r + 0.05 + (WELL_EXTRA[car.id] || 0); const topY = env.topAt(Math.sign(h.x) * (ax - 0.05), h.z); if (topY > 0) R = Math.max(w.r + 0.01, Math.min(R, topY - h.y - 0.035));
+      let R = w.r + 0.05 + (WELL_EXTRA[car.id] || 0); const topY = env.topAt(Math.sign(h.x) * (ax - 0.05), h.z); let tb = topY; for (const dz of [-0.12, 0, 0.12]) { const q = env.topAt(Math.sign(h.x) * (ax + 0.03), h.z + dz); if (q > 0.3) tb = Math.min(tb, q); } w.folga = tb > 0.3 ? tb - h.y - w.r : 9; if (topY > 0) R = Math.max(w.r + 0.01, Math.min(R, topY - h.y - 0.035));
       // v108: a casca não pode passar da lataria em nenhum ponto do arco (no Voyage aparecia um risco preto no para-lama, tipo para-barro): mede a lateral em várias alturas e na frente/atrás da roda
       let sMin = 9; for (const ky of [0.3, 0.55, 0.75, 0.9, 1.0]) for (const dz of [-0.6, -0.3, 0, 0.3, 0.6]) { const sw = env.sideAt(h.y + R * ky, h.z + dz * R); if (sw > 0.3) sMin = Math.min(sMin, sw); }
       const xo = Math.max(ax - w.tw / 2 + 0.06, Math.min(ax + w.tw / 2 + 0.02, (sMin < 9 ? sMin : env.sideAt(h.y + R * 0.75, h.z)) - 0.03)), xi = ax - w.tw / 2 - 0.07, wdt = xo - xi;
@@ -8785,9 +8863,12 @@ const CARS3D = (() => {
       // atrás da roda a casca termina junto com a lateral refeita (senão sobra uma aba preta pendurada)
       const ts = cutR ? Math.asin(Math.max(-1, Math.min(1, (fx0.hy + fx0.rearBot - 0.03 - h.y) / R))) : 0.02;   // atrás da roda a casca para na altura do eixo: nada de aba preta (tipo para-barro) aparecendo
       const gf = 0.1, cg = new T.CylinderGeometry(R, R, wdt, 22, 1, true, ts, Math.PI + gf - ts); cg.rotateZ(Math.PI / 2);
+      // v126: a casca e a parede nunca passam do capô (na Saveiro rebaixada saíam duas pontas pretas em cima do capô)
+      const baixa = (g, px) => { const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const t = env.topAt(px + p.getX(i), h.z + p.getZ(i)); if (t > 0.3 && h.y + p.getY(i) > t - 0.045) p.setY(i, t - 0.045 - h.y); } };
+      baixa(cg, Math.sign(h.x) * (xi + wdt / 2));
       const shell = new T.Mesh(cg, wellMat); shell.position.set(Math.sign(h.x) * (xi + wdt / 2), h.y, h.z); shell.receiveShadow = true; shell.userData.cat = 'carroceria'; body.add(shell);
       // v111: a parede de dentro da caixa vira um anel: atrás do aro fica aberto (vê-se freio, suspensão e o vão, como no carro de verdade), sem a placa escura com borda reta
-      const dg = new T.RingGeometry(Math.min(R - 0.04, (w.rimR || w.r * 0.68) + 0.025), R, 22, 1, -gf, Math.PI + gf - ts); dg.rotateY(Math.PI / 2);
+      const dg = new T.RingGeometry(Math.min(R - 0.04, (w.rimR || w.r * 0.68) + 0.025), R, 22, 1, -gf, Math.PI + gf - ts); dg.rotateY(Math.PI / 2); baixa(dg, Math.sign(h.x) * xi);
       const wall = new T.Mesh(dg, wellMat); wall.position.set(Math.sign(h.x) * xi, h.y, h.z); body.add(wall); w.well = [shell, wall, R];
       // lataria refeita em volta do arco onde o modelo veio quebrado (Gol): o pedaço da chapa em volta do arco sai inteiro
       // e entra uma peça nova, lisa, com o arco redondo, que segue a lateral medida na porta e afina até a traseira
@@ -8901,8 +8982,11 @@ const CARS3D = (() => {
         rod(sp.s, [s * k, y - 0.11, z], [ix, y - 0.1, z - 0.2], 0.02, COL.arm); rod(sp.s, [s * k, y - 0.11, z], [ix, y - 0.1, z + 0.17], 0.02, COL.arm);   // bandeja
         ball(sp.s, [ix, y - 0.1, z - 0.2], 0.03, COL.rub); ball(sp.s, [ix, y - 0.1, z + 0.17], 0.03, COL.rub);
         if (lay[0] === 'strut') {   // McPherson: amortecedor da manga até a torre, mola em volta
-          const top = [s * (k - 0.1), y + 0.42, z + 0.03];
-          shock(sp.s, [s * k, y + 0.08, z + 0.01], top, 0.032); coil(sp.s, [s * (k - 0.045), y + 0.18, z + 0.02], [s * (k - 0.09), y + 0.38, z + 0.03], 0.065, 5, 0.008, COL.spring);
+          // v126: o topo da torre fica embaixo do capô (no Saveiro, Audi, Gol e outros a ponta aparecia furando a lataria)
+          const cap = env ? env.topAt(s * (k - 0.1), z + 0.03) : -1, bolsa = look.susp === 'ar', ty = Math.min(y + 0.42, cap > 0.3 ? cap + body.position.y - 0.07 - (bolsa ? 0.055 : 0) : 9), top = [s * (k - 0.1), ty, z + 0.03], f = (ty - y - 0.08) / 0.34;
+          shock(sp.s, [s * k, y + 0.08, z + 0.01], top, 0.032);
+          if (bolsa) { const p = (q) => [s * (k - 0.1 * q), y + 0.08 + (ty - y - 0.08) * q, z + 0.01 + 0.02 * q]; rod(sp.s, p(0.34), p(0.92), 0.062, COL.rub, UCYL); for (const q of [0.45, 0.6, 0.75]) ball(sp.s, p(q), 0.069, 0x1d1d20); rod(sp.s, p(0.92), p(0.99), 0.066, 0xb9bec4, UCYL); }   // bolsa de ar com três gomos e a tampa de alumínio
+          else coil(sp.s, [s * (k - 0.045), y + 0.08 + 0.1 * f, z + 0.02], [s * (k - 0.09), y + 0.08 + 0.3 * f, z + 0.03], 0.065, 5, 0.008, COL.spring);
         } else {                    // bandeja dupla: braço de cima, mola e amortecedor entre a bandeja e o chassi
           rod(sp.s, [s * k, y + 0.15, z], [s * 0.42, y + 0.21, z - 0.12], 0.016, COL.arm); rod(sp.s, [s * k, y + 0.15, z], [s * 0.42, y + 0.21, z + 0.1], 0.016, COL.arm);
           coil(sp.s, [s * (k - 0.17), y - 0.08, z - 0.01], [s * 0.4, y + 0.24, z - 0.01], 0.06, 5, 0.009, COL.spring); shock(sp.s, [s * (k - 0.15), y - 0.07, z + 0.02], [s * 0.38, y + 0.28, z + 0.02], 0.02);
@@ -10380,6 +10464,8 @@ const WORLD = (() => {
     return pode.length;
   }
   const garageSpots = [], garProc = [];
+  // v126: lava-jatos: boca do prédio (x, z), giro (0 = boca para o norte) e o pátio de asfalto
+  const LAVA = [{ x: -92, z: 36, ry: -Math.PI / 2, patio: [-100, -63.5, 27, 45], nome: 'do lado da reta' }, { x: -348, z: 481, ry: 0, patio: [-364, -329.5, 461, 489], nome: 'no posto da rodovia' }];
   // objetos de oficina em 3D nos boxes (quando os modelos carregam)
   let paddockDone = false; const naPrancha = [];   // carros que sobem na prancha quando o caminhão dela chega
   // caminhões, ônibus e picapes das equipes com os modelos 3D baixados (Scania, Marcopolo G7, Actros com prancha, Amarok/S10/Hilux)
@@ -12617,6 +12703,16 @@ const WORLD = (() => {
         const im = new T.InstancedMesh(f.geometry, f.material, flagPts.length), m4 = new T.Matrix4(); flagPts.forEach(([x, z], k) => { m4.makeTranslation(x, 2.6, z + 0.46); im.setMatrixAt(k, m4); }); im.instanceMatrix.needsUpdate = true; im.frustumCulled = false; scene.add(im);
         const gb = f.geometry.clone(); gb.rotateY(Math.PI); const ib = new T.InstancedMesh(gb, f.material, flagPts.length); flagPts.forEach(([x, z], k) => { m4.makeTranslation(x, 2.6, z + 0.46); ib.setMatrixAt(k, m4); }); ib.instanceMatrix.needsUpdate = true; ib.frustumCulled = false; scene.add(ib); };   // v113: verso com o nome legível
       for (let z = z0 + 6; z > z1; z -= 22) flag(xF + 4.5, z, 'RETA 43');
+      // ===== v126: lava-jato (blend/vivo.py): um do lado da reta, com entrada pela rua de retorno, e outro no posto da rodovia
+      for (const L of LAVA) { const c = Math.cos(L.ry), s = Math.sin(L.ry), wx = (x, z) => [L.x + x * c + z * s, L.z - x * s + z * c], bat = (x0, x1, z0, z1, h) => { const a = wx(x0, z0), b = wx(x1, z1); col(a[0], b[0], a[1], b[1], h); };
+        const [px0, px1, pz0, pz1] = L.patio; plane(px0, px1, pz0, pz1, 0xd8d8d8, 0.008, 4, asph, '#3e444b', 'pista'); surf(px0, px1, pz0, pz1); mapData.rects.push({ x0: px0, x1: px1, z0: pz0, z1: pz1, c: '#3e444b' });
+        { const a = wx(-4.8, 0), b = wx(4.8, 7.2); mapData.rects.push({ x0: Math.min(a[0], b[0]), x1: Math.max(a[0], b[0]), z0: Math.min(a[1], b[1]), z1: Math.max(a[1], b[1]), c: '#2a7de0' }); }
+        bat(-4.9, 4.9, 7.1, 7.35, 2.5); bat(-4.9, -4.68, 0.55, 7.2, 2.5); bat(4.68, 4.9, 0.55, 7.2, 2.5); bat(-0.1, 0.1, 1.35, 7.1, 1.6); for (const x of [-4.8, 0, 4.8]) bat(x - 0.1, x + 0.1, 0.05, 0.25, 3.5); bat(-6.1, -5.4, 1.05, 1.55, 2); bat(5.1, 7.1, 1.3, 1.85, 0.9);
+        L.vagas = [-2.35, 2.35].map((x) => { const p = wx(x, 3.75); return { x: p[0], z: p[1], h: Math.PI - L.ry }; }); L.boca = wx(0, -7); L.led = null;
+        obra(['vivo'], () => { const g = new T.Group(), sc = MODELS.scenes.vivo.getObjectByName('lj_predio').clone(true); g.add(sc);
+          sc.traverse((m) => { if (!m.isMesh) return; m.castShadow = true; m.receiveShadow = true; if (m.material.name === 'lj_led') { m.castShadow = false; m.material = new T.MeshBasicMaterial({ color: 0xf6faff }); } });
+          const pl = board(9.4, 0.78, 1504, 125, (c2, w2, h2) => { const q = c2.createLinearGradient(0, 0, w2, 0); q.addColorStop(0, '#0a3f9e'); q.addColorStop(0.5, '#1766d6'); q.addColorStop(1, '#0a3f9e'); c2.fillStyle = q; c2.fillRect(0, 0, w2, h2); c2.fillStyle = '#ffffff'; c2.font = `italic 900 92px ${FONT}`; c2.textAlign = 'center'; c2.textBaseline = 'middle'; c2.fillText('LAVA-JATO RETA 43', w2 / 2, h2 / 2 + 4); c2.fillStyle = '#ffd21a'; c2.font = `800 34px ${FONT}`; c2.textAlign = 'left'; c2.fillText('LAVAGEM', 40, h2 / 2 - 18); c2.fillText('COMPLETA', 40, h2 / 2 + 22); c2.textAlign = 'right'; c2.fillText('CERA E', w2 - 40, h2 / 2 - 18); c2.fillText('PRETINHO', w2 - 40, h2 / 2 + 22); });
+          pl.position.set(0, 3.92, -0.49); pl.rotation.y = Math.PI; g.add(pl); g.position.set(L.x, -0.05, L.z); g.rotation.y = L.ry; scene.add(g); g.updateMatrixWorld(true); L.pronto = true; }, () => Math.hypot(PL.x - L.x, PL.z - L.z) < 700); }
       // ===== MECÂNICA: barracão de zinco com testeira, salinha de recepção na entrada, ferramentas, quadros, rodas na parede e o dinamômetro num canto separado
       { const H = P2.shed, w = H.x1 - H.x0, d = H.z0 - H.z1, hx = (H.x0 + H.x1) / 2, hz = (H.z0 + H.z1) / 2, Hh = 8.5;
         // v103: piso de epóxi cinza com juntas, manchas de óleo e ralos; faixas amarelas de circulação
@@ -12959,7 +13055,7 @@ const WORLD = (() => {
 
   // ---------- carros ----------
   const makeCar = (id, color, look) => CARS3D.makeCar(id, color, look);
-  return { PISTA, cenario, passo, obras, estTick: (dt) => estTick(dt, telaoData), IC, PAD, PR, CITIES: () => [CITY, BR.city, PR.city].filter((c) => c && c.homes && c.homes.length), heightAt, brY, BR, colliders, collide, CITY, setLookFn, setTelao, traffic, setPlayer, trafficHit, laneBusy, LOOP, loopProj, loopAt, LAY, STRIPS, HWY, useStrip, stripAt, build, parkCars, upgradeTrees, decoratePaddock, decorateTrack, update, makeCar, setTree, setScore, setFinish, followSun, collide, onAsphalt, refreshText, camClamp, colliders, mapData, lights };
+  return { LAVA, PISTA, cenario, passo, obras, estTick: (dt) => estTick(dt, telaoData), IC, PAD, PR, CITIES: () => [CITY, BR.city, PR.city].filter((c) => c && c.homes && c.homes.length), heightAt, brY, BR, colliders, collide, CITY, setLookFn, setTelao, traffic, setPlayer, trafficHit, laneBusy, LOOP, loopProj, loopAt, LAY, STRIPS, HWY, useStrip, stripAt, build, parkCars, upgradeTrees, decoratePaddock, decorateTrack, update, makeCar, setTree, setScore, setFinish, followSun, collide, onAsphalt, refreshText, camClamp, colliders, mapData, lights };
 })();
 
 
@@ -13481,7 +13577,7 @@ const NUVEM = (() => {
 
   // ---------- entrada ----------
   const keys = {};
-  const GAME_KEYS = new Set(['Semicolon', 'Period', 'KeyW', 'KeyA', 'KeyS', 'KeyD', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space', 'KeyE', 'KeyQ', 'KeyN', 'KeyM', 'KeyC', 'KeyG', 'KeyR', 'KeyK', 'KeyF', 'KeyT', 'KeyH', 'KeyI', 'KeyU', 'KeyV', 'KeyX', 'KeyL', 'KeyB', 'KeyZ', 'KeyY', 'KeyJ', 'KeyO', 'ShiftLeft', 'ShiftRight', 'ControlLeft', 'ControlRight', 'Escape', 'Enter']);
+  const GAME_KEYS = new Set(['Equal', 'Minus', 'Semicolon', 'Period', 'KeyW', 'KeyA', 'KeyS', 'KeyD', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space', 'KeyE', 'KeyQ', 'KeyN', 'KeyM', 'KeyC', 'KeyG', 'KeyR', 'KeyK', 'KeyF', 'KeyT', 'KeyH', 'KeyI', 'KeyU', 'KeyV', 'KeyX', 'KeyL', 'KeyB', 'KeyZ', 'KeyY', 'KeyJ', 'KeyO', 'ShiftLeft', 'ShiftRight', 'ControlLeft', 'ControlRight', 'Escape', 'Enter']);
   const typing = (e) => { const t = e.target; return t && (t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA'); };
   // ---------- teclas configuráveis: cada ação tem a tecla padrão (usada no código) e a tecla que o jogador escolheu ----------
   const ACOES = [
@@ -13490,7 +13586,7 @@ const NUVEM = (() => {
     ['nitro', 'ShiftLeft', 'Nitro (segure com o pé no fundo). Parado na marcha lenta: purge. A pé: correr'], ['sobe', 'KeyE', 'Subir marcha no manual'], ['desce', 'KeyQ', 'Reduzir marcha no manual (R, N, 1ª, 2ª...)'],
     ['neutro', 'KeyB', 'Neutro na hora: acelera à vontade parado. De novo engata'], ['embreagem', 'ControlLeft', 'Embreagem: segurando, o motor solta das rodas (acelera à vontade e troca marcha sem tranco). Soltando com giro alto, o carro sai patinando'], ['cambio', 'KeyM', 'Câmbio automático ou manual'],
     ['partida', 'KeyK', 'Partida no motor apagado. Com o motor ligado e o carro parado: chama um racha na rodovia de qualquer lugar'], ['pq', 'KeyZ', 'Paraquedas: aperta uma vez abre, aperta de novo recolhe'],
-    ['sair', 'KeyY', 'Sair do carro e andar a pé. Perto da porta: entrar'], ['chamar', 'Semicolon', 'Chamar um carro seu (mesmo com o outro guardado na vaga): ele aparece do seu lado'], ['som', 'KeyJ', 'Ligar e desligar o som automotivo'],
+    ['sair', 'KeyY', 'Sair do carro e andar a pé. Perto da porta: entrar'], ['chamar', 'Semicolon', 'Chamar um carro seu (mesmo com o outro guardado na vaga): ele aparece do seu lado'], ['som', 'KeyJ', 'Ligar e desligar o som automotivo'], ['arsobe', 'Equal', 'Suspensão a ar: segure para levantar (a qualquer momento)'], ['ardesce', 'Minus', 'Suspensão a ar: segure para abaixar'],
     ['oficina', 'KeyG', 'Oficina (no elevador da Mecânica; longe dela, aperte duas vezes para ir até lá)'], ['corrida', 'KeyF', 'Configurar corrida e adversário'], ['fila', 'KeyV', 'Ir direto para a fila'], ['box', 'KeyR', 'Voltar para a sua caixa no paddock'],
     ['camera', 'KeyC', 'Trocar câmera'], ['mapa', 'KeyN', 'Mostrar ou esconder o mapa'], ['hora', 'KeyL', 'Passar a hora do dia'],
     ['painel', 'KeyI', 'Injeção no painel (com Shift abre a tela completa)'], ['pagina', 'KeyU', 'Trocar a página do painel'],
@@ -13593,7 +13689,7 @@ const NUVEM = (() => {
       case 'KeyU': ftPage = (ftPage + 1) % 2; try { prof.settings.ftPage = ftPage; save(); } catch (e) { /* segue */ } break;
       case 'KeyV': if (me.mode !== 'race') goQueue(); break;
       case 'Escape': if (replay.on) stopReplay(); else if (!$('#slip').hidden) hideSlip(); else openPause(); break;
-      case 'Enter': hideSlip(); break;
+      case 'Enter': if (!$('#slip').hidden) hideSlip(); else vivoEnter(); break;
     }
   }
 
@@ -13758,7 +13854,7 @@ const NUVEM = (() => {
     }
     // a câmera de fora fica um pouco para trás quando o carro arranca (atraso do "cinegrafista") e volta sozinha
     const lenK = clamp(((me.mesh && me.mesh.len) || 4.2) / 4.1, 0.95, 1.4);   // carro comprido (Camaro, M4, Caravan): a câmera vai mais para trás para caber o carro inteiro
-    const dist = (mode === 1 ? cam.dist * 2.1 : cam.dist) * lenK * (1 + clamp(punch, 0, 2.5) * 0.015);   // quase sem atraso: o carro fica no centro da tela
+    const dist = ((mode === 1 ? cam.dist * 2.1 : cam.dist) + (cam.crK = (cam.crK || 0) + ((minhaCarreta ? 4.2 : 0) - (cam.crK || 0)) * Math.min(1, dt * 3))) * lenK * (1 + clamp(punch, 0, 2.5) * 0.015);   // quase sem atraso: o carro fica no centro da tela
     const a = cam.fh + cam.yaw, hd = dist * Math.cos(cam.pitch), cy = 0.9 + dist * Math.sin(cam.pitch) + 0.7;
     let cx = me.x - Math.sin(a) * hd, cz = me.z + Math.cos(a) * hd;
     let cy2 = cy; const k = W.camClamp(me.x, me.z, cx, cz, cy + (me.y || 0));
@@ -14403,7 +14499,7 @@ const NUVEM = (() => {
     for (let i = 1; i * hz < 110; i++) { s += som.data[i]; n++; } const b = n ? s / n / 255 : 0;
     som.bass += (b - som.bass) * Math.min(1, dt * 18);
     const far = foot ? Math.hypot(foot.x - me.x, foot.z - me.z) : 0;   // mais alto perto do carro; o paredão tem mais grave
-    som.bassF.gain.value = kind === 'paredao' ? 12 : 7; som.gain.gain.value = clamp(1 - far / 60, 0.05, 1) * (kind === 'paredao' ? 0.9 : 0.7) * volK('volMusica');
+    som.bassF.gain.value = kind === 'trio' ? 7 : 12; som.gain.gain.value = clamp(1 - far / 60, 0.05, 1) * (kind === 'trio' ? 0.7 : 0.9) * volK('volMusica');
     const k = Math.max(0, som.bass - 0.45) * (kind === 'paredao' ? 2.2 : 1.3);
     if (m.som) m.som(som.bass);
     m.body.position.y += k * 0.006 * Math.sin(now() * 60); m.body.rotation.x += k * 0.002 * Math.sin(now() * 47);   // o carro treme na batida
@@ -14828,9 +14924,10 @@ const NUVEM = (() => {
       }
       return;
     }
-    if (prof.ladOn && !prof.event) {   // v108: escada da Reta 43
+    if (vivoFila(lane)) return;   // v126: evento ao vivo ou fantasma
+    if (prof.ladOn && !prof.event) {   // v108: escada da Reta 43 (v126: a Lista)
       const L = ladList(), opp = L[ladRung()], need = 4, left = Math.max(0, need - me.qT);
-      if (opp) { setPrompt(`<span class="big wait">Escada da Reta 43 · degrau ${ladRung() + 1} de ${L.length}</span>Contra ${esc(cpuLabel(opp))} · 201 m · largando em ${Math.ceil(left)} s`);
+      if (opp) { setPrompt(`<span class="big wait">A Lista · valendo o ${posTxt(listaPosDe(ladRung()))} lugar</span>Contra ${esc(cpuLabel(opp))} · 201 m · largando em ${Math.ceil(left)} s`);
         if (me.qT >= need) startRace({ lane, rival: opp, dist: 201, track: 'prep', ev: true, lad: true }); return; }
     }
     const ev = prof.event;
@@ -14877,7 +14974,8 @@ const NUVEM = (() => {
     race = { lane: o.lane, other: o.lane === 'green' ? 'blue' : 'green', dist, track, tree, sim, d: dr.d, t: dr.t, treeAt, green,
              simT: tNow, events: [], launch: !!(keys.Space || keys.KeyX) && ctl(), releaseT: null, rt: null, foul: false, sixty: null, eighth: null,
              et: null, trap: null, log: [], nextLog: 0, rival: null, fin: false, finAt: null, id: o.id || null, result: null, carId: prof.current, cleanAt: null, assistRt: rnd(0.11, 0.2),
-             ev: !!o.ev, lad: !!o.lad, bet: 0, bk, wEv: [], wOn: !!(keys.KeyW || keys.ArrowUp || touch.ArrowUp), staging: manual, stT: tNow, creep: 0, front: manual ? 1.9 : 0, pre: !manual, stage: !manual, still: 0, rec: [], startT: tNow, roll, vary, hot: hot0, twoT: 0 };
+             ev: !!o.ev, lad: !!o.lad, vivo: o.vivo || null, z0f: me.mesh.len / 2, bet: 0, bk, wEv: [], wOn: !!(keys.KeyW || keys.ArrowUp || touch.ArrowUp), staging: manual, stT: tNow, creep: 0, front: manual ? 1.9 : 0, pre: !manual, stage: !manual, still: 0, rec: [], startT: tNow, roll, vary, hot: hot0, twoT: 0 };
+    if (o.fan) try { fanLarga(race, o.fan); } catch (e) { console.warn('fantasma', e && e.message); }
     if (o.net) race.rival = { kind: 'friend', peer: o.net.peer, lane: race.other, res: null };
     else if (o.rival && S.CPU[o.rival]) race.rival = makeCpu(o.rival, race.other, track, dist, green - hcMe + (bk ? bk.hcOp : 0), roll);
     if (bk) toast(`Bracket: você cravou ${fmt(bk.me, 2)} s, ${cpuLabel(o.rival)} cravou ${fmt(bk.op, 2)} s. ${bk.hcMe > 0 ? `Ele larga ${fmt(bk.hcMe)} s antes.` : bk.hcOp > 0 ? `Você larga ${fmt(bk.hcOp)} s antes.` : 'Largam juntos.'} Andar abaixo da cravada é quebra (breakout).`, 7000);
@@ -15011,6 +15109,7 @@ const NUVEM = (() => {
       cp.mesh.fire((cs.car.boostMax > 0 && cs.held && cs.limiting && Math.random() < 0.6) || (cs.shiftT > 0 && cs.thr > 0.5 && Math.random() < 0.8), rnd(0.7, 1.3));
       if (cs.finished && cs.v < 0.5) removeCpu(cp);
     }
+    if (r.fan) fanPasso(r, tNow);
     if (r.fin && !r.result) tryFinalize(tNow);
     // limpeza
     if (r.result && me.mode === 'roam' && (!cp || cp.gone || tNow > (r.cleanAt || 0))) {
@@ -15079,6 +15178,7 @@ const NUVEM = (() => {
       if ((P.AIR.p || 1) !== 1) rec.fz = P.AIR.p; prof.bests[key] = rec; if ((P.AIR.p || 1) === 1) pushBest(key, rec);
     }
     { const c = cur(); if (r.carId === prof.current) { const was = c.dano || 0; c.dano = Math.min(1.2, r.sim.dmg || 0); if (c.dano >= 1 && was < 1) toast('O motor quebrou! Volte ao box e retifique na oficina.', 6000); else if (c.dano - was > 0.05) toast(`Batida de pino! O motor gastou ${Math.round((c.dano - was) * 100)}%. Veja o datalogger na injeção (I).`, 6000); rederive(); } }
+    if (pb) fanGuarda(key, r);   // v126: a passada fica gravada para virar fantasma
     if (r.log.length) { lastLog = { log: r.log.slice(0, 1500), car: r.carId, dist: r.dist, track: r.track, et: r.et }; store.set('lastlog', lastLog); }
     save();
     // placares da pista
@@ -15088,7 +15188,7 @@ const NUVEM = (() => {
     else W.setScore(r.other, null);
     try { if ((P.AIR.p || 1) === 1) goalsCheck(r, result); } catch (e) { console.warn('metas', e); }
     try { evAfter(r, result); } catch (e) { console.warn('evento', e); }
-    try { ladAfter(r, result); } catch (e) { console.warn('escada', e); }
+    try { ladAfter(r, result); vivoDepois(r, result); semDepois(r, result); fanDepois(r); } catch (e) { console.warn('escada', e); }
     showSlip(r, result, pay, pb, prev);
     setPrompt('');
     if (result === 'win') ding();
@@ -15277,8 +15377,9 @@ const NUVEM = (() => {
     if (id === 'panfleto' && !foot) toast('Panfletagem: pare o carro e saia com Y para começar', 4000);
   }
   function endJob() { if (!job) return; if (job.mk) scene.remove(job.mk); if (job.pax) scene.remove(job.pax.root); job = null; const e = $('#jobhud'); if (e) e.style.display = 'none'; }
-  function cancelJob(quiet) { if (!job) return; endJob(); if (!quiet) toast('Trabalho cancelado', 1800); }
+  function cancelJob(quiet) { if (!job) return; if (job.ev) ev43.ativo = null; endJob(); if (!quiet) toast('Trabalho cancelado', 1800); }
   function payJob() {
+    if (job.ev) { const q = job; endJob(); evJobFim(q); return; }
     const j = job, left = Math.max(0, j.lim - (now() - j.t0)) / j.lim; let pay = j.base, extra = '';
     if (j.id === 'entrega' || j.id === 'frete') { const k = Math.max(0.3, 1 - j.dmg * (j.id === 'frete' ? 0.15 : 0.2)); pay *= k; if (j.dmg) extra += ` · ${j.dmg} batida(s)`; if (left > 0.4) { pay *= 1.25; extra += ' · bônus de rapidez'; } }
     if (j.id === 'malote' && left > 0.3) { pay *= 1.2; extra += ' · bônus de rapidez'; }
@@ -15303,7 +15404,7 @@ const NUVEM = (() => {
   function jobTick(dt) {
     if (!job) return; const j = job, st = j.steps[j.i]; if (!st) { payJob(); return; }
     const P = jobPos(), d = dst(P, st.p), rem = j.lim - (now() - j.t0), kmh = Math.abs(me.v) * 3.6;
-    if (rem <= 0) { toast(`Tempo esgotado: ${j.title} não foi concluído.`, 4500); endJob(); return; }
+    if (rem <= 0) { if (j.ev) { endJob(); evJobPerde(`${j.title}: o tempo acabou. Daqui a pouco aparece outro evento.`); return; } toast(`Tempo esgotado: ${j.title} não foi concluído.`, 4500); endJob(); return; }
     if ((me.crashT || 0) > j.crash) { j.crash = me.crashT; if (j.id === 'malote' && j.i > 0) { toast('Bateu com o malote: a segurança reteve os valores. Trabalho encerrado sem pagamento.', 5000); endJob(); return; }
       if (j.steps[j.i] && j.steps[j.i].carry) { if (j.id === 'app' || j.id === 'viagem') { j.stars = Math.max(1, j.stars - 1); toast('O passageiro não gostou da batida: −1 estrela', 2000); } else if (j.dmg != null) { j.dmg++; toast(j.id === 'frete' ? 'Bateu: parte da carga estragou' : 'Bateu: o pedido amassou', 1800); } } }
     if ((j.id === 'app' || j.id === 'viagem') && st.carry && !foot && kmh > (j.id === 'viagem' ? 120 : 90)) { j.spd += dt; if (j.spd > 3) { j.spd = 0; j.stars = Math.max(1, j.stars - 0.5); toast('Passageiro com medo da velocidade: −½ estrela', 1800); } }
@@ -15448,6 +15549,7 @@ const NUVEM = (() => {
     ['🏁', 'Largada (fila da reta)', () => goQueue()],
     ['🅿️', 'Seu box no paddock', () => teleportBox()],
     ['🔧', 'Mecânica', () => tpTo(-127, -56, -Math.PI / 2, 'Mecânica')],
+    ['🧽', 'Lava-jato', () => { const L = W.LAVA[0]; tpTo(L.boca[0], L.boca[1], L.vagas[0].h, 'Lava-jato: entre num dos boxes e pare'); }],
     ['🏙️', 'Santa Aurora', () => tpTo(W.CITY.rx - 4, W.CITY.z0 + 12, Math.PI, 'Santa Aurora! Ande rápido para ganhar dinheiro.')],
     ['🌴', 'Vale do Sol', () => tpTo(W.BR.city.x0 + 26, W.BR.zc + 2.5, Math.PI / 2, 'Vale do Sol')],
     ['⚓', 'Porto Esperança', () => tpTo(W.PR.city.x1 - 8, W.PR.zc - 2.5, -Math.PI / 2, 'Porto Esperança')],
@@ -15649,10 +15751,10 @@ const NUVEM = (() => {
     const c = cur();
     const pr = { v: 2, uid: net.uid || null, nm: cleanNick(prof.settings.nick) || (conta ? cleanNick(conta.nome) : null) || null, car: prof.current, color: c.color, look: Object.assign(lookOf(c.parts), { fin: c.fin, rcor: c.rcor, rfin: c.rfin, vis: visOf(c) }), x: +me.x.toFixed(2), z: +me.z.toFixed(2), h: +me.h.toFixed(3), sp: +me.v.toFixed(2),
                  pt: +(me.pitch || 0).toFixed(3), sr: +(me.steer || 0).toFixed(2), ts: Date.now(), rp: Math.round(me.rpm || 0), wh: +(me.wh || 0).toFixed(3), ch: me.chute ? [+me.chute.k.toFixed(2), +me.chute.t.toFixed(2), me.chute.ground ? 1 : 0] : null,
-                 mode: me.mode === 'race' ? 'race' : me.q ? 'queue' : 'roam', q: me.q || null, strip: LAY.stripIdx, race: net.myRace || null, res: net.myRes || null, bet: me.q ? (me.betOffer || 0) : 0, sa: som.on && som.radio && (c.parts.som || 'none') !== 'none' ? [somFonte(), c.parts.som === 'paredao' ? 1 : 0, som.t0 || 0] : null,
+                 mode: me.mode === 'race' ? 'race' : me.q ? 'queue' : 'roam', q: me.q || null, strip: LAY.stripIdx, race: net.myRace || null, res: net.myRes || null, bet: me.q ? (me.betOffer || 0) : 0, sa: som.on && som.radio && (c.parts.som || 'none') !== 'none' ? [somFonte(), c.parts.som === 'paredao' || c.parts.som === 'carreta' ? 1 : 0, som.t0 || 0] : null,
                  ape: foot ? [+foot.x.toFixed(2), +foot.z.toFixed(2), +foot.h.toFixed(2), +(foot.v || 0).toFixed(2), +((foot.gy || 0) + (foot.y || 0)).toFixed(2)] : null, pil: pilotPub(),
                  emp: emp.lent ? emp.lent.peer : null, empDe: emp.key && emp.from ? { p: emp.from } : null,
-                 bx: PADD ? myBox() : null, expo: PADD ? padPub() : null,
+                 ...vivoPres(), bx: PADD ? myBox() : null, expo: PADD ? padPub() : null,
                  pk: emp.own ? { car: P.baseId(emp.own.key), color: (prof.cars[emp.own.key] || {}).color, x: +emp.own.x.toFixed(2), z: +emp.own.z.toFixed(2), h: +emp.own.h.toFixed(3) } : null };
     net.room.presence(pr).catch(() => {});
   }
@@ -15664,7 +15766,7 @@ const NUVEM = (() => {
              rodaD: one(l.rodaD, ['igual', 'fina'], 'igual'), pneuD: one(l.pneuD, ['padrao', 'igual'].concat(Object.keys(P.TIRES)), 'padrao'), acab: one(l.acab, Object.keys(CARS3D.FIN).concat('padrao'), 'padrao'), gaiola: one(l.gaiola, ['none', 'meia', 'full'], 'none'),
              nitro: one(l.nitro, ['none', 'n75', 'n150', 'n250'], 'none'), ecu: one(l.ecu, ['orig', 'remap', 'prog'], 'orig'), peso: one(l.peso, ['orig', 's1', 's2', 's3'], 'orig'), capo: one(l.capo, ['orig', 'sem', 'semfrente'], 'orig'), lat: one(l.lat, ['orig', 'fibra', 'carbono'], 'orig'), freio: one(l.freio, ['orig', 'disco', 'para', 'carbono'], 'orig'), cilN: one(l.cilN, ['c5', 'c10', 'c15'], 'c5'), dif: one(l.dif, ['aberto', 'bloc'], 'aberto'), tracao: one(l.tracao, ['orig', 'awd', 'rwd', 'fwd'], 'orig'), cardan: one(l.cardan, ['orig', 'alu'], 'orig'),
              banco: one(l.banco, ['orig', 'concha', 'semi', 'carbono', 'alu'], 'orig'), motor: P.ENGINES[l.motor] ? l.motor : null, chute: l.chute === true ? 'cruz' : one(l.chute, ['cruz', 'duplo', 'quad', 'red'], null), wbar: one(l.wbar, ['fixa', 'mola'], null),
-             esc: one(l.esc, ['orig', 'esp', 'dp', 'lateral', 'pchoque', 'pdiant', 'capo'], 'orig'), kit: one(l.kit, Object.keys(BODYKIT.KITS), 'orig'), kitCor: one(l.kitCor, Object.keys(BODYKIT.KITCOR), 'carro'), pont: one(l.pont, Object.keys(BODYKIT.PONT), 'auto'), vidro: one(l.vidro, Object.keys(CARS3D.VIDRO), 'orig'), teto: one(l.teto, ['none', 'escada'], 'none'), volD: one(l.volD, Object.keys(CARS3D.VOLANTES || {}), 'orig'), engate: one(l.engate, ['orig', 'curto', 'dentes', 'pneu'], 'orig'), cambio: one(l.cambio, ['stock', 'seq5', 'pg2', 'dct6'], 'stock'), neon: one(l.neon, Object.keys(CARS3D.NEON || {}), 'none'), letra: one(l.letra, ['auto', 'relevo', 'branca', 'amarela', 'vermelha', 'faixa'], 'auto'), rep: one(l.rep, ['', 'shark'], ''),
+             esc: one(l.esc, ['orig', 'esp', 'dp', 'lateral', 'pchoque', 'pdiant', 'capo'], 'orig'), kit: one(l.kit, Object.keys(BODYKIT.KITS), 'orig'), kitCor: one(l.kitCor, Object.keys(BODYKIT.KITCOR), 'carro'), pont: one(l.pont, Object.keys(BODYKIT.PONT), 'auto'), vidro: one(l.vidro, Object.keys(CARS3D.VIDRO), 'orig'), teto: one(l.teto, ['none', 'escada'], 'none'), som: one(l.som, ['none', 'trio', 'paredao', 'carreta'], 'none'), volD: one(l.volD, Object.keys(CARS3D.VOLANTES || {}), 'orig'), engate: one(l.engate, ['orig', 'curto', 'dentes', 'pneu'], 'orig'), cambio: one(l.cambio, ['stock', 'seq5', 'pg2', 'dct6'], 'stock'), neon: one(l.neon, Object.keys(CARS3D.NEON || {}), 'none'), letra: one(l.letra, ['auto', 'relevo', 'branca', 'amarela', 'vermelha', 'faixa'], 'auto'), rep: one(l.rep, ['', 'shark'], ''),
              fin: one(l.fin, Object.keys(CARS3D.PFIN), 'metal'), rcor: typeof l.rcor === 'string' && /^#[0-9a-f]{6}$/i.test(l.rcor) ? l.rcor : null, rfin: one(l.rfin, Object.keys(CARS3D.RFIN), 'brilho'),
              vis: l.vis && typeof l.vis === 'object' ? (() => { const o = { camF: +l.vis.camF || 0, camR: +l.vis.camR || 0, alt: +l.vis.alt || 0, altF: +l.vis.altF || 0, altR: +l.vis.altR || 0 };
                for (const k of ['aro', 'perfil', 'larg']) for (const a of ['', 'F', 'R']) if (l.vis[k + a] != null && isFinite(+l.vis[k + a])) o[k + a] = +l.vis[k + a];
@@ -15721,6 +15823,7 @@ const NUVEM = (() => {
       placeMesh(o.mesh, o.x, o.z, o.h); o.mesh.spin(o.wheel, o.sr * 1.2);
       try { remoteRadio(p, o.x, o.z); } catch (e) { /* sem som */ }
       if (o.mesh.body) o.mesh.body.rotation.x = (o.mesh.rake || 0) + o.pt;
+      try { vivoRemoto(p, o, dt); } catch (e) { /* segue */ }
       if (typeof DRAGP !== 'undefined') { const whT = isFinite(pr.wh) ? clamp(+pr.wh, 0, 0.6) : 0; o.wh = (o.wh || 0) + (whT - (o.wh || 0)) * Math.min(1, dt * 12);
         const ch = Array.isArray(pr.ch) && pr.ch.length === 3 ? { k: clamp(+pr.ch[0] || 0, 0, 1.2), t: clamp(+pr.ch[1] || 0, 0, 60), ground: !!pr.ch[2], open: true } : null;
         DRAGP.pose(o.mesh, o.wh, ch, spd, dt); }
@@ -15819,7 +15922,7 @@ const NUVEM = (() => {
     contaGuarda({ id: 's' + CONTA.norm(r.nome), nome: r.nome, k: r.token, sb: 1, fica }); const b = sbBase(), aqui = profLe(), la = r.prog ? validProfile(r.prog) : null;
     if (aqui && r.at === b.at && aqui.updatedAt > b.up) contaUsa(aqui, ''); else { sbBase({ at: r.at, up: la ? la.updatedAt : 0 }); contaUsa(la, ''); } contaLiga(); return null; }
   async function sbSenha(nova) { let r; try { r = await NUVEM.pede('conta_senha', { p_token: conta.k, p_nova: nova }); } catch (e) { return NEUTRO; } if (!r.token) return SBERRO[r.erro] || 'Entre de novo na conta para trocar a senha.'; contaGuarda(Object.assign({}, conta, { k: r.token })); return null; }
-  async function sbRank() { try { const L = await NUVEM.pede('ranking'); cloud.docs = L.map((x) => ({ id: x.nome, data: { runs: x.runs, crew: x.crew } })); cloud.user = { profiles: async (ids) => Object.fromEntries(ids.map((i) => [i, { name: i }])) }; cloud.me = conta ? conta.nome : null; cloud.state = 'ok'; } catch (e) { cloud.state = 'error'; } if (modal.kind === 'rank') renderRanking(); }
+  async function sbRank() { try { const L = await NUVEM.pede('ranking'); cloud.docs = L.map((x) => ({ id: x.nome, data: { runs: x.runs, crew: x.crew, sem: x.sem, lad: x.lad, wins: x.wins } })); cloud.user = { profiles: async (ids) => Object.fromEntries(ids.map((i) => [i, { name: i }])) }; cloud.me = conta ? conta.nome : null; cloud.state = 'ok'; } catch (e) { cloud.state = 'error'; } if (modal.kind === 'rank') renderRanking(); }
   async function contaNuvem() { if (NUVEM.usa) return true; for (let i = 0; i < 110 && !cloud.db && cloud.state !== 'off'; i++) await new Promise((r) => setTimeout(r, 100)); return !!cloud.db; }
   async function contaSalva(zera) {
     if (NUVEM.usa) return sbSalva(zera);
@@ -15919,14 +16022,14 @@ const NUVEM = (() => {
     const runs = Object.assign({}, (cloud.myDoc && cloud.myDoc.runs) || {});
     if (runs[key] && runs[key].et <= rec.et) return;
     runs[key] = rec;
-    cloud.pending = { runs, crew: crewPub(), updatedAt: Date.now() }; cloud.myDoc = cloud.pending;
+    cloud.pending = { runs, crew: crewPub(), ...vivoPub(), updatedAt: Date.now() }; cloud.myDoc = cloud.pending;
     cloudWrite();
   }
   // equipe com o amigo: nome igual nos dois jogos = mesma equipe; os pontos de cada um somam no ranking de equipes
   function crewPub() { const c = prof && prof.crew; return c && c.name ? { name: String(c.name).slice(0, 24), pts: Math.max(0, Math.round(c.pts || 0)) } : null; }
   function pushCrew() {
     if (!cloud.db || !cloud.me || cloud.readOnly || cloud.state !== 'ok') return;
-    cloud.pending = { runs: Object.assign({}, (cloud.myDoc && cloud.myDoc.runs) || {}), crew: crewPub(), updatedAt: Date.now() }; cloud.myDoc = cloud.pending;
+    cloud.pending = { runs: Object.assign({}, (cloud.myDoc && cloud.myDoc.runs) || {}), crew: crewPub(), ...vivoPub(), updatedAt: Date.now() }; cloud.myDoc = cloud.pending;
     cloudWrite();
   }
   function crewAdd(n, why) {
@@ -16200,7 +16303,7 @@ const NUVEM = (() => {
         else if (nearPremium()) setPrompt('<b>Concessionária Aurora Premium</b>. Pare e aperte <b>G</b> para ver os carros top de linha');
         else if (comEscada()) setPrompt(nearQueue() ? '<span class="big wait">Com escada não vale</span>Uno com escada no teto não compete: seria covardia. Tire a escada em Oficina → Carroceria para correr' : '');
         else if (nearQueue()) setPrompt('Pare dentro do retângulo <b>verde</b> ou <b>azul</b>, de frente para a reta');
-        else if (Math.hypot(me.x, me.z - 64) > 60 && !inBox() && !(PADD && me.x < -60 && me.x > -170 && me.z < 0 && me.z > -130) && !inCity(me.x, me.z) && !job) setPrompt('Aperte <b>V</b> para ir direto para a fila ou siga o <b>F</b> verde no radar');
+        else if (Math.hypot(me.x, me.z - 64) > 60 && !inBox() && !(PADD && me.x < -60 && me.x > -170 && me.z < 0 && me.z > -130) && !inCity(me.x, me.z) && !job && !lavaAqui && !lava) setPrompt('Aperte <b>V</b> para ir direto para a fila ou siga o <b>F</b> verde no radar');
         else if (me.z < -950 && Math.abs(me.x) < 90) setPrompt('Volte pela pista de retorno, à esquerda, até o paddock');
         else setPrompt('');
       }
@@ -16231,6 +16334,7 @@ const NUVEM = (() => {
     for (const o of net.meshes.values()) tri(X(o.x), Y(o.z), o.h, '#9fe6ff', 6);
     if (race && race.rival && race.rival.kind === 'cpu' && !race.rival.gone) tri(X(race.rival.x), Y(race.rival.z0 - race.rival.sim.x), 0, '#ff7a6b', 6);
     if (job && job.steps[job.i]) { const p = job.steps[job.i].p; mapX.fillStyle = '#ffc21a'; mapX.beginPath(); mapX.arc(X(p[0]), Y(p[1]), 7, 0, Math.PI * 2); mapX.fill(); }
+    for (const L of W.LAVA || []) { const x = X(L.x), y = Y(L.z); if (Math.hypot(x - cx, y - cy) > w / 2) continue; mapX.fillStyle = '#2a8cff'; mapX.beginPath(); mapX.arc(x, y, 8, 0, Math.PI * 2); mapX.fill(); mapX.fillStyle = '#fff'; mapX.beginPath(); mapX.moveTo(x, y - 5); mapX.quadraticCurveTo(x + 5, y + 1, x, y + 5); mapX.quadraticCurveTo(x - 5, y + 1, x, y - 5); mapX.fill(); }
     tri(cx, cy, me.h, '#ffffff', 7);
     mapX.restore();
     // setas para o box e para a fila quando estão fora do radar
@@ -17838,29 +17942,15 @@ const NUVEM = (() => {
     if (!r.lad) return; prof.lad = prof.lad || { rung: 0, tries: 0, rei: 0 }; const L = ladList(), i = ladRung();
     prof.lad.tries++;
     if (result === 'win') { const pr = ladPrize(i); prof.money += pr; prof.lad.rung = i + 1;
-      if (prof.lad.rung >= L.length) { prof.lad.rei = (prof.lad.rei || 0) + 1; prof.money += 100000; prof.ladOn = false; toast(`Você venceu a escada inteira: REI DA RETA! Prêmio do degrau ${brl(pr)} + bônus de ${brl(100000)}.`, 9000); ding(); }
-      else toast(`Subiu para o degrau ${prof.lad.rung + 1}! Prêmio de ${brl(pr)}. Próximo: ${cpuLabel(L[prof.lad.rung])}.`, 7000); }
-    else toast(`Não foi dessa vez: você segue no degrau ${i + 1}. Acerte o carro e tente de novo.`, 6000);
-    save(); renderHudTop();
-  }
-  function openEscada(b) {
-    const L = ladList(), i = ladRung(), box = el('div', 'note'); box.style.marginTop = '14px';
-    const t = el('b', '', `Escada da Reta 43 · você está no degrau ${Math.min(i + 1, L.length)} de ${L.length}${prof.lad && prof.lad.rei ? ` · Rei da Reta ${prof.lad.rei}x` : ''}`); box.appendChild(t);
-    box.appendChild(el('div', 'muted', 'Um piloto por degrau, do mais lento ao mais rápido. Ganhou, sobe e leva o prêmio; perdeu, tenta de novo. Vencendo o último: bônus de ' + brl(100000) + '.'));
-    const tb = el('div'); tb.style.cssText = 'display:grid;grid-template-columns:34px 1fr 76px 90px;gap:2px 8px;margin:8px 0;font-size:13px;max-height:260px;overflow:auto';
-    L.forEach((k, j) => { const st = j < i ? '✓' : j === i ? '►' : '·', cor = j < i ? '#2fd37c' : j === i ? '#ffd21a' : '#8d9fb1';
-      const c1 = el('span', '', `${st} ${j + 1}`), c2 = el('span', '', S.CPU[k].nome.replace(/^[^:]+: /, '')), c3 = el('span', '', fmt(cpuEt(k, 'prep', 201)) + ' s'), c4 = el('span', '', brl(ladPrize(j)));
-      for (const c of [c1, c2, c3, c4]) { c.style.color = cor; tb.appendChild(c); } });
-    box.appendChild(tb);
-    const g = el('div'); g.style.cssText = 'display:flex;gap:8px';
-    if (i < L.length) { const b1 = el('button', 'btn pri', prof.ladOn ? 'Ir para a largada (degrau ' + (i + 1) + ')' : 'Correr o degrau ' + (i + 1)); b1.onclick = () => { if (prof.event) { toast('Termine ou desista do evento antes'); return; } prof.ladOn = true; save(); closeModal(); goQueue(); toast(`Escada: degrau ${i + 1} contra ${cpuLabel(L[i])}. Vá para a fila.`, 5000); }; g.appendChild(b1); }
-    if (prof.ladOn) { const b2 = el('button', 'btn', 'Sair da escada (guarda o degrau)'); b2.onclick = () => { prof.ladOn = false; save(); openEventos(); }; g.appendChild(b2); }
-    if (i >= L.length) { const b3 = el('button', 'btn', 'Recomeçar a escada'); b3.onclick = () => { prof.lad.rung = 0; save(); openEventos(); }; g.appendChild(b3); }
-    box.appendChild(g); b.appendChild(box);
+      const ps = listaPos(); if (ps === 10) goalHit('lista'); if (prof.lad.rung >= L.length) { goalHit('numero1'); prof.ladOn = false; const jaRei = prof.lad.rei || 0; prof.lad.rei = jaRei + 1; const bn = jaRei ? 15000 : 100000; prof.money += bn; toast(`Você é o NÚMERO 1 da Lista! Prêmio de ${brl(pr)} + bônus de ${brl(bn)}. Agora segura: vão querer o seu lugar.`, 9000); ding(); }
+      else toast(ps === 10 ? `Você ENTROU NA LISTA: é o 10º! Prêmio de ${brl(pr)}.` : `Agora você é o ${posTxt(ps)}! Prêmio de ${brl(pr)}. Próximo: ${cpuLabel(L[prof.lad.rung])}.`, 7000); }
+    else toast(`Não foi dessa vez: você segue em ${posTxt(listaPos())}. Acerte o carro e chame de novo.`, 6000);
+    save(); renderHudTop(); pushCrew();
   }
   function openEventos() {
-    openModal('eventos', true); head('Eventos com <span>eliminatórias</span>');
+    openModal('eventos', true); head('Eventos e <span>a Lista</span>');
     const b = el('div', 'mbody'); mbox.appendChild(b); const ev = prof.event;
+    if (!ev) { semCartao(b); openLista(b); b.appendChild(el('h4', 'disp', 'Campeonatos com eliminatórias')); }
     if (ev) {
       const E = EVENTS.find((e) => e.id === ev.id);
       b.appendChild(el('p', 'note', `${E.nome} · ${E.desc}. ${ev.stage === 'quali' ? 'Agora: tomada de tempo (passada sozinho).' : `Agora: ${RODADA[ev.round].toLowerCase()} contra ${cpuLabel(ev.opp)}.`}`));
@@ -17875,8 +17965,296 @@ const NUVEM = (() => {
     const rv = el('div', 'rivals');
     for (const E of EVENTS) { const bt = el('button'); bt.append(el('b', '', E.nome), el('span', '', `${E.desc} · campeão leva ${brl(E.premio[0])}`)); bt.onclick = () => evStart(E.id); rv.appendChild(bt); }
     b.appendChild(rv);
-    openEscada(b);
+    { const rl = el('div', 'setrow'); rl.append(el('span', '', 'Eventos que aparecem durante o jogo'), seg([[true, 'Mostrar'], [false, 'Não mostrar']], prof.settings.vivo !== false, (v) => { prof.settings.vivo = v; save(); openEventos(); })); b.appendChild(rl); }
   }
+
+    // ===================================================================================================================
+  // v126: mundo vivo — eventos que aparecem na hora, a Lista dos 10, desafio da semana, fantasma, classificação geral,
+  // suspensão a ar, sujeira e lava-jato, carretinha com paredão. (Este arquivo entra dentro do main.js na montagem.)
+  // ===================================================================================================================
+  const sorteio = (s) => { s |= 0; return () => { s = (s + 0x6D2B79F5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
+  const pilNome = (k) => S.CPU[k].nome.replace(/^[^:]+: /, '');
+  const pilCurto = (k) => pilNome(k).replace(/\s*\([^)]*\)\s*$/, '');   // sem o "(finalista da 16ª)" no fim
+
+  // ---------- suspensão a ar: sobe e desce a qualquer hora, com o carro andando ou parado ----------
+  // curso medido em relação à altura de rodar: no chão desce 5 cm, no alto sobe 9 cm. O cilindro guarda ar: gastou, o compressor liga
+  const AR = { min: -0.05, max: 0.09, base: 0.36, tanque: 1, comp: false, fv: 0, rv: 0, alvo: null, aviso: 0 };
+  const temAr = () => !!(prof && cur() && cur().parts.susp === 'ar');
+  const arDe = (c) => (Array.isArray(c.ar) && c.ar.length === 2 && c.ar.every((v) => isFinite(v)) ? c.ar : (c.ar = [AR.base, AR.base]));
+  const arAlt = (k, mn) => (k < AR.base ? (mn == null ? AR.min : mn) * (1 - k / AR.base) : AR.max * (k - AR.base) / (1 - AR.base));
+  function arPose(m, f, r) { const L = (m.zR != null && m.zF != null ? m.zR - m.zF : 2.5), M = m.arMin || [], a = arAlt(f, M[0]), b = arAlt(r, M[1]); return [(a + b) / 2, -Math.atan2(b - a, L)]; }
+  function arSom() { const A = audio.ctx; if (!A || !audio.master) return null; if (AR.snd && AR.snd.A === A) return AR.snd;
+    try { const mk = (t, f, q) => { const n = A.createBufferSource(), b = A.createBiquadFilter(), g = A.createGain(); n.buffer = audio.nb; n.loop = true; b.type = t; b.frequency.value = f; b.Q.value = q; g.gain.value = 0; n.connect(b); b.connect(g); g.connect(audio.master); n.start(); return { b, g }; };
+      const solta = mk('highpass', 2600, 0.6), enche = mk('bandpass', 1150, 1.4), o = A.createOscillator(), o2 = A.createOscillator(), lp = A.createBiquadFilter(), cg = A.createGain(), rasp = mk('bandpass', 2100, 2.2);
+      o.type = 'sawtooth'; o.frequency.value = 58; o2.type = 'square'; o2.frequency.value = 117; lp.type = 'lowpass'; lp.frequency.value = 420; cg.gain.value = 0; o.connect(lp); o2.connect(lp); lp.connect(cg); cg.connect(audio.master); o.start(); o2.start();
+      return (AR.snd = { A, solta, enche, cg, rasp }); } catch (e) { return null; } }
+  function arClique() { const A = audio.ctx; if (!A || !audio.nb) return; try { const n = A.createBufferSource(), b = A.createBiquadFilter(), g = A.createGain(), t = A.currentTime; n.buffer = audio.nb; b.type = 'bandpass'; b.frequency.value = 3100; b.Q.value = 5; g.gain.setValueAtTime(0.35, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.03); n.connect(b); b.connect(g); g.connect(audio.master); n.start(t, Math.random()); n.stop(t + 0.05); } catch (e) { /* sem som */ } }
+  const arBt = { f: 0, r: 0 };   // botões da tela segurados (-1 desce, 1 sobe)
+  function arTick(dt) {
+    const tem = temAr() && !foot; document.body.classList.toggle('temAr', tem && !race); const s = arSom();
+    if (!tem) { me.arY = me.arP = 0; AR.alvo = null; if (s) for (const g of [s.solta.g, s.enche.g, s.cg, s.rasp.g]) g.gain.setTargetAtTime(0, s.A.currentTime, 0.05); return; }
+    const c = cur(), a = arDe(c), tecla = (held('Equal') ? 1 : 0) - (held('Minus') ? 1 : 0); let df = tecla || arBt.f, dr = tecla || arBt.r;
+    if (df || dr) AR.alvo = null; else if (AR.alvo) { const q = (i) => { const d = AR.alvo[i] - a[i]; return Math.abs(d) < 0.012 ? 0 : Math.sign(d); }; df = q(0); dr = q(1); if (!df && !dr) AR.alvo = null; }
+    if ((df && !AR.df) || (dr && !AR.dr)) arClique(); AR.df = df; AR.dr = dr;
+    // esvaziar é rápido (o peso do carro empurra o ar para fora); encher depende da pressão do cilindro
+    const vai = (i, d) => { if (!d) return 0; const v = d < 0 ? -1.15 * (0.45 + a[i]) : 0.62 * (0.25 + 0.75 * AR.tanque), n = clamp(a[i] + v * dt, 0, 1), k = n - a[i]; a[i] = n; if (k > 0) AR.tanque = Math.max(0, AR.tanque - k * 0.2); return Math.abs(k) / dt * Math.sign(d); };
+    const vf = vai(0, df), vr = vai(1, dr), sobe = Math.max(0, vf) + Math.max(0, vr), desce = Math.max(0, -vf) + Math.max(0, -vr);
+    if (AR.tanque < 0.55) AR.comp = true; if (AR.tanque >= 1) AR.comp = false; if (AR.comp && !me.engOff) AR.tanque = Math.min(1, AR.tanque + dt * 0.055);
+    if (sobe || desce) { AR.mexeu = true; } else if (AR.mexeu) { AR.mexeu = false; arClique(); save(); netDirty(true); }
+    const [y, p] = arPose(me.mesh, a[0], a[1]); me.arY = y; me.arP = p;
+    // no chão e andando: o assoalho raspa no asfalto e segura o carro
+    const baixo = Math.min(a[0], a[1]), v = Math.abs(me.v || 0), raspa = baixo < 0.1 && v > 5 && me.mode === 'roam';
+    if (raspa) { me.v -= Math.sign(me.v) * Math.min(v, 1.6 * dt); if (Math.random() < dt * 22) { const f0 = fwd(me.h); smoke.emit(me.x - f0[0] * 1.2 + rnd(-0.5, 0.5), (me.y || 0) + 0.06, me.z - f0[1] * 1.2, -f0[0] * 2, -f0[1] * 2, 0.25, [1, 0.72, 0.3]); }
+      if (now() > AR.aviso) { AR.aviso = now() + 25; toast(`Raspando o assoalho! Levanta a suspensão (${tk('arsobe')})`, 2600); } }
+    if (s) { const t = s.A.currentTime, st = (g, k, tc) => g.gain.setTargetAtTime(k, t, tc || 0.025); st(s.solta.g, desce * 0.16); s.solta.b.frequency.setTargetAtTime(1900 + 1900 * (a[0] + a[1]) / 2, t, 0.05); st(s.enche.g, sobe * 0.34); s.enche.b.frequency.setTargetAtTime(900 + 700 * (a[0] + a[1]) / 2, t, 0.05); st(s.cg, AR.comp && !me.engOff ? 0.05 : 0, 0.08); st(s.rasp.g, raspa ? Math.min(0.5, v * 0.022) : 0, 0.04); }
+    if ((AR.hud = (AR.hud || 0) + dt) > 0.08) { AR.hud = 0; const e = $('#arPan'); if (e && e.classList.contains('open')) { $('#arF i').style.height = Math.round(a[0] * 100) + '%'; $('#arR i').style.height = Math.round(a[1] * 100) + '%'; $('#arT').textContent = `Cilindro ${(3 + AR.tanque * 9).toFixed(1).replace('.', ',')} bar${AR.comp && !me.engOff ? ' · compressor ligado' : AR.comp ? ' · ligue o motor para encher' : ''}`; } }
+  }
+  { const pan = $('#arPan'), bt = $('#dkAr'); if (pan && bt) { bt.onclick = (e) => { e.preventDefault(); e.stopPropagation(); bt.blur(); pan.classList.toggle('open'); bt.classList.toggle('on', pan.classList.contains('open')); };
+    pan.addEventListener('pointerdown', (e) => { const b = e.target.closest('button'); if (!b) return; e.preventDefault(); const [q, d] = (b.dataset.a || '').split(','); if (q === 'p') { AR.alvo = [+d, +(b.dataset.a.split(',')[2])]; return; } if (q === 'x') { pan.classList.remove('open'); bt.classList.remove('on'); return; } if (q === 'f' || q === 't') arBt.f = +d; if (q === 'r' || q === 't') arBt.r = +d; b.setPointerCapture && b.setPointerCapture(e.pointerId); });
+    for (const n of ['pointerup', 'pointercancel', 'lostpointercapture']) pan.addEventListener(n, () => { arBt.f = arBt.r = 0; }); } }
+
+  // ---------- sujeira: junta aos poucos com o que você anda (uns 60 km para ficar imundo; na terra suja mais rápido) ----------
+  const SUJ_KM = 60; let sujT = 0;
+  const sujDe = (c) => clamp(+c.suj || 0, 0, 1);
+  function sujaTick(dt) {
+    const c = cur(), m = me.mesh; if (!c || !m) return; const v = Math.abs(me.v || 0);
+    if (!foot && !emp.key && v > 1 && v < 140 && me.mode !== 'photo') { const km = v * dt / 1000, terra = me.mode === 'roam' && W.onAsphalt && !W.onAsphalt(me.x, me.z); c.km = (c.km || 0) + km; const a0 = sujDe(c); c.suj = Math.min(1, a0 + km * (terra ? 5 : 1) / SUJ_KM * (1 - a0 * 0.35)); sujT += km;
+      if (sujT > 2) { sujT = 0; save(); } if (a0 < 0.6 && c.suj >= 0.6) toast('Seu carro está sujo. Passe no lava-jato: tem um do lado da reta e outro no posto da rodovia (o teleporte leva)', 6000); }
+    if (m.suja) m.suja(sujDe(c), lava ? lava.esp : 0);
+  }
+  // ---------- lava-jato ----------
+  let lava = null, lavaAqui = null; const LAVA_R$ = 40;
+  function lavaVaga() { if (foot || race || racha || me.mode !== 'roam') return null; for (const L of W.LAVA || []) for (const v of L.vagas || []) if (Math.hypot(me.x - v.x, me.z - v.z) < 2.1) return { L, v }; return null; }
+  const gotas = (() => { const N = 520, pos = new Float32Array(N * 3).fill(-99), vel = new Float32Array(N * 3), vida = new Float32Array(N), g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(pos, 3)); let p = null, k = 0;
+    return { solta(x, y, z, vx, vy, vz) { if (!p) { p = new T.Points(g, new T.PointsMaterial({ color: 0xe8f4ff, size: 0.045, transparent: true, opacity: 0.75, depthWrite: false })); p.frustumCulled = false; scene.add(p); } const i = k++ % N; pos.set([x, y, z], i * 3); vel.set([vx, vy, vz], i * 3); vida[i] = 0.55; },
+      anda(dt) { if (!p) return; let q = 0; for (let i = 0; i < N; i++) { if (vida[i] <= 0) continue; vida[i] -= dt; if (vida[i] <= 0) { pos[i * 3 + 1] = -99; continue; } q++; vel[i * 3 + 1] -= 9.8 * dt; for (let j = 0; j < 3; j++) pos[i * 3 + j] += vel[i * 3 + j] * dt; if (pos[i * 3 + 1] < 0.02) vida[i] = 0; } p.visible = q > 0 || !!lava; g.attributes.position.needsUpdate = true; } }; })();
+  const FASES = [['Tirando o grosso com a lavadora', 4], ['Passando a espuma', 4.5], ['Enxaguando', 5], ['Secando e passando cera', 3]];
+  function lavaStart() {
+    const q = lavaVaga(); if (!q || lava) return; if (Math.abs(me.v) > 0.6) { toast('Pare o carro dentro do box', 1600); return; }
+    if (sujDe(cur()) < 0.04) { toast('O carro já está limpo', 1800); return; } if (prof.money < LAVA_R$) { toast('Faltou dinheiro para a lavagem (' + brl(LAVA_R$) + ')', 2200); return; }
+    prof.money -= LAVA_R$; renderHudTop(); me.v = 0; me.x += (q.v.x - me.x) * 0.9; me.z += (q.v.z - me.z) * 0.9;
+    const h = PILOT.build({ camisa: '#1766d6', calca: '#23272f', tenis: '#111111', bone: '#ffd21a', pele: pick(PILOT.PELES) }); scene.add(h.root); let lz = null; const sc = MODELS.scenes.vivo && MODELS.scenes.vivo.getObjectByName('lj_lanca');
+    if (sc) { lz = sc.clone(true); lz.position.set(0.24, 1.08, -0.42); h.root.add(lz); }
+    lava = { q, t: 0, f: 0, ini: sujDe(cur()), esp: 0, h, lz, ph: 0, car: prof.current }; const p = $('#arPan'); if (p) p.classList.remove('open'); toast(`Lavagem completa: ${brl(LAVA_R$)}`, 2200);
+  }
+  function lavaFim(ok) { if (!lava) return; scene.remove(lava.h.root); lavaSom(0, 0); const L0 = lava; lava = null; setPrompt(''); if (ok) { const c = prof.cars[L0.car]; if (c) { c.suj = 0; c.brilho = Date.now(); } prof.lavadas = (prof.lavadas || 0) + 1; save(); netDirty(true); ding(); toast('Carro limpo e encerado!', 3000); goalHit('lavado'); } }
+  let lvS = null; function lavaSom(agua, espuma) { const A = audio.ctx; if (!A || !audio.master) return; if (!lvS || lvS.A !== A) { try { const n = A.createBufferSource(), b = A.createBiquadFilter(), g = A.createGain(), m = A.createOscillator(), mf = A.createBiquadFilter(), mg = A.createGain(); n.buffer = audio.nb; n.loop = true; b.type = 'bandpass'; b.frequency.value = 3600; b.Q.value = 0.5; g.gain.value = 0; n.connect(b); b.connect(g); g.connect(audio.master); n.start(); m.type = 'sawtooth'; m.frequency.value = 96; mf.type = 'lowpass'; mf.frequency.value = 520; mg.gain.value = 0; m.connect(mf); mf.connect(mg); mg.connect(audio.master); m.start(); lvS = { A, b, g, mg }; } catch (e) { return; } }
+    const t = lvS.A.currentTime; lvS.g.gain.setTargetAtTime(agua * 0.3 + espuma * 0.13, t, 0.05); lvS.b.frequency.setTargetAtTime(espuma ? 1500 : 3600, t, 0.05); lvS.mg.gain.setTargetAtTime(agua || espuma ? 0.05 : 0, t, 0.1); }
+  function lavaTick(dt) {
+    gotas.anda(dt);
+    if (!lava) { const q = modal.open ? null : lavaVaga(), antes = lavaAqui; lavaAqui = q; { const pe = $('#prompt'); if (pe && !!q !== !!antes) { pe.style.pointerEvents = q ? 'auto' : ''; pe.style.cursor = q ? 'pointer' : ''; } } if (q && Math.abs(me.v) < 3) { const s = Math.round(sujDe(cur()) * 100); setPrompt(s < 4 ? '<span class="big go">Lava-jato</span>O carro já está limpo' : `<span class="big wait">Lava-jato</span><b>Enter</b> (ou toque aqui) lava o carro por ${brl(LAVA_R$)} · sujeira ${s}%`); } else if (antes && !race) setPrompt(''); return; }
+    const L = lava, F = FASES[L.f], [cx, cz] = [me.x, me.z]; if (race || foot || prof.current !== L.car || Math.hypot(me.x - L.q.v.x, me.z - L.q.v.z) > 2.6) { lavaFim(false); return; }
+    me.v = 0; me.steer = 0; L.t += dt; const k = Math.min(1, L.t / F[1]); setPrompt(`<span class="big go">${F[0]}</span>${L.f + 1} de ${FASES.length}`);
+    const c = cur(); if (L.f === 0) c.suj = L.ini * (1 - k * 0.45); else if (L.f === 1) { c.suj = L.ini * 0.55; L.esp = k; } else if (L.f === 2) { L.esp = 1 - k; c.suj = L.ini * 0.55 * (1 - k); } else { L.esp = 0; c.suj = 0; }
+    // o lavador anda em volta do carro (o box tem uns 70 cm livres de cada lado)
+    L.ph += dt * (L.f === 3 ? 0.75 : 1); const hw = (me.mesh.w || 1.7) / 2 + 0.52, hl = (me.mesh.len || 4) / 2 + 0.45, a = L.ph * 0.95, u = Math.max(-1, Math.min(1, Math.cos(a) * 1.5)), v = Math.max(-1, Math.min(1, Math.sin(a) * 1.5)), [fx, fz] = fwd(me.h), [rx, rz] = rightV(me.h);
+    const px = cx + rx * u * hw + fx * v * hl, pz = cz + rz * u * hw + fz * v * hl, ox = px - (L.px == null ? px : L.px), oz = pz - (L.pz == null ? pz : L.pz); L.px = px; L.pz = pz;
+    L.h.root.position.set(px, 0.02, pz); const ang = headingOf(cx + fx * v * hl * 0.6 - px, cz + fz * v * hl * 0.6 - pz); L.h.root.rotation.y = -ang; L.pa = (L.pa || 0) + Math.hypot(ox, oz) * 3.3; PILOT.walk(L.h, L.pa, Math.min(1, Math.hypot(ox, oz) / Math.max(dt, 0.001) / 2.1), 0, 0, L.ph);
+    const jato = L.f < 3; if (L.lz) { L.lz.visible = jato; L.lz.rotation.x = 0.12 + Math.sin(L.ph * 3.1) * 0.22; }
+    if (jato) { const [dx, dz] = fwd(ang), n = Math.min(14, Math.round(dt * 460)), bx = px + dx * 1.35 + Math.cos(ang) * 0.24, bz = pz + dz * 1.35 + Math.sin(ang) * 0.24, by = 1.02 - Math.sin(0.12 + Math.sin(L.ph * 3.1) * 0.22) * 1.0 + 0.1;
+      for (let i = 0; i < n; i++) { const q = Math.random(), sp = L.f === 1 ? 2.4 : 5; gotas.solta(bx - dx * 0.25 * q, by, bz - dz * 0.25 * q, dx * sp * (Math.random() * 0.5 - 0.3) + (Math.random() - 0.5) * 2.4, Math.random() * 1.9, dz * sp * (Math.random() * 0.5 - 0.3) + (Math.random() - 0.5) * 2.4); }
+      if (Math.random() < dt * 14) smoke.emit(bx + dx * 0.3, 0.5 + Math.random() * 0.6, bz + dz * 0.3, 0, 0, 0.55, L.f === 1 ? [1, 1, 1] : [0.86, 0.92, 0.97]); }
+    lavaSom(L.f === 0 || L.f === 2 ? 1 : 0, L.f === 1 ? 1 : 0);
+    if (k >= 1) { L.f++; L.t = 0; if (L.f >= FASES.length) lavaFim(true); }
+  }
+
+  // ---------- carretinha com paredão: anda engatada no carro; o cone mexe com o grave ----------
+  function carretaFaz() {
+    if (!MODELS.has('vivo')) return null; const SC = MODELS.scenes.vivo, N = (n) => SC.getObjectByName(n), g = new T.Group(), corpo = N('cr_carreta').clone(true), rodas = [], led = new T.MeshBasicMaterial({ color: 0x2a8cff }); g.add(corpo);
+    corpo.traverse((m) => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; if (m.material.name === 'cr_led') { m.material = led; m.castShadow = false; } } });
+    for (const s of [-1, 1]) { const r = new T.Group(); r.add(N('cr_roda').clone(true)); r.position.set(s * 0.90, 0.31, 2.05); if (s < 0) r.rotation.z = Math.PI; g.add(r); rodas.push([r, s]); }
+    const pts = []; for (const sx of [-1, 1]) { pts.push([sx * 0.375, 0.78, 0.205], [sx * 0.375, 1.245, 0.205]); } for (let i = 0; i < 4; i++) pts.push([-0.555 + i * 0.37, 1.69, 0.155]);
+    const mexe = [], inst = (nome, L, anda) => N(nome).traverse((m) => { if (!m.isMesh) return; const q = new T.InstancedMesh(m.geometry, m.material, L.length), M = new T.Matrix4(), S3 = new T.Vector3(), Q = new T.Quaternion().setFromAxisAngle(new T.Vector3(0, 1, 0), Math.PI); m.updateMatrix(); L.forEach(([x, y, r], i) => { M.compose(new T.Vector3(x, y, 2.853), Q, S3.setScalar(r)).multiply(m.matrix); q.setMatrixAt(i, M); }); q.frustumCulled = false; g.add(q); if (anda) mexe.push(q); });
+    inst('sn_aro', pts); inst('sn_cone', pts, true); inst('sn_corneta', [[-0.33, 2.05, 0.14], [0.33, 2.05, 0.14]]);
+    g.traverse((o) => { o.userData.noLod = 1; o.userData.noBatch = 1; });
+    return { g, rodas, mexe, led, th: null, giro: 0, toca(b, t) { const k = Math.max(0, b - 0.3); for (const q of mexe) q.position.z = k * 0.045 * (0.6 + 0.4 * Math.sin(t * 95)); led.color.setHSL((0.58 + t * 0.03 + b * 0.35) % 1, 1, 0.3 + b * 0.32); }, some() { scene.remove(g); g.traverse((o) => { if (o.isInstancedMesh) o.dispose && o.dispose(); }); led.dispose(); } };
+  }
+  function carretaAnda(k, x, z, h, len, y, dt) {   // vara puxada pela ponta: o eixo segue a bola do engate
+    const [fx, fz] = fwd(h), hx = x - fx * (len / 2 + 0.1), hz = z - fz * (len / 2 + 0.1), D = 2.05;
+    if (k.th == null || Math.hypot(hx - k.hx, hz - k.hz) > 6) { k.th = h; k.ax = hx - fx * D; k.az = hz - fz * D; }
+    let dx = hx - k.ax, dz = hz - k.az; const d = Math.hypot(dx, dz) || 1; let th = headingOf(dx / d, dz / d); const dif = clamp(angDiff(th, h), -1.15, 1.15); th = h + dif; const [tx, tz] = fwd(th);
+    const ax = hx - tx * D, az = hz - tz * D, av = (ax - k.ax) * tx + (az - k.az) * tz; k.giro += av / 0.31; k.ax = ax; k.az = az; k.th = th; k.hx = hx; k.hz = hz;
+    let ya = y; try { const g0 = W.heightAt(ax, az, y); if (Number.isFinite(g0) && Math.abs(g0 - y) < 3) ya = g0; } catch (e) { /* plano */ }
+    k.g.position.set(hx, y, hz); k.g.rotation.set(0, 0, 0); k.g.rotation.order = 'YXZ'; k.g.rotation.y = -th; k.g.rotation.x = clamp(-Math.atan2(ya - y, D), -0.3, 0.3); for (const [r, s] of k.rodas) r.rotation.x = -k.giro * s;
+  }
+  let minhaCarreta = null; const carretas = new Map();
+  const carretaPode = () => cur().parts.som === 'carreta' && !race && !racha && me.mode === 'roam' && !me.q && !inBox() && !(modal.kind === 'oficina') && !lavaVaga() && !(me.z < 97 && me.z > -1110 && W.stripAt(me.x) >= 0) && !emp.lent;
+  function carretaTick(dt) {
+    const quer = carretaPode();
+    if (quer && !minhaCarreta) { minhaCarreta = carretaFaz(); if (minhaCarreta) scene.add(minhaCarreta.g); }
+    if (!quer && minhaCarreta) { minhaCarreta.some(); minhaCarreta = null; }
+    if (minhaCarreta) { carretaAnda(minhaCarreta, me.x, me.z, me.h, me.mesh.len || 4, me.y || 0, dt); minhaCarreta.toca(som.bass, now()); }
+    for (const [p, k] of carretas) if (!net.meshes.has(p) || !k.on) { k.k && k.k.some(); carretas.delete(p); } else k.on = false;
+  }
+  function carretaAmigo(p, o, dt) { const pr = p.presence; if (!(pr.look && pr.look.som === 'carreta') || pr.mode !== 'roam') return; if (Math.hypot(o.x - me.x, o.z - me.z) > 260) return; let k = carretas.get(p.peer); if (!k) { const q = carretaFaz(); if (!q) return; k = { k: q }; scene.add(q.g); carretas.set(p.peer, k); }
+    k.on = true; carretaAnda(k.k, o.x, o.z, o.h, o.mesh.len || 4, o.y || 0, dt); const sa = Array.isArray(pr.sa); k.k.toca(sa ? 0.45 + 0.35 * Math.max(0, Math.sin(now() * 13.6)) : 0, now()); }
+  // o que os amigos veem no carro do outro: altura do ar, sujeira e a carretinha
+  function vivoRemoto(p, o, dt) { const pr = p.presence, m = o.mesh; if (!m || !m.body) return; const a = Array.isArray(pr.ar) && pr.ar.length === 2 ? pr.ar.map((v) => clamp(+v || 0, 0, 1)) : null;
+    if (a) { o.arF = o.arF == null ? a[0] : o.arF + clamp(a[0] - o.arF, -dt, dt); o.arR = o.arR == null ? a[1] : o.arR + clamp(a[1] - o.arR, -dt, dt); if (m.body.userData.y0 == null) m.body.userData.y0 = m.body.position.y; const [y, q] = arPose(m, o.arF, o.arR); m.body.position.y = m.body.userData.y0 + y; m.body.rotation.x += q; }
+    if (m.suja) m.suja(clamp(+pr.sj || 0, 0, 1), 0); carretaAmigo(p, o, dt); }
+  const vivoPres = () => ({ ar: temAr() ? arDe(cur()).map((v) => +v.toFixed(2)) : null, sj: +(Math.round(sujDe(cur()) * 20) / 20).toFixed(2), vv: ev43.res ? [ev43.res.s, ev43.res.v] : null });
+
+  // ---------- eventos ao vivo: a cada 5 minutos sai um, igual para todo mundo que está jogando ----------
+  const VSLOT = 300; const ev43 = { s: 0, at: null, ativo: null, res: null, visto: 0, ini: now(), amig: new Set() };
+  const LUG = () => [['no posto da rodovia', [-262, 474]], ['na entrada de Santa Aurora', [W.CITY.rx - 4, W.CITY.z0 + 14]], ['em Vale do Sol', [W.BR.city.x0 + 26, W.BR.zc + 2.5]], ['em Porto Esperança', [W.PR.city.x1 - 8, W.PR.zc - 2.5]], ['no posto da PR-452', [W.PR.posto + 30, W.PR.zc - 2.5]], ['na praça dos boxes', [-40, 200]]];
+  const TIPOS = [
+    { id: 'relampago', p: 4, nome: 'Arrancada relâmpago', premio: 9000 }, { id: 'noprep', p: 2, nome: 'No Prep da noite', premio: 11000 }, { id: 'quarto', p: 1.5, nome: 'Quarto de milha valendo', premio: 13000 },
+    { id: 'lista', p: 4, nome: 'A Lista chamou', premio: 0 }, { id: 'racha', p: 2, nome: 'Racha na BR', premio: 15000 }, { id: 'relogio', p: 2.5, nome: 'Contra o relógio', premio: 8000 }, { id: 'encontro', p: 2.5, nome: 'Encontro de som e rebaixados', premio: 0 }];
+  function evMonta(slot) {
+    const r = sorteio(slot * 7919 + 43), soma = TIPOS.reduce((a, t) => a + t.p, 0); let q = r() * soma, T0 = TIPOS[0]; for (const t of TIPOS) { q -= t.p; if (q <= 0) { T0 = t; break; } }
+    const E = { s: slot, tipo: T0.id, nome: T0.nome, premio: T0.premio, fim: (slot + 1) * VSLOT }, c = cur();
+    const perto = (track, dist, folga) => { const mine = estAt(prof.current, c.parts, c.tune, track, dist), L = Object.keys(S.CPU).map((k) => [k, cpuEt(k, track, dist)]).sort((a, b) => Math.abs(a[1] - mine) - Math.abs(b[1] - mine)).slice(0, folga || 4); return L[Math.floor(r() * L.length)][0]; };
+    if (T0.id === 'relampago' || T0.id === 'noprep' || T0.id === 'quarto') { E.track = T0.id === 'noprep' ? 'noprep' : 'prep'; E.dist = T0.id === 'quarto' ? 402 : 201; E.opp = perto(E.track, E.dist); E.txt = `${E.dist} m ${E.track === 'noprep' ? 'sem cola no asfalto' : 'na pista preparada'} contra ${pilCurto(E.opp)}`; }
+    if (T0.id === 'lista') { const L = ladList(), i = ladRung(), defesa = i > 0 && (i >= L.length || r() < 0.4); E.track = 'prep'; E.dist = 201; E.defesa = defesa; E.opp = defesa ? L[i - 1] : L[i]; E.premio = defesa ? Math.round(ladPrize(i - 1) * 0.6 / 100) * 100 : ladPrize(i);
+      E.nome = defesa ? 'Querem o seu lugar na Lista' : 'A Lista chamou'; E.txt = defesa ? `${pilCurto(E.opp)} quer a revanche. Ganhou, segura o ${posTxt(listaPos())} lugar; perdeu, desce um` : `${pilCurto(E.opp)} é o ${posTxt(listaPosDe(i))}. Ganhou, o lugar é seu`; }
+    if (T0.id === 'racha') { E.opp = perto('noprep', 402, 5); E.txt = `Uma volta na rodovia contra ${pilCurto(E.opp)}`; }
+    if (T0.id === 'relogio') { const L = LUG().map(([n, p]) => [n, p, Math.hypot(p[0] - me.x, p[1] - me.z)]).filter((x) => x[2] > 700 && x[2] < 4200), D = L.length ? L[Math.floor(r() * L.length)] : LUG().map(([n, p]) => [n, p, Math.hypot(p[0] - me.x, p[1] - me.z)]).sort((a, b) => b[2] - a[2])[0]; E.dest = D; E.lim = Math.round(35 + D[2] * 1.35 / 38); E.txt = `Chegue ${D[0]} em ${Math.floor(E.lim / 60)}:${String(E.lim % 60).padStart(2, '0')}. Teleporte não vale`; }
+    if (T0.id === 'encontro') { E.txt = 'Leve o carro no pátio do posto da rodovia. O júri olha altura, rodas, som, limpeza e estilo'; E.premio = 12000; E.ate = 1; }
+    return E;
+  }
+  const vivoLivre = () => prof && started && me.mode === 'roam' && !race && !racha && !job && !me.free && !modal.open && !replay.on && !foto.on && !lava && !emp.key && !comEscada() && document.body.classList.contains('pre') === false;
+  function evCard(E, est) { let e = $('#vivo'); if (!e) { e = el('div'); e.id = 'vivo'; document.body.appendChild(e); e.addEventListener('click', (x) => { const b = x.target.closest('button'); if (!b) return; if (b.dataset.v === 'ir') evAceita(); else evFecha(true); b.blur(); }); }
+    if (!E) { e.className = ''; e.dataset.k = ''; return; } const k = E.s + est; if (e.dataset.k !== k) { e.dataset.k = k; e.innerHTML = ''; const h = el('div', 'vt'); h.append(el('i', '', 'AO VIVO'), el('b', '', E.nome)); e.append(h, el('p', '', E.txt)); const f = el('div', 'vf'); f.append(el('span', 'vp', E.tipo === 'encontro' ? 'até ' + brl(E.premio) : brl(E.premio)), el('span', 'vc', '')); e.appendChild(f); const b = el('div', 'vb'); const s = el('button', 'btn pri', 'Participar (Enter)'), n = el('button', 'btn', 'Agora não'); s.dataset.v = 'ir'; n.dataset.v = 'nao'; b.append(s, n); e.appendChild(b); }
+    e.className = 'on'; const r = Math.max(0, Math.ceil(E.expira - now())); e.querySelector('.vc').textContent = r + ' s'; }
+  function evFecha(marca) { if (ev43.at && marca) ev43.visto = ev43.at.s; ev43.at = null; evCard(null); }
+  function evAceita() {
+    const E = ev43.at; if (!E || !vivoLivre()) return false; ev43.visto = E.s; ev43.at = null; evCard(null); ev43.res = null; ev43.amig.clear();
+    if (['relampago', 'noprep', 'quarto', 'lista'].includes(E.tipo)) { if (prof.event) { toast('Termine ou desista do evento com eliminatórias antes', 3500); return true; } ev43.ativo = Object.assign(E, { t0: now() }); foot && enterCarNow(); goQueue(); toast(`${E.nome}: ${E.txt}. Fique parado na fila que já larga.`, 6000); }
+    else if (E.tipo === 'racha') { if (foot) enterCarNow(); ev43.ativo = E; rachaStart(E.opp, 0); if (racha) racha.vivo = E; else ev43.ativo = null; }
+    else if (E.tipo === 'relogio') { evCorre(E, E.dest[1], E.lim, 9, `Chegue ${E.dest[0]}`); }
+    else if (E.tipo === 'encontro') { evCorre(E, [-262, 480], 420, 14, 'Estacione no pátio do posto da rodovia'); }
+    return true;
+  }
+  function evCorre(E, p, lim, r, txt) { if (job) cancelJob(true); ev43.ativo = E; job = { id: 'vivo', title: E.nome, lim, base: 0, i: 0, t0: now(), crash: me.crashT || 0, steps: [{ p, r, txt }], ev: E, lx: me.x, lz: me.z }; jobStep(); toast(`${E.nome}: ${E.txt}. Siga a seta no alto da tela.`, 6000); }
+  function evPaga(E, v, txt) { prof.money += v; prof.vivo = prof.vivo || { n: 0, g: 0 }; prof.vivo.g++; save(); renderHudTop(); ding(); toast(`${E.nome}: ${txt} Prêmio de ${brl(v)}.`, 7000); const mb = $('#money'); if (mb) { mb.classList.remove('pulse'); void mb.offsetWidth; mb.classList.add('pulse'); } goalHit('vivo'); if (prof.vivo.g >= 10) goalHit('vivo10'); }
+  function evJobFim(j) {   // chegou no lugar (contra o relógio e encontro)
+    const E = j.ev, t = now() - j.t0; ev43.ativo = null; prof.vivo = prof.vivo || { n: 0, g: 0 }; prof.vivo.n++;
+    if (E.tipo === 'relogio') { const sobra = Math.max(0, j.lim - t), extra = Math.round(sobra / j.lim * 6000 / 100) * 100; ev43.res = { s: E.s, v: +t.toFixed(1), u: 's' }; netDirty(true); evPaga(E, E.premio + extra, `chegou com ${sobra.toFixed(1).replace('.', ',')} s de sobra!`); return; }
+    const c = cur(), p = c.parts, a = arDe(c), it = []; const pt = (ok, n, t2) => { it.push([ok ? n : 0, n, t2]); };
+    pt(p.susp === 'ar' ? Math.max(a[0], a[1]) < 0.2 : p.susp === 'esport' || p.susp === 'rosca', 2, 'carro baixo'); pt(som.on && p.som && p.som !== 'none', 2, 'som tocando'); pt(p.som === 'paredao' || p.som === 'carreta', 1, 'paredão'); pt(sujDe(c) < 0.12, 2, 'carro limpo'); pt(p.roda !== S.stockParts(prof.current).roda, 1, 'rodas'); pt((p.neon && p.neon !== 'none') || (p.kitCor && p.rep === 'shark') || (p.ades && String(p.ades).split('|')[0]) || (c.fin && c.fin !== 'metal'), 1, 'estilo'); pt((me.capoAlvo || 0) > 0 || (p.capo && p.capo !== 'orig'), 1, 'motor à mostra');
+    const n = it.reduce((x, q) => x + q[0], 0), v = Math.round((2000 + n * 1000) / 100) * 100, falta = it.filter((q) => !q[0]).map((q) => q[2]); ev43.res = { s: E.s, v: n, u: 'pt' }; netDirty(true); evPaga(E, v, `nota ${n} de 10.${falta.length ? ' Faltou: ' + falta.join(', ') + '.' : ' O melhor da noite!'}`); if (n >= 10) goalHit('encontro');
+  }
+  function evJobPerde(txt) { ev43.ativo = null; toast(txt, 4500); }
+  function vivoTick(dt) {
+    try { arTick(dt); } catch (e) { if (!AR.err) { AR.err = 1; console.warn('ar', e && e.message); } } sujaTick(dt); lavaTick(dt); carretaTick(dt); fanSolto();
+    if (job && job.ev) { const d = Math.hypot(me.x - job.lx, me.z - job.lz); if (d > 60) { const E = job.ev; if (E.tipo === 'relogio') { endJob(); evJobPerde('Teleporte não vale no contra o relógio. Fica para o próximo evento.'); return; } } job.lx = me.x; job.lz = me.z; }
+    const A = ev43.ativo; if (A && A.t0 && !race && me.mode === 'roam' && (now() - A.t0 > 240 || (!me.q && now() - A.t0 > 45 && Math.hypot(me.x - LAY.lane.green, me.z - 64) > 220))) { ev43.ativo = null; toast(`${A.nome}: você saiu da fila e o evento foi cancelado`, 3500); }
+    if ((ev43.tk = (ev43.tk || 0) + dt) < 0.25) return; ev43.tk = 0;
+    // resultado dos amigos no mesmo evento
+    if (ev43.res) for (const p of others()) { const r = p.presence.vv; if (Array.isArray(r) && r[0] === ev43.res.s && isFinite(+r[1]) && !ev43.amig.has(p.peer)) { ev43.amig.add(p.peer); const un = ev43.res.u, v = +r[1]; toast(`${esc(nameOf(p))} fez ${un === 'pt' ? v + ' pontos' : fmt(v, 3) + ' s'} no mesmo evento. Você: ${un === 'pt' ? ev43.res.v + ' pontos' : fmt(ev43.res.v, 3) + ' s'}`, 6000); } }
+    const E0 = ev43.at, livre = vivoLivre();
+    if (E0) { E0.dt0 = E0.dt0 || now(); if (now() > E0.expira) { evFecha(true); return; } if (livre) evCard(E0, ''); else { const e = $('#vivo'); if (e) e.className = ''; } return; }
+    if (prof.settings.vivo === false || !livre || ev43.ativo || now() - ev43.ini < (window.__r43vivo != null ? window.__r43vivo : 45)) return;
+    const t = Date.now() / 1000, s = window.__r43slot || Math.floor(t / VSLOT), resta = (Math.floor(t / VSLOT) + 1) * VSLOT - t; if (s === ev43.visto || (resta < 60 && !window.__r43slot)) return;
+    let E = null; try { E = evMonta(s); } catch (e) { console.warn('evento', e && e.message); } if (!E) { ev43.visto = s; return; } E.expira = now() + Math.min(50, resta); ev43.at = E; if (E.opp) MODELS.load(S.CPU[E.opp].car); evCard(E, ''); evSino();
+  }
+  function evSino() { const A = audio.ctx; if (!A || !audio.master) return; try { [660, 880].forEach((f, i) => { const o = A.createOscillator(), g = A.createGain(), t = A.currentTime + i * 0.13; o.type = 'triangle'; o.frequency.value = f; g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.12, t + 0.01); g.gain.exponentialRampToValueAtTime(0.0005, t + 0.4); o.connect(g); g.connect(audio.master); o.start(t); o.stop(t + 0.45); }); } catch (e) { /* sem som */ } }
+  // fila da largada: evento ao vivo passa na frente do resto
+  function vivoFila(lane) {
+    const E = ev43.ativo; if (E && E.t0 && E.opp && E.dist) { const need = 4, left = Math.max(0, need - me.qT); setPrompt(`<span class="big wait">${E.nome}</span>${esc(cpuLabel(E.opp))} · ${E.dist} m · ${E.tipo === 'lista' ? 'valendo o lugar na Lista' : 'valendo ' + brl(E.premio)} · largando em ${Math.ceil(left)} s`); if (me.qT >= need) startRace({ lane, rival: E.opp, dist: E.dist, track: E.track, ev: true, vivo: E }); return true; }
+    if (!prof.event && !prof.ladOn && fanSel) { const need = 4, left = Math.max(0, need - me.qT); setPrompt(`<span class="big wait">Contra o fantasma</span>${esc(fanSel.nome)} · ${fmt(fanSel.et)} s · ${fanSel.dist} m · largando em ${Math.ceil(left)} s`); if (me.qT >= need) startRace({ lane, dist: fanSel.dist, track: fanSel.track, ev: true, fan: fanSel }); return true; }
+    return false; }
+  function vivoDepois(r, result) {
+    const E = r.vivo; if (!E) return; ev43.ativo = null; prof.vivo = prof.vivo || { n: 0, g: 0 }; prof.vivo.n++; if (r.et != null && !r.foul) { ev43.res = { s: E.s, v: +r.et.toFixed(3), u: 's' }; netDirty(true); }
+    if (E.tipo === 'lista') { if (E.defesa) { if (result === 'win') { crewAdd(2, 'defendeu o lugar na Lista'); evPaga(E, E.premio, `você segurou o ${posTxt(listaPos())} lugar!`); } else { prof.lad.rung = Math.max(0, ladRung() - 1); save(); pushCrew(); toast(`${pilCurto(E.opp)} tomou o seu lugar: agora você é o ${posTxt(listaPos())}. Chama ele de volta em Eventos.`, 7000); } } else ladAfter({ lad: true }, result); return; }
+    if (result === 'win') evPaga(E, E.premio, 'você ganhou!'); else { save(); toast(`${E.nome}: não foi dessa vez. Daqui a pouco aparece outro.`, 4500); }
+  }
+  function vivoRacha(rc, win) { const E = rc.vivo; if (!E) return; ev43.ativo = null; prof.vivo = prof.vivo || { n: 0, g: 0 }; prof.vivo.n++; if (win) evPaga(E, E.premio, 'você ganhou o racha!'); }
+  function vivoEnter() { if (lavaAqui && !lava && Math.abs(me.v) < 3 && sujDe(cur()) >= 0.04) { lavaStart(); return; } if (ev43.at) evAceita(); }
+  { const pe = $('#prompt'); if (pe) pe.addEventListener('click', () => { if (lavaAqui && !lava) lavaStart(); }); }
+
+  // ---------- A Lista dos 10 (a antiga escada): 17 pilotos e você; os 10 mais rápidos são a Lista ----------
+  const posTxt = (n) => n + 'º';
+  const listaPosDe = (i) => ladList().length - i;         // posição de quem está no degrau i
+  const listaPos = () => ladList().length + 1 - ladRung();   // a sua (18 = ninguém te conhece, 1 = dono da rua)
+  function openLista(b) {
+    const L = ladList(), i = ladRung(), eu = listaPos(), box = el('div', 'lista'); b.appendChild(box);
+    const top = el('div', 'lt'); top.append(el('b', '', 'A Lista'), el('span', '', eu === 1 ? 'Você é o número 1 da cidade' : eu <= 10 ? `Você é o ${posTxt(eu)} da Lista` : `Você está em ${posTxt(eu)}: ${eu === 11 ? 'falta 1 lugar' : `faltam ${eu - 10} lugares`} para entrar na Lista`)); box.appendChild(top);
+    box.appendChild(el('p', 'note', 'Só os 10 mais rápidos entram. Chame quem está logo acima: 201 m na pista preparada, ganhou fica com o lugar dele. Durante o jogo também aparece gente querendo o seu.'));
+    const linhas = []; L.forEach((k, j) => linhas.push({ k, j })); const ord = []; let q = L.length - 1; for (let pos = 1; pos <= L.length + 1; pos++) { if (pos === eu) ord.push({ pos, eu: 1 }); else { ord.push({ pos, k: L[q], j: q }); q--; } }
+    const tb = el('div', 'lg'); for (const o of ord) { if (o.pos === 11) tb.appendChild(el('div', 'lx', 'Fora da Lista')); const r = el('div', 'lr' + (o.eu ? ' eu' : '') + (o.pos <= 3 ? ' p' + o.pos : '') + (!o.eu && o.j === i ? ' alvo' : '')); r.appendChild(el('i', '', String(o.pos)));
+      if (o.eu) { r.append(el('b', '', prof.settings.nick || (conta && conta.nome) || 'Você'), el('span', '', P.carById(prof.current).nome), el('em', '', '')); } else { const c = S.CPU[o.k]; r.append(el('b', '', pilNome(o.k)), el('span', '', `${P.carById(c.car).nome} · ${fmt(cpuEt(o.k, 'prep', 201), 2)} s`), el('em', '', o.j === i ? brl(ladPrize(o.j)) : o.j < i ? 'já venceu' : '')); } tb.appendChild(r); }
+    box.appendChild(tb); const g = el('div', 'lb'); box.appendChild(g);
+    if (i < L.length) { const b1 = el('button', 'btn pri', `Chamar ${pilCurto(L[i])} (${posTxt(listaPosDe(i))})`); b1.onclick = () => { if (prof.event) { toast('Termine ou desista do evento antes'); return; } if (escadaBarra()) return; prof.ladOn = true; save(); closeModal(); goQueue(); toast(`A Lista: contra ${cpuLabel(L[i])}, valendo o ${posTxt(listaPosDe(i))} lugar.`, 5000); }; g.appendChild(b1); }
+    if (prof.ladOn) { const b2 = el('button', 'btn', 'Parar de chamar'); b2.onclick = () => { prof.ladOn = false; save(); openEventos(); }; g.appendChild(b2); }
+    if (i >= L.length) { const b3 = el('button', 'btn', 'Recomeçar do fim da fila'); b3.onclick = () => { prof.lad.rung = 0; save(); pushCrew(); openEventos(); }; g.appendChild(b3); }
+  }
+
+  // ---------- desafio da semana: a mesma regra para todo mundo, troca na segunda-feira ----------
+  const semanaN = () => window.__r43sem || Math.floor((Date.now() / 1000 - 10800 - 345600) / 604800);   // semanas desde segunda, 5/1/1970, no horário de Brasília
+  const DESAF = [
+    { id: 'fwd', nome: 'Dianteira sem desculpa', desc: 'Só tração dianteira, até 350 cv', dist: 201, track: 'prep', ok: (q) => q.drv === 'FWD' && q.cv <= 350, alvo: [6.95, 7.6, 8.8] },
+    { id: 'velho', nome: 'Noite dos clássicos', desc: 'Só carro até 1979, até 450 cv', dist: 201, track: 'prep', ok: (q) => q.ano < 1980 && q.cv <= 450, alvo: [6.3, 6.9, 7.95] },
+    { id: 'aspro', nome: 'Aspirado raiz', desc: 'Sem turbo, sem blower e sem nitro, até 800 cv', dist: 201, track: 'prep', ok: (q) => q.cv <= 800 && !/supercharged/i.test((P.ENGINES[q.p.motor] || {}).nome || '') && q.p.turbo === 'na' && (!q.p.blower || q.p.blower === 'none') && (!q.p.nitro || q.p.nitro === 'none'), alvo: [5.5, 6.0, 6.9] },
+    { id: 'rua', nome: 'Pneu de rua', desc: 'Pneu de rua, até 500 cv, na pista sem cola', dist: 201, track: 'noprep', ok: (q) => /^rua/.test(q.p.pneu) && q.cv <= 500, alvo: [7.1, 7.8, 9.0] },
+    { id: 'pouco', nome: 'Pouco cavalo, muita mão', desc: 'Qualquer carro, até 250 cv', dist: 201, track: 'prep', ok: (q) => q.cv <= 250, alvo: [7.4, 8.1, 9.3] },
+    { id: 'rwd', nome: 'Traseira no asfalto frio', desc: 'Só tração traseira, até 600 cv, na pista sem cola', dist: 201, track: 'noprep', ok: (q) => q.drv === 'RWD' && q.cv <= 600, alvo: [5.85, 6.4, 7.4] },
+    { id: 'vw', nome: 'Copa Volks', desc: 'Só VW, até 400 cv', dist: 402, track: 'prep', ok: (q) => /^VW/.test(q.nome) && q.cv <= 400, alvo: [10.45, 11.4, 13.2] },
+    { id: 'monstro', nome: 'Mil cavalos', desc: 'Só carro com 1.000 cv ou mais', dist: 402, track: 'prep', ok: (q) => q.cv >= 1000, alvo: [6.3, 6.9, 8.2] },
+  ];
+  const desafDe = (w) => DESAF[((w * 5 + 3) % DESAF.length + DESAF.length) % DESAF.length];
+  function fichaCarro(key, parts, tune) { const id = P.baseId(key), car = P.carById(id), { d, t } = S.derive(key, parts, tune, 'prep', 1); return { id, nome: car.nome, ano: parseInt(car.ano) || 1990, drv: S.driveOf(car, parts), p: parts, cv: cvOf(P.peakPower(d, t.boost).kw + (d.nitroKw || 0)) }; }   // o nitro conta na potência da regra
+  const MED = ['ouro', 'prata', 'bronze'], MEDP = [40000, 20000, 10000];
+  const semMinha = () => (prof.sem && prof.sem.w === semanaN() ? prof.sem : null);
+  function semDepois(r, result) {
+    if ((P.AIR.p || 1) !== 1 || r.et == null || r.foul || result === 'apagou' || result === 'semlargada' || emp.key) return; const w = semanaN(), Q = desafDe(w); if (+r.dist !== Q.dist || r.track !== Q.track) return;
+    const q = { id: P.baseId(r.carId), nome: P.carById(r.carId).nome, ano: parseInt(P.carById(r.carId).ano) || 1990, drv: r.d.drive, p: cur().parts, cv: cvOf(P.peakPower(r.d, r.t.boost).kw + (r.d.nitroKw || 0)) }; if (!Q.ok(q)) return;
+    const a = semMinha() || { w, et: 99, med: 3, n: 0 }, et = +r.et.toFixed(3), antes = a.et; a.n = (a.n || 0) + 1; prof.sem = a; if (et >= a.et) { save(); return; }
+    Object.assign(a, { et, rt: +(r.rt || 0).toFixed(3), car: q.id, cv: q.cv, trap: +(r.trap || 0).toFixed(1) }); const m = Q.alvo.findIndex((t) => et <= t); let msg = antes > 90 ? `Desafio da semana: primeiro tempo, ${fmt(et)} s.` : `Desafio da semana: baixou para ${fmt(et)} s!`;
+    if (m >= 0 && m < a.med) { let v = 0; for (let k = m; k < a.med; k++) v += MEDP[k]; a.med = m; prof.money += v; msg += ` Medalha de ${MED[m]}: ${brl(v)}!`; ding(); goalHit('semana'); if (m === 0) goalHit('ouro'); }
+    save(); pushCrew(); if (NUVEM.usa && conta) { clearTimeout(saveTimer); contaSalva(); } renderHudTop(); setTimeout(() => toast(msg, 7000), 1200);
+  }
+  function semFalta() { const s = (semanaN() + 1) * 604800 + 345600 + 10800 - Date.now() / 1000, d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600); return d > 0 ? `${d} dia${d > 1 ? 's' : ''} e ${h} h` : `${h} h`; }
+  function semCartao(b) {
+    const Q = desafDe(semanaN()), s = semMinha(), box = el('div', 'semana'); b.appendChild(box); let q = null; try { q = fichaCarro(prof.current, cur().parts, cur().tune); } catch (e) { /* segue */ } const pode = q && Q.ok(q);
+    const t = el('div', 'st'); t.append(el('i', '', 'DESAFIO DA SEMANA'), el('b', '', Q.nome), el('span', '', `${Q.desc} · ${Q.dist} m · troca em ${semFalta()}`)); box.appendChild(t);
+    const m = el('div', 'sm'); MED.forEach((n, i) => { const x = el('div', 'md ' + n + (s && s.med <= i ? ' ok' : '')); x.append(el('b', '', `${fmt(Q.alvo[i], 2)} s`), el('span', '', `${n} · ${brl(MEDP[i])}`)); m.appendChild(x); }); box.appendChild(m);
+    box.appendChild(el('p', 'note', s && s.et < 90 ? `Seu melhor: ${fmt(s.et)} s com ${P.carById(s.car).nome} (${s.cv} cv).` : 'Você ainda não marcou tempo nesta semana.'));
+    if (q) box.appendChild(el('p', 'note' + (pode ? ' sim' : ' nao'), pode ? `O seu ${q.nome} pode correr: ${q.cv} cv.` : `O seu ${q.nome} não entra nesta regra (${q.cv} cv, tração ${{ FWD: 'dianteira', RWD: 'traseira', AWD: '4x4' }[q.drv]}). Troque de carro ou ajuste as peças.`));
+    const g = el('div', 'lb'), b1 = el('button', 'btn pri', 'Correr o desafio'); b1.disabled = !pode; b1.onclick = () => { prof.settings.dist = Q.dist; prof.settings.track = Q.track; prof.settings.rival = 'none'; fanSel = null; save(); rederive(); W.setFinish(Q.dist); closeModal(); goQueue(); toast(`Desafio da semana: ${Q.desc}. Faça o melhor tempo que der.`, 5000); }; const b2 = el('button', 'btn', 'Ver a classificação'); b2.onclick = () => { rk.view = 'semana'; openRanking(); }; g.append(b1); if (modal.kind !== 'rank') g.append(b2); box.appendChild(g);
+  }
+
+  // ---------- fantasma: a passada gravada (sua ou de outro piloto) corre na outra faixa ----------
+  const F36 = (n) => Math.max(0, Math.min(46655, Math.round(n))).toString(36).padStart(3, '0');
+  function fanGrava(r) { try { const R = r.rec; if (!R || R.length < 10) return null; const z0 = r.z0f != null ? r.z0f : R[0][1], fim = DISTM[r.dist] + 25; let s = '', i = 0; for (let t = 0; t < 40; t += 0.1) { while (i < R.length - 2 && R[i + 1][0] < t) i++; const a = R[i], b = R[i + 1] || a, k = clamp((t - a[0]) / ((b[0] - a[0]) || 1), 0, 1), d = z0 - (a[1] + (b[1] - a[1]) * k); s += F36(d * 20); if (d > fim || t > R[R.length - 1][0]) break; } return s; } catch (e) { return null; } }
+  function fanPos(p, t) { const n = p.length / 3, k = Math.max(0, t) * 10, i = Math.min(n - 1, Math.floor(k)), g = (j) => parseInt(p.slice(j * 3, j * 3 + 3), 36) / 20; if (i >= n - 1) { const a = g(Math.max(0, n - 2)), b = g(n - 1); return b + (b - a) * (k - (n - 1)); } return g(i) + (g(i + 1) - g(i)) * (k - i); }
+  const fanOk = (p) => typeof p === 'string' && p.length >= 30 && p.length < 1400 && p.length % 3 === 0 && /^[0-9a-z]+$/.test(p);
+  function fanGuarda(key, r) { const p = fanGrava(r); if (!p) return; prof.fan = prof.fan && typeof prof.fan === 'object' ? prof.fan : {}; prof.fan[key] = { p, rt: +(r.rt || 0).toFixed(3), et: +r.et.toFixed(3), cor: cur().color, at: Date.now() }; const ks = Object.keys(prof.fan); if (ks.length > 24) { ks.sort((a, b) => prof.fan[a].at - prof.fan[b].at); delete prof.fan[ks[0]]; } }
+  let fanSel = null;
+  function fanLista(dist, track) { const L = []; for (const k of Object.keys(prof.fan || {})) { const [car, tr, d] = k.split('|'), f = prof.fan[k]; if (tr === track && +d === +dist && f && fanOk(f.p) && P.CARS.find((c) => c.id === P.baseId(car))) L.push({ nome: `Você · ${P.carById(car).nome}`, car: P.baseId(car), cor: f.cor, et: f.et, rt: f.rt, p: f.p, dist: +dist, track, eu: 1 }); }
+    L.sort((a, b) => a.et - b.et); return L; }
+  async function fanAmigos(dist, track) { const out = []; try { if (NUVEM.usa) { const L = await NUVEM.pede('fantasmas', { p_pista: track, p_dist: +dist }); for (const x of L || []) if (x && fanOk(x.p) && isFinite(+x.et) && P.CARS.find((c) => c.id === P.baseId(x.car)) && !(conta && x.nome === conta.nome)) out.push({ nome: `${String(x.nome).slice(0, 20)} · ${P.carById(P.baseId(x.car)).nome}`, car: P.baseId(x.car), cor: safeColor(x.cor), et: +x.et, rt: +x.rt || 0, p: x.p, dist: +dist, track }); }
+      else { const ids = [], tmp = []; for (const d of cloud.docs) { if (d.id === cloud.me) continue; let best = null; const fs = (d.data && d.data.fan) || {}; for (const k of Object.keys(fs)) { const [car, tr, ds] = k.split('|'), f = fs[k]; if (tr === track && +ds === +dist && f && fanOk(f.p) && isFinite(+f.et) && P.CARS.find((c) => c.id === P.baseId(car)) && (!best || f.et < best.et)) best = { car: P.baseId(car), cor: safeColor(f.cor), et: +f.et, rt: +f.rt || 0, p: f.p, dist: +dist, track }; } if (best) { ids.push(d.id); tmp.push(best); } }
+        let nm = {}; if (cloud.user && ids.length) try { nm = await cloud.user.profiles(ids); } catch (e) { nm = {}; } tmp.forEach((f, i) => out.push(Object.assign(f, { nome: `${(nm[ids[i]] && nm[ids[i]].name) || 'Piloto'} · ${P.carById(f.car).nome}` }))); } } catch (e) { /* sem nuvem */ } return out.sort((a, b) => a.et - b.et).slice(0, 12); }
+  function fanUI(b) { const st = prof.settings; b.appendChild(el('h4', 'disp', 'Fantasma')); b.appendChild(el('p', 'note', 'Corra contra uma passada gravada: a sua melhor ou a de outro piloto, mesmo com ele fora do jogo. Ele larga na outra faixa com a reação e o tempo que fez no dia.')); const rv = el('div', 'rivals'); b.appendChild(rv);
+    const bot = (f) => { const x = el('button'); x.setAttribute('aria-pressed', String(!!fanSel && fanSel.p === f.p)); x.append(el('b', '', f.nome), el('span', '', `${fmt(f.et)} s · reação ${fmt(f.rt)}`)); x.onclick = () => { fanSel = fanSel && fanSel.p === f.p ? null : f; if (fanSel) { st.rival = 'none'; MODELS.load(f.car); } save(); openCorrida(); }; rv.appendChild(x); };
+    const L = fanLista(st.dist, st.track); L.slice(0, 6).forEach(bot); if (!L.length) rv.appendChild(el('p', 'note', 'Nenhuma passada sua gravada nesta pista e distância. Bata um recorde e ela fica salva aqui.'));
+    fanAmigos(st.dist, st.track).then((A) => { if (modal.kind === 'corrida' && rv.isConnected) A.forEach(bot); }); }
+  function fanLarga(r, f) {
+    r.fan = { f, x: LAY.lane[r.other], mesh: null }; const faz = () => { const m = W.makeCar(f.car, f.cor || '#9fd8ff', { low: true }), vis = new Map(); m.root.traverse((o) => { if (!o.isMesh || Array.isArray(o.material)) return; o.castShadow = false; let q = vis.get(o.material); if (!q) { q = new T.MeshBasicMaterial({ color: 0x8fe0ff, transparent: true, opacity: 0.2, depthWrite: false, side: T.FrontSide }); vis.set(o.material, q); } o.material = q; o.renderOrder = 3; o.userData.noLod = 1; o.userData.noBatch = 1; }); r.fan.mats = [...vis.values()]; scene.add(m.root); return m; };
+    r.fan.mesh = faz(); const F = r.fan; seFalta(F.mesh, () => { if (race !== r || !F.mesh) return; scene.remove(F.mesh.root); F.mesh.dispose(); F.mesh = faz(); }); toast(`Fantasma: ${f.nome}, ${fmt(f.et)} s`, 3500); }
+  function fanPasso(r, tN) { const F = r.fan; if (!F || !F.mesh) return; const t = tN - r.green - (F.f.rt || 0), d = isFinite(t) && t > 0 ? fanPos(F.f.p, t) : 0; placeMesh(F.mesh, F.x, F.mesh.len / 2 - d, 0); F.mesh.spin(d / 0.29, 0); const op = d > DISTM[r.dist] + 60 ? Math.max(0, 0.2 - (d - DISTM[r.dist] - 60) / 400) : 0.2; for (const m of F.mats || []) m.opacity = op; }
+  let fanVelho = null; function fanTira(r) { if (r && r.fan && r.fan.mesh) { scene.remove(r.fan.mesh.root); r.fan.mesh.dispose(); for (const m of r.fan.mats || []) m.dispose(); r.fan.mesh = null; } }
+  function fanSolto() { if (race && race.fan) fanVelho = race; else if (fanVelho && fanVelho !== race) { fanTira(fanVelho); fanVelho = null; } }
+  function fanDepois(r) { const F = r.fan; if (!F || r.et == null) return; const dif = (r.rt + r.et) - ((F.f.rt || 0) + F.f.et); setTimeout(() => toast(r.foul ? `Queimou: o fantasma de ${F.f.nome.split(' · ')[0]} leva essa.` : `Você chegou ${fmt(Math.abs(dif))} s ${dif <= 0 ? 'na frente' : 'atrás'} do fantasma (${F.f.nome}).`, 7000), 900); if (!r.foul && dif <= 0) { if (!F.f.eu) goalHit('fantasma'); ding(); } }
+
+  // ---------- classificação de todo mundo ----------
+  const vivoPub = () => { const o = { lad: ladRung(), wins: (prof.stats && prof.stats.wins) || 0, fan: {} }; if (prof.sem && prof.sem.et < 90) o.sem = { w: prof.sem.w, et: prof.sem.et, rt: prof.sem.rt, car: prof.sem.car, cv: prof.sem.cv }; for (const k of Object.keys(prof.fan || {}).slice(-16)) { const f = prof.fan[k]; o.fan[k] = { p: f.p, et: f.et, rt: f.rt, cor: f.cor || '#888888' }; } return o; };
+  function docsTodos() { const L = cloud.docs.map((d) => ({ id: d.id, d: d.data || {} })), eu = cloud.me || 'local'; if (prof) { const i = L.findIndex((x) => x.id === eu), m = Object.assign({ runs: prof.bests }, vivoPub()); if (i >= 0) L[i] = { id: eu, d: Object.assign({}, L[i].d, { lad: m.lad, wins: m.wins, sem: m.sem || L[i].d.sem }), eu: 1 }; else L.push({ id: eu, d: m, eu: 1 }); } return L; }
+  async function nomesDe(ids) { let nm = {}; const q = ids.filter((u) => u !== 'local' && u !== cloud.me); if (cloud.user && q.length) try { nm = await cloud.user.profiles(q); } catch (e) { nm = {}; } return (id) => (id === 'local' || id === cloud.me ? 'Você' : (nm[id] && nm[id].name) || 'Piloto'); }
+  function tabela(b, cab, linhas) { const tb = el('table', 'rk'), th = el('tr'); for (const [t, n] of cab) th.appendChild(el('th', n ? 'n' : '', t)); tb.appendChild(th); linhas.forEach(([eu, cel]) => { const tr = el('tr', eu ? 'me' : ''); cel.forEach((v, j) => tr.appendChild(el('td', cab[j][1] ? 'n' : '', String(v)))); tb.appendChild(tr); }); b.appendChild(tb); }
+  const cloudMsg = () => ({ loading: 'Carregando a classificação…', slow: 'A classificação está demorando para carregar.', error: 'Não deu para carregar a classificação agora.', off: 'Aqui só aparece você. Pelo site, com a sua conta, aparece todo mundo.', cache: 'Mostrando dados salvos; atualizando…' })[cloud.state];
+  // pontos: colocação em cada carro, pista e distância (10, 8, 6, 5, 4, 3, 2, 1), a posição na Lista e o desafio da semana
+  function geralConta() { const L = docsTodos().map((x) => Object.assign(x, { pts: 0, prim: 0, best: null })), tab = {}, PT = [10, 8, 6, 5, 4, 3, 2, 1], n = ladList().length + 1;
+    for (const x of L) for (const k of Object.keys(x.d.runs || {})) { const r = x.d.runs[k]; if (!r || !isFinite(+r.et) || +r.et < 2 || !P.CARS.find((c) => c.id === P.baseId(r.car || ''))) continue; const q = P.baseId(r.car) + '|' + r.track + '|' + r.dist; (tab[q] = tab[q] || []).push([+r.et, x]); if (+r.dist === 201 && r.track === 'prep' && (!x.best || r.et < x.best.et)) x.best = r; }
+    for (const q in tab) { const dono = new Set(); tab[q].sort((a, b) => a[0] - b[0]); let i = 0; for (const [, x] of tab[q]) { if (dono.has(x)) continue; dono.add(x); if (i < PT.length) x.pts += PT[i]; if (!i) x.prim++; i++; } }
+    const w = semanaN(); L.filter((x) => x.d.sem && x.d.sem.w === w && isFinite(+x.d.sem.et)).sort((a, b) => a.d.sem.et - b.d.sem.et).forEach((x, i) => { x.semP = i + 1; x.pts += [25, 18, 15, 12, 10, 8, 6, 4, 2, 1][i] || 0; });
+    for (const x of L) { const r = clamp(Math.floor(+x.d.lad || 0), 0, n - 1); x.lp = n - r; x.pts += r * 2; } return L.filter((x) => x.pts > 0 || x.eu).sort((a, b) => b.pts - a.pts); }
+  async function renderGeral(b) { const m = cloudMsg(); if (m) b.appendChild(el('p', 'note', m)); b.appendChild(el('p', 'note', 'Pontos somados: a sua colocação em cada carro, pista e distância, a posição na Lista e o desafio da semana.')); const L = geralConta(), nm = await nomesDe(L.map((x) => x.id)); if (modal.kind !== 'rank' || rk.view !== 'geral' || !b.isConnected) return;
+    tabela(b, [['#', 0], ['Piloto', 0], ['Pontos', 1], ['Primeiros', 1], ['Na Lista', 1], ['Semana', 1], ['Melhor 201 m', 1]], L.slice(0, 50).map((x, i) => [x.eu, [i + 1, nm(x.id), x.pts, x.prim, posTxt(x.lp), x.semP ? posTxt(x.semP) : '—', x.best ? `${fmt(+x.best.et)} s · ${P.carById(P.baseId(x.best.car)).nome}` : '—']])); }
+  async function renderSemana(b) { const w = semanaN(), Q = desafDe(w), m = cloudMsg(); semCartao(b); if (m) b.appendChild(el('p', 'note', m)); const L = docsTodos().filter((x) => x.d.sem && x.d.sem.w === w && isFinite(+x.d.sem.et) && P.CARS.find((c) => c.id === x.d.sem.car)).sort((a, c) => a.d.sem.et - c.d.sem.et), nm = await nomesDe(L.map((x) => x.id)); if (modal.kind !== 'rank' || rk.view !== 'semana' || !b.isConnected) return;
+    if (!L.length) { b.appendChild(el('p', 'note', 'Ninguém marcou tempo nesta semana. O primeiro lugar está livre.')); return; }
+    tabela(b, [['#', 0], ['Piloto', 0], ['Carro', 0], ['cv', 1], ['Reação', 1], ['Tempo', 1], ['Medalha', 1]], L.slice(0, 50).map((x, i) => { const s = x.d.sem, k = Q.alvo.findIndex((t) => s.et <= t); return [x.eu, [i + 1, nm(x.id), P.carById(s.car).nome, Math.round(+s.cv) || '—', fmt(+s.rt || 0), fmt(+s.et), k >= 0 ? MED[k] : '—']]; })); }
 
   // ---------- metas ----------
   const GOALS = [
@@ -17899,6 +18277,8 @@ const NUVEM = (() => {
     { id: 'cidade', nome: 'Junte R$ 10.000 de uma vez correndo em Santa Aurora', pr: 6000 },
     { id: 'trabalho', nome: 'Faça 10 trabalhos em Santa Aurora', pr: 5000 },
     { id: 'aposta', nome: 'Ganhe uma aposta contra um amigo no multijogador', pr: 8000 },
+    { id: 'vivo', nome: 'Ganhe um evento ao vivo', pr: 5000 }, { id: 'vivo10', nome: 'Ganhe 10 eventos ao vivo', pr: 25000 }, { id: 'lista', nome: 'Entre na Lista dos 10', pr: 20000 }, { id: 'numero1', nome: 'Seja o número 1 da Lista', pr: 60000 },
+    { id: 'semana', nome: 'Ganhe uma medalha no desafio da semana', pr: 8000 }, { id: 'ouro', nome: 'Ganhe a medalha de ouro no desafio da semana', pr: 25000 }, { id: 'fantasma', nome: 'Vença o fantasma de outro piloto', pr: 10000 }, { id: 'lavado', nome: 'Lave o carro no lava-jato', pr: 2000 }, { id: 'encontro', nome: 'Tire nota 10 no encontro de som e rebaixados', pr: 15000 },
   ];
   function goalHit(id) {
     prof.goals = prof.goals || {}; if (prof.goals[id]) return;
@@ -17983,7 +18363,7 @@ const NUVEM = (() => {
     const off = r.cpu.o, x = p.x - p.dz * off, z = p.z + p.dx * off;   // anda na faixa livre (prefere a da direita)
     placeMesh(r.cpu.mesh, x, z, Math.atan2(p.dx, -p.dz)); r.cpu.x = x; r.cpu.z = z;
   }
-  function rachaCancel(msg) { if (!racha) return; polGone(racha); scene.remove(racha.cpu.mesh.root); racha.cpu.mesh.dispose(); racha = null; if (msg) toast(msg, 5000); setPrompt(''); }
+  function rachaCancel(msg) { if (!racha) return; if (racha.vivo && ev43.ativo === racha.vivo) ev43.ativo = null; polGone(racha); scene.remove(racha.cpu.mesh.root); racha.cpu.mesh.dispose(); racha = null; if (msg) toast(msg, 5000); setPrompt(''); }
   // ---------- polícia no racha: viatura genérica (sem marca), giroflex e sirene; se encostar em você devagar, você é pego ----------
   function polMake(lbl) {
     const prf = lbl === 'PRF', id = ['golf7', 'opala', 'voyage', 'gol', 'uno', P.baseId(prof.current)].find((i) => MODELS.has(i)) || 'opala'; if (!MODELS.has('golf7')) MODELS.load('golf7').catch(() => 0);
@@ -18127,11 +18507,11 @@ const NUVEM = (() => {
   function rachaEnd(win, why) {
     const r = racha; if (!r || r.done) return; r.done = { win, at: now() };
     const bonus = win ? RACHA_BONUS : 0; r.bonus = bonus;   // ganhar o racha paga a aposta e mais um prêmio da rodovia
-    prof.money += win ? r.bet + bonus : -Math.min(r.bet, prof.money); prof.stats.runs++; if (win) prof.stats.wins++;
+    prof.money += win ? r.bet + bonus : -Math.min(r.bet, prof.money); prof.stats.runs++; if (win) prof.stats.wins++; vivoRacha(r, win);
     if (win) { goalHit('racha'); ding(); crewAdd(3, 'racha ganho');
       const lap = now() - r.go, rb = prof.rachaBest = prof.rachaBest || {}; if (!rb[prof.current] || lap < rb[prof.current].t) { rb[prof.current] = { t: +lap.toFixed(2), at: Date.now() }; setTimeout(() => toast(`Recorde de volta na rodovia com este carro: ${fmt(lap, 2)} s`, 4000), 2500); } }
     save(); renderHudTop();
-    toast(win ? `Ganhou o racha! +${brl(r.bet + bonus)} (aposta ${brl(r.bet)} + prêmio ${brl(bonus)})${why ? ' (' + why + ')' : ''}` : `Perdeu o racha${why ? ' (' + why + ')' : ''}. −${brl(r.bet)}`, 7000);
+    toast(win ? `Ganhou o racha! +${brl(r.bet + bonus)} ${r.bet ? `(aposta ${brl(r.bet)} + prêmio ${brl(bonus)})` : ''}${why ? ' (' + why + ')' : ''}` : `Perdeu o racha${why ? ' (' + why + ')' : ''}.${r.bet ? ' −' + brl(r.bet) : ''}`, 7000);
     setTimeout(() => { if (racha === r) rachaCancel(); }, 6000);
   }
   function rachaUpdate(dt) {
@@ -18197,23 +18577,26 @@ const NUVEM = (() => {
     const opts = [['none', 'Sozinho', 'Espera 10 s na fila. Só passada e recorde.']].concat(Object.keys(S.CPU).map((k) => [k, S.CPU[k].nome, `Prêmio da vitória: ${brl(Math.round(S.CPU[k].premio * (S.PAYK || 1) / 50) * 50)}${olh ? ` · Olheiro: faz uns ${fmt(cpuEt(k, st.track, st.dist), 2)} s` : ''}`]));
     for (const [k, nome, desc] of opts) {
       const bt = el('button'); bt.setAttribute('aria-pressed', String(st.rival === k));
-      bt.append(el('b', '', nome), el('span', '', desc)); bt.onclick = () => { st.rival = k; upd(); }; rv.appendChild(bt);
+      bt.append(el('b', '', nome), el('span', '', desc)); bt.onclick = () => { st.rival = k; fanSel = null; upd(); }; rv.appendChild(bt);
     }
     b.appendChild(rv);
+    if (fanSel && (+fanSel.dist !== +st.dist || fanSel.track !== st.track)) fanSel = null; fanUI(b);
     b.appendChild(el('p', 'note', 'Se o seu amigo parar no outro retângulo, a corrida é contra ele (espera de 3 s) e vale ' + brl(Math.round(2000 * (S.PAYK || 1) / 50) * 50) + ' de prêmio para quem ganhar.'));
     b.appendChild(el('h4', 'disp', 'Aposta'));
     row('Valor', seg([[0, 'Sem aposta'], [500, brl(500)], [1000, brl(1000)], [2500, brl(2500)], [5000, brl(5000)], [10000, brl(10000)], [25000, brl(25000)], [50000, brl(50000)], [100000, brl(100000)]], st.aposta || 0, (v) => { st.aposta = v; upd(); }));
     b.appendChild(el('p', 'note', 'Vale contra os adversários da CPU: ganhou, leva o valor além do prêmio; perdeu, queimou a largada ou o motor apagou, paga. Não aposta mais do que tem na conta.'));
   }
   // ranking
-  const rk = { dist: null, track: null, view: 'tempos' };
+  const rk = { dist: null, track: null, view: 'geral' };
   function openRanking() { openModal('rank'); rk.dist = rk.dist || prof.settings.dist; rk.track = rk.track || prof.settings.track; renderRanking(); if (NUVEM.usa) sbRank(); }
   async function renderRanking() {
     if (modal.kind !== 'rank') return;
     mbox.innerHTML = '';
     head('Ranking <span>Reta 43</span>');
     const b = el('div', 'mbody'); mbox.appendChild(b);
-    { const vr = el('div', 'setrow'); vr.append(seg([['tempos', 'Tempos'], ['equipes', 'Equipes'], ['livro', 'Livro de recordes']], rk.view, (v) => { rk.view = v; renderRanking(); })); b.appendChild(vr); }
+    { const vr = el('div', 'setrow'); vr.append(seg([['geral', 'Geral'], ['semana', 'Semana'], ['tempos', 'Tempos'], ['equipes', 'Equipes'], ['livro', 'Livro de recordes']], rk.view, (v) => { rk.view = v; renderRanking(); })); b.appendChild(vr); }
+    if (rk.view === 'geral') return renderGeral(b);
+    if (rk.view === 'semana') return renderSemana(b);
     if (rk.view === 'equipes') return renderCrews(b);
     if (rk.view === 'livro') return renderBook(b);
     const ctr = el('div', 'setrow');
@@ -18303,7 +18686,7 @@ const NUVEM = (() => {
     { const r = el('button', 'btn', 'Voltar as teclas para o padrão'); r.onclick = () => { prof.settings.teclas = {}; save(); teclasMap(); openHelp(); toast('Teclas padrão de volta', 2000); }; r.style.marginTop = '10px'; b.appendChild(r); }
     b.appendChild(el('h4', '', 'Outros comandos'));
     const h = el('div', 'help');
-    for (const [k, t] of [['Mouse', 'Arraste para girar a câmera, roda para zoom'], ['Enter', 'Fechar o comprovante'], ['Esc', 'Pausa e menus (Esc também cancela a troca de tecla)']]) {
+    for (const [k, t] of [['Enter', 'Aceitar o evento que apareceu na tela, ou lavar o carro parado no lava-jato'], ['Mouse', 'Arraste para girar a câmera, roda para zoom'], ['Enter', 'Fechar o comprovante'], ['Esc', 'Pausa e menus (Esc também cancela a troca de tecla)']]) {
       const d = el('div'); d.append(el('span', '', t), el('kbd', '', k)); h.appendChild(d);
     }
     b.appendChild(h);
@@ -18318,7 +18701,7 @@ const NUVEM = (() => {
     btn('Continuar', () => closeModal(), 'pri pfull');
     sec('Correr');
     btn('Corrida', () => { if (!race) openCorrida(); else toast('Termine a passada antes'); });
-    btn('Eventos', () => { if (!race) openEventos(); else toast('Termine a passada antes'); });
+    btn('Eventos e a Lista', () => { if (!race) openEventos(); else toast('Termine a passada antes'); });
     btn('Conquistas', () => openMetas());
     btn('Ranking', () => openRanking());
     sec('Ajustes');
@@ -18395,6 +18778,7 @@ const NUVEM = (() => {
       if (racha) { try { rachaUpdate(dt); } catch (e) { console.warn('racha', e); rachaCancel(); } }
       try { if (POLICIA) roamPolUpdate(dt); } catch (e) { console.warn('PRF', e); roamPol = null; }
       try { cityUpdate(dt); } catch (e) { console.warn('cidade', e); cityRun = null; }
+      try { vivoTick(dt); } catch (e) { if (!vivoTick.err) { vivoTick.err = 1; console.warn('vivo', e && (e.stack || e.message)); } }
       try { jobTick(dt); } catch (e) { console.warn('trabalho', e); endJob(); }
       try { roadTick(); } catch (e) { /* segue */ }
       if (W.estTick) W.estTick(Math.min(0.1, dtRaw));
@@ -18422,9 +18806,9 @@ const NUVEM = (() => {
       me.pv = pv0 + ((pT - me.pitch) * wN * wN - pv0 * 2 * zt * wN) * sdt; me.pitch += me.pv * sdt;
       me.hv = hv0 + ((hT - me.heave) * wN * wN - hv0 * 2 * zt * wN) * sdt; me.heave += me.hv * sdt;
       if (m.body.userData.y0 == null) m.body.userData.y0 = m.body.position.y;
-      m.body.position.y = m.body.userData.y0 + me.heave;
+      m.body.position.y = m.body.userData.y0 + me.heave + (me.arY || 0);   // v126: mais a altura da suspensão a ar
       me.roll += (clamp((me.latA || 0) / G * 0.04, -0.05, 0.05) - me.roll) * Math.min(1, dt * 6);
-      m.body.rotation.x = m.rake + me.pitch + (me.slope || 0); m.body.rotation.z = me.mode === 'roam' ? me.roll : 0;
+      m.body.rotation.x = m.rake + me.pitch + (me.slope || 0) + (me.arP || 0); m.body.rotation.z = me.mode === 'roam' ? me.roll : 0;
       // motor longitudinal torce a carroceria quando acelera parado; na lenta com comando bravo o carro balança junto com o motor
       { const cmd = cur().parts.comando, lp = cmd === 'c300' ? 1 : cmd === 'c288' ? 0.55 : cmd === 'c272' ? 0.25 : 0, on = !me.engOff, slow = Math.abs(me.v) < 3;
         const trans = ['monza', 'escort', 'uno', 'fiat147', 'golf', 'civic', 'kadett', 'gol', 'voyage', 'saveiro'].includes(P.baseId(prof.current)) && !cur().parts.motor;
@@ -18492,9 +18876,10 @@ const NUVEM = (() => {
   requestAnimationFrame(frame);
   // gancho para testes automatizados
   window.R43_OCUPADO = () => !!(race || racha);   // o site só interrompe para atualizar fora da corrida
+  window.__r43vv = { ev43, DESAF, desafDe, semanaN, evMonta, evAceita, AR, arDe, get lava() { return lava; }, lavaStart, get carreta() { return minhaCarreta; }, fanGrava, fanPos, get fanSel() { return fanSel; }, set fanSel(v) { fanSel = v; }, fanLista, geralConta, listaPos, semMinha, fichaCarro, get job() { return job; }, som };
   window.__r43 = { openConta: () => openConta(), save: () => save(), conta: () => [conta, contaSt, cloud], carga, mini: { carThumb, partThumb, lookOf }, useCar: (k) => { const o = prof.current; prof.current = k; padSwap(o); save(); rederive(); rebuildMesh(); }, job: () => job, startJob: (i) => startJob(i), foot: () => foot, toggleFoot: () => toggleFoot(), polMake: (l) => polMake(l), city: () => cityRun, cpol: () => cityPol, cpolGo: () => { cityFast = 3; }, net: () => ({ mode: net.mode, why: net.why, connected: net.connected, myPeer: net.myPeer, meshes: net.meshes.size, peers: others().map((p) => ({ peer: p.peer, nm: nameOf(p), x: p.presence.x, z: p.presence.z, mode: p.presence.mode, off: Math.round(clockOff(p.peer)) })), remote: [...net.meshes.values()].map((o) => [+o.x.toFixed(1), +o.z.toFixed(1)]) }), me, scene, keys, renderer, camera, W, oficina: (t) => openOficina(t), step: (dt) => { roamStep(dt); groundStep(dt); }, rederive: () => rederive(), race: () => race, prof: () => prof, rebuild: () => rebuildMesh(), evStart: (id) => evStart(id), openEventos: () => openEventos(), openMetas: () => openMetas(), goQueue: () => goQueue(), partThumb: (cat, opt) => partThumb(cat, opt, prof.cars[prof.current]), put(x, z, h) { me.x = x; me.z = z; me.h = h || 0; me.v = 0; me.vy = 0; me.yaw = 0; }, foot: () => foot, dent: (...a) => dentMe(...a), racha: (id, bet) => rachaStart(id || Object.keys(S.CPU)[0], bet || 1000), rachaSt: () => racha, roamPol: () => roamPol, emp: () => ({ key: emp.key, from: emp.from, auth: emp.auth, own: emp.own ? emp.own.key : null, lent: emp.lent ? { peer: emp.lent.peer, auth: emp.lent.auth } : null, walkers: net.walkers.size, parked: net.parked.size, id: net.room && net.room.id }), openEcu: () => openEcu(), radios: () => [...rRadio.entries()].map(([k, r]) => [k, r.key, +r.g.gain.value.toFixed(3), r.h.P.mute]), som: () => ({ on: som.on, radio: !!som.radio, nome: som.nome }), somToggle: () => somToggle(), remotePil: () => [...net.meshes.values()].map((o) => !!(o.mesh.pilot && o.mesh.pilot())) };
 })();
 
 
 </script>
-<script src="site.js?v=125"></script></body></html>
+<script src="site.js?v=126"></script></body></html>
