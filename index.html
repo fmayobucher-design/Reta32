@@ -80,7 +80,7 @@ body.showroom.gfull #tl, body.showroom.gfull #tr, body.showroom.gfull #prompt, b
 .modal.gfull .gnav:hover { background: #ffb01f; color: #1a1206; }
 .modal.gfull .gnav.prev { left: 14px; } .modal.gfull .gnav.next { right: 14px; }
 .modal.gfull .gcount { display: block; position: fixed; left: 50%; transform: translateX(-50%); bottom: 186px; font-family: var(--f-display); font-size: 13px; letter-spacing: 0.14em; color: #e9d7b6; background: rgba(12,11,18,0.7); padding: 3px 12px; border-radius: 999px; }
-</style><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#0b0d12"><meta name="description" content="Reta 43: jogo de arrancada com carros brasileiros, no navegador. Prepare o carro na oficina e corra com os amigos."><script>window.R43_SITE="123"</script></head><body><title>Reta 43</title>
+</style><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#0b0d12"><meta name="description" content="Reta 43: jogo de arrancada com carros brasileiros, no navegador. Prepare o carro na oficina e corra com os amigos."><script>window.R43_SITE="124"</script></head><body><title>Reta 43</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -913,7 +913,7 @@ addEventListener('unhandledrejection', function (e) { window.__showErr('promise:
     <p>Arrancada com clássicos brasileiros. Saia do box, pare no retângulo verde ou azul, segure o 2-step e solte no verde. O dinheiro das passadas vira peça na oficina.</p>
     <button class="btn pri" id="enter">Entrar no autódromo</button>
     <div><button class="lnk" id="contaBt" type="button">Entrar na minha conta</button></div>
-    <div class="ver" id="verTag">Versão 123 · se aparecer número menor, aperte F5</div>
+    <div class="ver" id="verTag">Versão 124 · se aparecer número menor, aperte F5</div>
     <div class="load" id="loadMsg"><span id="loadTxt">Carregando os modelos 3D…</span><i><b id="loadBar"></b></i></div>
     <div class="err" id="startErr" hidden></div>
     <details class="cred"><summary>Créditos dos modelos 3D</summary><p id="credList"></p></details>
@@ -2149,8 +2149,8 @@ const FX = (() => {
 function r43img(u) { return (typeof window !== 'undefined' && window.R43_IMG && window.R43_IMG[u]) || u; }
 const MODELS = (() => {
   const T = THREE;
-  const URLS = {"gtr": "m/gtr.json", "m3": "m/m3.json", "golf7": "m/golf7.json", "audi": "m/audi.json", "a3": "m/a3.json", "a3l": "m/a3l.json", "golgti": "m/golgti.json", "civic8": "m/civic8.json", "camaro6": "m/camaro6.json", "marea": "m/marea.json", "corvette": "m/corvette.json", "m4": "m/m4.json", "e2_b16": "m/e2_b16.json", "e2_lstt": "m/e2_lstt.json", "e2_sbcsc": "m/e2_sbcsc.json", "e2_v454": "m/e2_v454.json", "e2_air": "m/e2_air.json", "golbola": "m/golgti.json", "gol4": "m/gol4.json", "w_audi": "m/w_audi.json", "w_m3": "m/w_m3.json", "w_golf7": "m/w_golf7.json", "bancada": "m/bancada.json", "banco": "m/banco.json", "caixa": "m/caixa.json", "camaro": "m/camaro.json", "carrinho": "m/carrinho.json", "cavalete": "m/cavalete.json", "charger": "m/charger.json", "chevette": "m/chevette.json", "civic": "m/civic.json", "compressor": "m/compressor.json", "cones": "m/cones.json", "dart": "m/dart.json", "e30": "m/e30.json", "escort": "m/escort.json", "fusca": "m/fusca.json", "gaveteiro": "m/gaveteiro.json", "gol": "m/gol.json", "golf": "m/golf.json", "i4": "m/i4.json", "kadett": "m/kadett.json", "macaco": "m/macaco.json", "monza": "m/monza.json", "opala": "m/opala.json", "caravan": "m/caravan.json", "passat": "m/passat.json", "pine": "m/pine.json", "pine2": "m/pine2.json", "pneus": "m/pneus.json", "oficina": "m/oficina.json", "arvores": "m/arvores.json", "praca": "m/praca.json", "rackpneu": "m/rackpneu.json", "rim3": "m/rim3.json", "rim4": "m/rim4.json", "rim5": "m/rim5.json", "rim6": "m/rim6.json", "rim7": "m/rim7.json", "rim8": "m/rim8.json", "rim9": "m/rim9.json", "tambor": "m/tambor.json", "turbo": "m/turbo.json", "uno": "m/uno.json", "v8": "m/v8.json", "volante": "m/volante.json", "v_esp3": "m/v_esp3.json", "v_concha": "m/v_concha.json", "v_madeira": "m/v_madeira.json", "v_antigo": "m/v_antigo.json", "supra": "m/supra.json", "voyage": "m/voyage.json", "saveiro": "m/saveiro.json", "nova": "m/nova.json", "blower": "m/blower.json", "fiat147": "m/fiat147.json", "corcel": "m/corcel.json", "r34": "m/r34.json", "rx7": "m/rx7.json", "e2jz": "m/e2jz.json", "e13b": "m/e13b.json", "tribuna": "m/tribuna.json", "tribunac": "m/tribunac.json", "pine3": "m/pine3.json", "pilhapneu": "m/pilhapneu.json", "barreira": "m/barreira.json", "poste": "m/poste.json", "grade": "m/grade.json", "banquinho": "m/banquinho.json", "povo": "m/povo.json", "tilia1": "m/tilia1.json", "tilia2": "m/tilia2.json", "w_camaro": "m/w_camaro.json", "w_charger": "m/w_charger.json", "w_chevette": "m/w_chevette.json", "w_escort": "m/w_escort.json", "w_fiat147": "m/w_fiat147.json", "w_opala": "m/w_opala.json", "w_r34": "m/w_r34.json", "w_rx7": "m/w_rx7.json", "w_supra": "m/w_supra.json", "arqkit": "m/arqkit.json", "rua116": "m/rua116.json", "povo2": "m/povo2.json", "motores": "m/motores.json", "aerokit": "m/aerokit.json", "v_actros": "m/v_actros.json", "v_scania": "m/v_scania.json", "v_g7": "m/v_g7.json", "v_amarok": "m/v_amarok.json", "v_s10": "m/v_s10.json", "v_corrida": "m/v_corrida.json", "pontas": "m/pontas.json", "rd_10jan": "m/rd_10jan.json", "rd_a3": "m/rd_a3.json", "rd_autodrag": "m/rd_autodrag.json", "rd_base": "m/rd_base.json", "rd_bbslm": "m/rd_bbslm.json", "rd_bbsra": "m/rd_bbsra.json", "rd_bbsrs": "m/rd_bbsrs.json", "rd_beadlock": "m/rd_beadlock.json", "rd_billet6": "m/rd_billet6.json", "rd_classica": "m/rd_classica.json", "rd_convo": "m/rd_convo.json", "rd_convobl": "m/rd_convobl.json", "rd_cruz": "m/rd_cruz.json", "rd_curva": "m/rd_curva.json", "rd_drag5": "m/rd_drag5.json", "rd_e30": "m/rd_e30.json", "rd_estrela": "m/rd_estrela.json", "rd_estrelabl": "m/rd_estrelabl.json", "rd_ferro": "m/rd_ferro.json", "rd_fina12": "m/rd_fina12.json", "rd_funda5": "m/rd_funda5.json", "rd_gol": "m/rd_gol.json", "rd_golgti": "m/rd_golgti.json", "rd_kadett": "m/rd_kadett.json", "rd_magnum": "m/rd_magnum.json", "rd_monza": "m/rd_monza.json", "rd_orbital": "m/rd_orbital.json", "rd_petala": "m/rd_petala.json", "rd_pingo": "m/rd_pingo.json", "rd_prato": "m/rd_prato.json", "rd_prostar": "m/rd_prostar.json", "rd_prostar10": "m/rd_prostar10.json", "rd_ralinho": "m/rd_ralinho.json", "rd_rasgos": "m/rd_rasgos.json", "rd_rts": "m/rd_rts.json", "rd_trevo": "m/rd_trevo.json", "rd_turbina": "m/rd_turbina.json", "rd_uno": "m/rd_uno.json", "rd_vsplit": "m/rd_vsplit.json"};
-  const MH = {"m/gtr.json": ["8f4c16f496", 1065677], "m/m3.json": ["ad1da6c20d", 427068], "m/golf7.json": ["ad770741df", 3356717], "m/audi.json": ["2ba27fe72d", 798565], "m/a3.json": ["ec4d92d630", 453118], "m/a3l.json": ["d08ddebbdf", 326784], "m/golgti.json": ["664ddc40f3", 416546], "m/civic8.json": ["7220a15cfc", 1070409], "m/camaro6.json": ["7cd44e3f4b", 776862], "m/marea.json": ["945e03a5de", 974211], "m/corvette.json": ["6cb2c0e44f", 814261], "m/m4.json": ["727da8f5ff", 1035731], "m/e2_b16.json": ["116126ee22", 805110], "m/e2_lstt.json": ["06830d1530", 965298], "m/e2_sbcsc.json": ["26e57088a1", 1119505], "m/e2_v454.json": ["4986d630be", 596276], "m/e2_air.json": ["5eddf88eb6", 930173], "m/gol4.json": ["4a392910c9", 1154037], "m/w_audi.json": ["82a1e74db4", 50400], "m/w_m3.json": ["943214bf09", 36040], "m/w_golf7.json": ["247d9933bc", 111789], "m/bancada.json": ["1f7f32f6c9", 1384321], "m/banco.json": ["115aaba7c2", 119420], "m/caixa.json": ["ba6be8b9af", 127414], "m/camaro.json": ["2c58eca243", 2298139], "m/carrinho.json": ["4a0248cd67", 143362], "m/cavalete.json": ["c321d81b9b", 132854], "m/charger.json": ["c508e44887", 618729], "m/chevette.json": ["8a94d7d8c8", 1286395], "m/civic.json": ["0bd30b7f38", 120547], "m/compressor.json": ["e6cf601f84", 281118], "m/cones.json": ["6e79f80f8f", 142640], "m/dart.json": ["b331a79bdf", 427941], "m/e30.json": ["2703388718", 1843367], "m/escort.json": ["282dc2bed9", 967850], "m/fusca.json": ["caa427dae4", 2048161], "m/gaveteiro.json": ["15f3cc8f74", 75222], "m/gol.json": ["143752e0b9", 1840819], "m/golf.json": ["04a1b696d1", 496405], "m/i4.json": ["dccb8b010c", 1048537], "m/kadett.json": ["a11aee4f27", 855529], "m/macaco.json": ["0356628fe3", 188521], "m/monza.json": ["943d431f9d", 272839], "m/opala.json": ["60a98c7bda", 756391], "m/caravan.json": ["342b1821de", 568063], "m/passat.json": ["d853bb33e7", 36852], "m/pine.json": ["788bf3e185", 330345], "m/pine2.json": ["32e4f29278", 438651], "m/pneus.json": ["0835ce1e5e", 76039], "m/oficina.json": ["6200d1ee55", 210255], "m/arvores.json": ["3a948f2c53", 92434], "m/praca.json": ["e97494e665", 98273], "m/rackpneu.json": ["aa8c76ed62", 135636], "m/rim3.json": ["0a5af6c487", 63115], "m/rim4.json": ["225aae5fd8", 112022], "m/rim5.json": ["e0a0912fe4", 69293], "m/rim6.json": ["06d71cde82", 100470], "m/rim7.json": ["475a1c3f72", 65813], "m/rim8.json": ["0491e18fa5", 64112], "m/rim9.json": ["cbc2cb41c3", 136930], "m/tambor.json": ["b09e2dcca7", 77978], "m/turbo.json": ["c2eff21809", 144238], "m/uno.json": ["edcde5cf58", 415103], "m/v8.json": ["3ee639db4e", 1447779], "m/volante.json": ["d2063c43d4", 189029], "m/v_esp3.json": ["c1c730e23c", 99030], "m/v_concha.json": ["937b399133", 80532], "m/v_madeira.json": ["0f85df1c56", 93733], "m/v_antigo.json": ["1502e02ed6", 167873], "m/supra.json": ["66d6f52baf", 1619790], "m/voyage.json": ["f0e555ce71", 1310523], "m/saveiro.json": ["f40baafdff", 756476], "m/nova.json": ["ab4382298a", 1502210], "m/blower.json": ["bd4ff04f9c", 629178], "m/fiat147.json": ["ac27255f4e", 987529], "m/corcel.json": ["d8c5e1f22c", 154340], "m/r34.json": ["bad309f98c", 853040], "m/rx7.json": ["f9e1a47b10", 661102], "m/e2jz.json": ["581c5a2bba", 1247505], "m/e13b.json": ["70bc3bd817", 446825], "m/tribuna.json": ["4e09a3e32d", 111969], "m/tribunac.json": ["904675c750", 123537], "m/pine3.json": ["dfa269f4dc", 341117], "m/pilhapneu.json": ["c1b106ba80", 179166], "m/barreira.json": ["1063e8c375", 38053], "m/poste.json": ["7003abbaf9", 9321], "m/grade.json": ["3481433b05", 50908], "m/banquinho.json": ["d472a84db7", 8742], "m/povo.json": ["22930e6fce", 59614], "m/tilia1.json": ["3f19df50a1", 599437], "m/tilia2.json": ["5b97fd373d", 597578], "m/w_camaro.json": ["8f5e464dd9", 91571], "m/w_charger.json": ["6f10fb0342", 92431], "m/w_chevette.json": ["94264092a0", 62352], "m/w_escort.json": ["0e311aed0e", 35835], "m/w_fiat147.json": ["b5eccf71c6", 44551], "m/w_opala.json": ["809b834296", 55818], "m/w_r34.json": ["801a17e4da", 85172], "m/w_rx7.json": ["dec2788cbe", 28864], "m/w_supra.json": ["32f145fee9", 102163], "m/arqkit.json": ["49ecdb70df", 80982], "m/rua116.json": ["e622f51734", 60292], "m/povo2.json": ["2b26dd0b4d", 78780], "m/motores.json": ["37a36373e5", 558954], "m/aerokit.json": ["d8daa61fd3", 153199], "m/v_actros.json": ["c17c9d5eb7", 289064], "m/v_scania.json": ["8c46a4f2fb", 1058144], "m/v_g7.json": ["35b1dc79c2", 524134], "m/v_amarok.json": ["c9f8e097dd", 332269], "m/v_s10.json": ["44f67e1f1e", 804618], "m/v_corrida.json": ["c926036b25", 231557], "m/pontas.json": ["256b98d17a", 82374], "m/rd_10jan.json": ["d15261dfe8", 85499], "m/rd_a3.json": ["0109815b83", 91665], "m/rd_autodrag.json": ["212569d637", 58196], "m/rd_base.json": ["6b6db3b9b8", 11660], "m/rd_bbslm.json": ["63a9f73faf", 128160], "m/rd_bbsra.json": ["7dc319d0b7", 119665], "m/rd_bbsrs.json": ["0dbef2ce24", 134236], "m/rd_beadlock.json": ["bdfcc2208d", 107447], "m/rd_billet6.json": ["fbaf74574c", 94115], "m/rd_classica.json": ["ec575becce", 89023], "m/rd_convo.json": ["e80d88a344", 82996], "m/rd_convobl.json": ["57e7c273a6", 97280], "m/rd_cruz.json": ["8f3c852db8", 69837], "m/rd_curva.json": ["fc632062c7", 87900], "m/rd_drag5.json": ["8e663bb6bf", 90518], "m/rd_e30.json": ["1d4cad055d", 113838], "m/rd_estrela.json": ["04f77061fb", 88682], "m/rd_estrelabl.json": ["04333596d5", 102955], "m/rd_ferro.json": ["44154b65c9", 62125], "m/rd_fina12.json": ["78eb32a4a9", 83471], "m/rd_funda5.json": ["6fe489ad59", 83801], "m/rd_gol.json": ["a35b52f039", 81883], "m/rd_golgti.json": ["09223652b0", 82811], "m/rd_kadett.json": ["45a2230f50", 73786], "m/rd_magnum.json": ["242b3a918d", 96095], "m/rd_monza.json": ["237a02d746", 87923], "m/rd_orbital.json": ["83bcfe4f30", 87616], "m/rd_petala.json": ["fa7ca2bd1a", 88566], "m/rd_pingo.json": ["3dd4cb884c", 83423], "m/rd_prato.json": ["534ab2ac2b", 91536], "m/rd_prostar.json": ["1c9553e30f", 90339], "m/rd_prostar10.json": ["d8489e44ff", 89674], "m/rd_ralinho.json": ["4ef7775faf", 119388], "m/rd_rasgos.json": ["7ceb1580e4", 94812], "m/rd_rts.json": ["6b8931ab27", 95813], "m/rd_trevo.json": ["55c2b13c6b", 92606], "m/rd_turbina.json": ["1343379316", 90154], "m/rd_uno.json": ["9f7c6ae053", 71292], "m/rd_vsplit.json": ["bbea55dacd", 106726], "m/vitrine.json": ["3fd2020dad", 684325]};
+  const URLS = {"gtr": "m/gtr.json", "m3": "m/m3.json", "golf7": "m/golf7.json", "audi": "m/audi.json", "a3": "m/a3.json", "a3l": "m/a3l.json", "golgti": "m/golgti.json", "civic8": "m/civic8.json", "camaro6": "m/camaro6.json", "marea": "m/marea.json", "corvette": "m/corvette.json", "m4": "m/m4.json", "e2_b16": "m/e2_b16.json", "e2_lstt": "m/e2_lstt.json", "e2_sbcsc": "m/e2_sbcsc.json", "e2_v454": "m/e2_v454.json", "e2_air": "m/e2_air.json", "golbola": "m/golgti.json", "gol4": "m/gol4.json", "w_audi": "m/w_audi.json", "w_m3": "m/w_m3.json", "w_golf7": "m/w_golf7.json", "bancada": "m/bancada.json", "banco": "m/banco.json", "caixa": "m/caixa.json", "camaro": "m/camaro.json", "carrinho": "m/carrinho.json", "cavalete": "m/cavalete.json", "charger": "m/charger.json", "chevette": "m/chevette.json", "civic": "m/civic.json", "compressor": "m/compressor.json", "cones": "m/cones.json", "dart": "m/dart.json", "e30": "m/e30.json", "escort": "m/escort.json", "fusca": "m/fusca.json", "gaveteiro": "m/gaveteiro.json", "gol": "m/gol.json", "golf": "m/golf.json", "i4": "m/i4.json", "kadett": "m/kadett.json", "macaco": "m/macaco.json", "monza": "m/monza.json", "opala": "m/opala.json", "caravan": "m/caravan.json", "passat": "m/passat.json", "pine": "m/pine.json", "pine2": "m/pine2.json", "pneus": "m/pneus.json", "oficina": "m/oficina.json", "arvores": "m/arvores.json", "praca": "m/praca.json", "rackpneu": "m/rackpneu.json", "rim3": "m/rim3.json", "rim4": "m/rim4.json", "rim5": "m/rim5.json", "rim6": "m/rim6.json", "rim7": "m/rim7.json", "rim8": "m/rim8.json", "rim9": "m/rim9.json", "tambor": "m/tambor.json", "turbo": "m/turbo.json", "uno": "m/uno.json", "v8": "m/v8.json", "volante": "m/volante.json", "v_esp3": "m/v_esp3.json", "v_concha": "m/v_concha.json", "v_madeira": "m/v_madeira.json", "v_antigo": "m/v_antigo.json", "supra": "m/supra.json", "voyage": "m/voyage.json", "saveiro": "m/saveiro.json", "nova": "m/nova.json", "blower": "m/blower.json", "fiat147": "m/fiat147.json", "corcel": "m/corcel.json", "r34": "m/r34.json", "rx7": "m/rx7.json", "e2jz": "m/e2jz.json", "e13b": "m/e13b.json", "tribuna": "m/tribuna.json", "tribunac": "m/tribunac.json", "pine3": "m/pine3.json", "pilhapneu": "m/pilhapneu.json", "barreira": "m/barreira.json", "poste": "m/poste.json", "grade": "m/grade.json", "banquinho": "m/banquinho.json", "povo": "m/povo.json", "tilia1": "m/tilia1.json", "tilia2": "m/tilia2.json", "w_camaro": "m/w_camaro.json", "w_charger": "m/w_charger.json", "w_chevette": "m/w_chevette.json", "w_escort": "m/w_escort.json", "w_fiat147": "m/w_fiat147.json", "w_opala": "m/w_opala.json", "w_r34": "m/w_r34.json", "w_rx7": "m/w_rx7.json", "w_supra": "m/w_supra.json", "arqkit": "m/arqkit.json", "rua116": "m/rua116.json", "povo2": "m/povo2.json", "motores": "m/motores.json", "aerokit": "m/aerokit.json", "v_actros": "m/v_actros.json", "v_scania": "m/v_scania.json", "v_g7": "m/v_g7.json", "v_amarok": "m/v_amarok.json", "v_s10": "m/v_s10.json", "v_corrida": "m/v_corrida.json", "pontas": "m/pontas.json", "escada": "m/escada.json", "rd_10jan": "m/rd_10jan.json", "rd_a3": "m/rd_a3.json", "rd_autodrag": "m/rd_autodrag.json", "rd_base": "m/rd_base.json", "rd_bbslm": "m/rd_bbslm.json", "rd_bbsra": "m/rd_bbsra.json", "rd_bbsrs": "m/rd_bbsrs.json", "rd_beadlock": "m/rd_beadlock.json", "rd_billet6": "m/rd_billet6.json", "rd_classica": "m/rd_classica.json", "rd_convo": "m/rd_convo.json", "rd_convobl": "m/rd_convobl.json", "rd_cruz": "m/rd_cruz.json", "rd_curva": "m/rd_curva.json", "rd_drag5": "m/rd_drag5.json", "rd_e30": "m/rd_e30.json", "rd_estrela": "m/rd_estrela.json", "rd_estrelabl": "m/rd_estrelabl.json", "rd_ferro": "m/rd_ferro.json", "rd_fina12": "m/rd_fina12.json", "rd_funda5": "m/rd_funda5.json", "rd_gol": "m/rd_gol.json", "rd_golgti": "m/rd_golgti.json", "rd_kadett": "m/rd_kadett.json", "rd_magnum": "m/rd_magnum.json", "rd_monza": "m/rd_monza.json", "rd_orbital": "m/rd_orbital.json", "rd_petala": "m/rd_petala.json", "rd_pingo": "m/rd_pingo.json", "rd_prato": "m/rd_prato.json", "rd_prostar": "m/rd_prostar.json", "rd_prostar10": "m/rd_prostar10.json", "rd_ralinho": "m/rd_ralinho.json", "rd_rasgos": "m/rd_rasgos.json", "rd_rts": "m/rd_rts.json", "rd_trevo": "m/rd_trevo.json", "rd_turbina": "m/rd_turbina.json", "rd_uno": "m/rd_uno.json", "rd_vsplit": "m/rd_vsplit.json"};
+  const MH = {"m/gtr.json": ["8f4c16f496", 1065677], "m/m3.json": ["ad1da6c20d", 427068], "m/golf7.json": ["ad770741df", 3356717], "m/audi.json": ["2ba27fe72d", 798565], "m/a3.json": ["ec4d92d630", 453118], "m/a3l.json": ["d08ddebbdf", 326784], "m/golgti.json": ["664ddc40f3", 416546], "m/civic8.json": ["7220a15cfc", 1070409], "m/camaro6.json": ["7cd44e3f4b", 776862], "m/marea.json": ["945e03a5de", 974211], "m/corvette.json": ["6cb2c0e44f", 814261], "m/m4.json": ["727da8f5ff", 1035731], "m/e2_b16.json": ["116126ee22", 805110], "m/e2_lstt.json": ["06830d1530", 965298], "m/e2_sbcsc.json": ["26e57088a1", 1119505], "m/e2_v454.json": ["4986d630be", 596276], "m/e2_air.json": ["5eddf88eb6", 930173], "m/gol4.json": ["4a392910c9", 1154037], "m/w_audi.json": ["82a1e74db4", 50400], "m/w_m3.json": ["943214bf09", 36040], "m/w_golf7.json": ["247d9933bc", 111789], "m/bancada.json": ["1f7f32f6c9", 1384321], "m/banco.json": ["115aaba7c2", 119420], "m/caixa.json": ["ba6be8b9af", 127414], "m/camaro.json": ["2c58eca243", 2298139], "m/carrinho.json": ["4a0248cd67", 143362], "m/cavalete.json": ["c321d81b9b", 132854], "m/charger.json": ["c508e44887", 618729], "m/chevette.json": ["8a94d7d8c8", 1286395], "m/civic.json": ["0bd30b7f38", 120547], "m/compressor.json": ["e6cf601f84", 281118], "m/cones.json": ["6e79f80f8f", 142640], "m/dart.json": ["b331a79bdf", 427941], "m/e30.json": ["2703388718", 1843367], "m/escort.json": ["282dc2bed9", 967850], "m/fusca.json": ["caa427dae4", 2048161], "m/gaveteiro.json": ["15f3cc8f74", 75222], "m/gol.json": ["143752e0b9", 1840819], "m/golf.json": ["04a1b696d1", 496405], "m/i4.json": ["dccb8b010c", 1048537], "m/kadett.json": ["a11aee4f27", 855529], "m/macaco.json": ["0356628fe3", 188521], "m/monza.json": ["943d431f9d", 272839], "m/opala.json": ["60a98c7bda", 756391], "m/caravan.json": ["342b1821de", 568063], "m/passat.json": ["d853bb33e7", 36852], "m/pine.json": ["788bf3e185", 330345], "m/pine2.json": ["32e4f29278", 438651], "m/pneus.json": ["0835ce1e5e", 76039], "m/oficina.json": ["6200d1ee55", 210255], "m/arvores.json": ["3a948f2c53", 92434], "m/praca.json": ["e97494e665", 98273], "m/rackpneu.json": ["aa8c76ed62", 135636], "m/rim3.json": ["0a5af6c487", 63115], "m/rim4.json": ["225aae5fd8", 112022], "m/rim5.json": ["e0a0912fe4", 69293], "m/rim6.json": ["06d71cde82", 100470], "m/rim7.json": ["475a1c3f72", 65813], "m/rim8.json": ["0491e18fa5", 64112], "m/rim9.json": ["cbc2cb41c3", 136930], "m/tambor.json": ["b09e2dcca7", 77978], "m/turbo.json": ["c2eff21809", 144238], "m/uno.json": ["edcde5cf58", 415103], "m/v8.json": ["3ee639db4e", 1447779], "m/volante.json": ["d2063c43d4", 189029], "m/v_esp3.json": ["c1c730e23c", 99030], "m/v_concha.json": ["937b399133", 80532], "m/v_madeira.json": ["0f85df1c56", 93733], "m/v_antigo.json": ["1502e02ed6", 167873], "m/supra.json": ["66d6f52baf", 1619790], "m/voyage.json": ["f0e555ce71", 1310523], "m/saveiro.json": ["f40baafdff", 756476], "m/nova.json": ["ab4382298a", 1502210], "m/blower.json": ["bd4ff04f9c", 629178], "m/fiat147.json": ["ac27255f4e", 987529], "m/corcel.json": ["d8c5e1f22c", 154340], "m/r34.json": ["bad309f98c", 853040], "m/rx7.json": ["f9e1a47b10", 661102], "m/e2jz.json": ["581c5a2bba", 1247505], "m/e13b.json": ["70bc3bd817", 446825], "m/tribuna.json": ["4e09a3e32d", 111969], "m/tribunac.json": ["904675c750", 123537], "m/pine3.json": ["dfa269f4dc", 341117], "m/pilhapneu.json": ["c1b106ba80", 179166], "m/barreira.json": ["1063e8c375", 38053], "m/poste.json": ["7003abbaf9", 9321], "m/grade.json": ["3481433b05", 50908], "m/banquinho.json": ["d472a84db7", 8742], "m/povo.json": ["22930e6fce", 59614], "m/tilia1.json": ["3f19df50a1", 599437], "m/tilia2.json": ["5b97fd373d", 597578], "m/w_camaro.json": ["8f5e464dd9", 91571], "m/w_charger.json": ["6f10fb0342", 92431], "m/w_chevette.json": ["94264092a0", 62352], "m/w_escort.json": ["0e311aed0e", 35835], "m/w_fiat147.json": ["b5eccf71c6", 44551], "m/w_opala.json": ["809b834296", 55818], "m/w_r34.json": ["801a17e4da", 85172], "m/w_rx7.json": ["dec2788cbe", 28864], "m/w_supra.json": ["32f145fee9", 102163], "m/arqkit.json": ["49ecdb70df", 80982], "m/rua116.json": ["e622f51734", 60292], "m/povo2.json": ["2b26dd0b4d", 78780], "m/motores.json": ["37a36373e5", 558954], "m/aerokit.json": ["d8daa61fd3", 153199], "m/v_actros.json": ["c17c9d5eb7", 289064], "m/v_scania.json": ["8c46a4f2fb", 1058144], "m/v_g7.json": ["35b1dc79c2", 524134], "m/v_amarok.json": ["c9f8e097dd", 332269], "m/v_s10.json": ["44f67e1f1e", 804618], "m/v_corrida.json": ["c926036b25", 231557], "m/pontas.json": ["256b98d17a", 82374], "m/escada.json": ["931d78f3bc", 90143], "m/rd_10jan.json": ["d15261dfe8", 85499], "m/rd_a3.json": ["0109815b83", 91665], "m/rd_autodrag.json": ["212569d637", 58196], "m/rd_base.json": ["6b6db3b9b8", 11660], "m/rd_bbslm.json": ["63a9f73faf", 128160], "m/rd_bbsra.json": ["7dc319d0b7", 119665], "m/rd_bbsrs.json": ["0dbef2ce24", 134236], "m/rd_beadlock.json": ["bdfcc2208d", 107447], "m/rd_billet6.json": ["fbaf74574c", 94115], "m/rd_classica.json": ["ec575becce", 89023], "m/rd_convo.json": ["e80d88a344", 82996], "m/rd_convobl.json": ["57e7c273a6", 97280], "m/rd_cruz.json": ["8f3c852db8", 69837], "m/rd_curva.json": ["fc632062c7", 87900], "m/rd_drag5.json": ["8e663bb6bf", 90518], "m/rd_e30.json": ["1d4cad055d", 113838], "m/rd_estrela.json": ["04f77061fb", 88682], "m/rd_estrelabl.json": ["04333596d5", 102955], "m/rd_ferro.json": ["44154b65c9", 62125], "m/rd_fina12.json": ["78eb32a4a9", 83471], "m/rd_funda5.json": ["6fe489ad59", 83801], "m/rd_gol.json": ["a35b52f039", 81883], "m/rd_golgti.json": ["09223652b0", 82811], "m/rd_kadett.json": ["45a2230f50", 73786], "m/rd_magnum.json": ["242b3a918d", 96095], "m/rd_monza.json": ["237a02d746", 87923], "m/rd_orbital.json": ["83bcfe4f30", 87616], "m/rd_petala.json": ["fa7ca2bd1a", 88566], "m/rd_pingo.json": ["3dd4cb884c", 83423], "m/rd_prato.json": ["534ab2ac2b", 91536], "m/rd_prostar.json": ["1c9553e30f", 90339], "m/rd_prostar10.json": ["d8489e44ff", 89674], "m/rd_ralinho.json": ["4ef7775faf", 119388], "m/rd_rasgos.json": ["7ceb1580e4", 94812], "m/rd_rts.json": ["6b8931ab27", 95813], "m/rd_trevo.json": ["55c2b13c6b", 92606], "m/rd_turbina.json": ["1343379316", 90154], "m/rd_uno.json": ["9f7c6ae053", 71292], "m/rd_vsplit.json": ["bbea55dacd", 106726], "m/vitrine.json": ["3fd2020dad", 684325]};
   // dados medidos no preparo dos modelos (escala do jogo)
   const CAR = {
     caravan:  { r: 0.305, track: 1.35, trackF: 1.451, trackR: 1.47 },
@@ -3867,6 +3867,9 @@ const SHOP = (() => {
       { id: 'f1', nome: 'Fórmula com botões', preco: 2600, mass: -1, fx: 'Retangular, com tela e botões coloridos' },
       { id: 'billet', nome: 'Billet de alumínio 13" com botões', preco: 1800, mass: -1, fx: 'Aro usinado de 33 cm, engate rápido e 4 botões: 2-step, trava-linha, trans-brake e nitro' },
       { id: 'promod', nome: 'Borboleta Pro Mod 19 cm', preco: 2200, mass: -1, fx: 'A dos Pro Mod e Top Fuel: pequena, leve (~0,4 kg) e com engate rápido' } ] },
+    { id: 'teto', nome: 'Escada no teto', grupo: 'Carroceria', so: ['uno'], opts: [   // v124: o meme do Uno de firma. Só existe para o Uno; a física da rua está em roamStep (main.js)
+      { id: 'none', nome: 'Sem escada', preco: 0, fx: '' },
+      { id: 'escada', nome: 'Escada de fibra no rack (Uno de firma)', preco: 1200, mass: 27, fx: 'Na ficha são só 27 kg a mais. Na rua vira o carro mais rápido do jogo, sem comparação. Com ela o Uno não corre na arrancada, no racha nem em evento' } ] },
     { id: 'gaiola', nome: 'Gaiola de proteção', grupo: 'Chassi', opts: [
       { id: 'none', nome: 'Sem gaiola', preco: 0, fx: '' },
       { id: 'meia', nome: 'Santo antônio 6 pontos', preco: 3600, mass: 25, chas: 1.01, fx: 'Carroceria mais rígida. +25 kg de tubo de aço' },
@@ -3996,7 +3999,7 @@ const SHOP = (() => {
     return { motor: car.eng, bloco: 'orig', vira: 'orig', biela: 'orig', pistao: 'orig', cabecote: 'orig', comando: 'orig', valvulas: 'orig', junta: 'orig', prision: 'orig', volante: 'orig',
              ignicao: 'orig', arref: 'orig', coletorA: 'orig', coletorE: 'orig', regulador: 'orig', sonda: 'orig', wg: 'int', bov: 'none', tubo: 'orig', cilN: 'c5',
              cardan: 'orig', gaiola: 'none', banco: 'orig', freio: 'orig', acess: 'orig', cubos: 'orig', nctl: 'none', carter: 'orig', agua: 'none', gelo: 'none', eixo: 'orig', linha: 'none', bkt: 'none', ecu: 'orig', adm: 'orig', esc: 'orig', alim: 'orig', turbo: 'na', blower: 'none', mancal: 'mancal', boostc: 'mola',
-             ic: 'none', nitro: 'none', cambio: 'stock', rel: 'nao', engate: 'orig', embr: 'orig', dif: 'aberto', tracao: 'orig', pneu: 'rua15', roda: STOCK_WHEEL[carId] || 'aco', rodaD: 'igual', pneuD: 'padrao', acab: 'padrao', susp: 'orig', wbar: 'none', chute: 'none', volD: 'orig', peso: 'orig', lat: 'orig', capo: 'orig', kit: 'orig', kitCor: 'carro', pont: 'auto', vidro: 'orig', letra: 'auto', rep: '',
+             ic: 'none', nitro: 'none', cambio: 'stock', rel: 'nao', engate: 'orig', embr: 'orig', dif: 'aberto', tracao: 'orig', pneu: 'rua15', roda: STOCK_WHEEL[carId] || 'aco', rodaD: 'igual', pneuD: 'padrao', acab: 'padrao', susp: 'orig', wbar: 'none', chute: 'none', volD: 'orig', peso: 'orig', lat: 'orig', capo: 'orig', kit: 'orig', kitCor: 'carro', pont: 'auto', vidro: 'orig', letra: 'auto', rep: '', teto: 'none',
              ...(STOCK_X[carId] || {}) };
   }
   function boxOf(carId, parts) { carId = BID(carId); return parts.cambio === 'stock' ? (STOCK_BOX[carId] || 'orig5') : parts.cambio; }
@@ -4025,7 +4028,10 @@ const SHOP = (() => {
   // tração de verdade do carro: a original ou a conversão instalada (4x4, traseira ou dianteira)
   const DRV_OF = { awd: 'AWD', rwd: 'RWD', fwd: 'FWD' }, DRV_NOME = { AWD: '4x4', RWD: 'traseira', FWD: 'dianteira' };
   function driveOf(car, parts) { if (typeof car === 'string') car = P.carById(BID(car)); return DRV_OF[parts && parts.tracao] || car.drive; }
+  // categoria que só existe para alguns carros (a escada é só do Uno)
+  const catOk = (catId, carId) => { const c = CAT[catId]; return !!c && (!c.so || c.so.includes(BID(carId))); };
   function reqFor(catId, optId, carId, parts) { carId = BID(carId);
+    if (!catOk(catId, carId) && optId !== CAT[catId].opts[0].id) return 'Só o Uno leva a escada';
     const car = P.carById(carId), dv = driveOf(car, parts);
     // v115: regras de encaixe da vida real
     const E = P.ENGINES[parts.motor] || {}, first = CAT[catId].opts[0].id;
@@ -4203,7 +4209,7 @@ const SHOP = (() => {
     { const st = P.TIRES[(STOCK_X[carId] || {}).pneu || 'rua15'].mass; off -= (car.drive === 'AWD' ? 4 : 2) * (ti.mass - st); }   // pneus de tração (no 4x4 são os quatro)
     if (P.WHEELS[parts.rodaD] && parts.rodaD !== 'igual') off += 2 * (P.WHEELS[parts.roda].mass - P.WHEELS[parts.rodaD].mass);
     { const tf = parts.pneuD === 'igual' ? parts.pneu : parts.pneuD; if (P.TIRES[tf] && P.TIRES.rua15) off -= 2 * (P.TIRES[tf].mass - P.TIRES.rua15.mass); }   // pneu da frente mais pesado   // roda da frente diferente muda o peso
-    for (const c of ['cardan', 'gaiola', 'banco', 'freio', 'tracao', 'blower', 'wbar', 'chute', 'engate', 'susp', 'som', 'capo', 'agua', 'gelo', 'eixo', 'linha', 'cubos']) off -= opt(c, parts[c] || (CAT[c].opts[0].id)).mass || 0;
+    for (const c of ['cardan', 'gaiola', 'banco', 'freio', 'tracao', 'blower', 'wbar', 'chute', 'engate', 'susp', 'som', 'capo', 'agua', 'gelo', 'eixo', 'linha', 'cubos', 'teto']) off -= opt(c, parts[c] || (CAT[c].opts[0].id)).mass || 0;
     off -= (opt('ic', parts.ic).mass || 0) - (sx.ic ? opt('ic', sx.ic).mass || 0 : 0);   // intercooler de fábrica já está no peso do carro
     if ((parts.nitro || 'none') !== 'none') off -= (opt('nitro', parts.nitro).mass || 0) + (opt('cilN', parts.cilN).mass || 0);
     if (car0.drive === 'AWD' && parts.tracao === 'rwd') off += 90;   // 4x4 que vira só traseira perde os semieixos e o diferencial da frente
@@ -4277,7 +4283,7 @@ const SHOP = (() => {
         liftArm: car.drive === 'AWD' ? 0.1 : parts.susp === 'arr' || parts.susp === 'arrwb' ? 0.34 : ({ escada: 0.44, link4: 0.38, rosca: 0.24, esport: 0.21, ar: 0.17 }[parts.susp] || 0.2),
         wbar: wbo.wb || null, chute: (opt('chute', parts.chute || 'none').chute) || (parts.freio === 'para' ? { n: 1, A: 6.2, cd: 0.95 } : null),
         boostSafe: turbo ? safeBoost(parts, t) : 0,
-        cil: e.cil,
+        cil: e.cil, escada: parts.teto === 'escada' && carId === 'uno',
         blow: bl.bar ? bl.bar * (parts.pistao === 'forjT' || parts.pistao === 'forjA' ? 1 : 0.85) : 0, blowRpm, blowLoss: bl.loss || 0, blowExp: bl.exp || 0.6, blower: parts.blower || 'none', flat: !!opt('engate', parts.engate || 'orig').flat || t.box === 'seq5' || t.box === 'dct6',
       },
       t,
@@ -4449,7 +4455,7 @@ const SHOP = (() => {
   }
 
   return { reqCat, boostNeeds, teamBuild, engineBuild, opt, CATS, CAT, CAR_PRICE, STARTERS, STAGE_INFO, CPU, stockParts, stockTune, effectiveTune, safeBoost, maxBoost, fuelsAllowed,
-           reqFor, view, viewCat, carbOf, rigido, derive, ratiosUnlocked, ecuProg, boxOf, stageKit, partsValue, payout, repairCost, PAYK, driveOf };
+           reqFor, catOk, view, viewCat, carbOf, rigido, derive, ratiosUnlocked, ecuProg, boxOf, stageKit, partsValue, payout, repairCost, PAYK, driveOf };
 })();
 
 
@@ -7026,13 +7032,13 @@ const CARS3D = (() => {
     const add = (o, cat) => { o.castShadow = false; o.receiveShadow = true; if (cat) o.userData.cat = cat; g.add(o); return o; };
     const box = (w, h, d, m, x, y, z, cat) => { const o = new T.Mesh(new T.BoxGeometry(w, h, d), m); o.position.set(x, y, z); return add(o, cat); };
     const tube = (pts, r, m, cat) => add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts.map((p) => new T.Vector3(...p))), 24, r, 8, false), m), cat);
-    const e = cb.eye, hw = cb.halfW, floorY = Math.max(SILL + 0.04, e.y - 0.98), cy = cb.cowlY, cz = cb.zCowl;
+    const e = cb.eye, hw = cb.halfW, floorY = Math.max(SILL + 0.04, e.y - 0.98), cy = cb.cowlY - (car.id === 'corvette' ? 0.03 : 0), cz = cb.zCowl - (car.id === 'corvette' ? 0.17 : 0);
     // largura por dentro na altura certa (a lataria fecha para cima): nada do kit passa da porta
     const wAt = (y) => (cb.halfWAt ? cb.halfWAt(y) : hw * 0.86) - 0.09;
     const inner = Math.min(hw * 0.86, wAt(cy - 0.2), wAt(floorY + 0.35));
     let cluster = null;
     // Monza e Uno: o painel do modelo é oco e deixa ver o motor; leva o painel novo também
-    if (!cb.hasDash || ['monza', 'uno'].includes(car.id)) {
+    if (!cb.hasDash || ['monza', 'uno', 'corvette'].includes(car.id)) {
       // painel: perfil lateral extrudado de porta a porta
       const s = new T.Shape(); const P = (z, y) => [-z, y];
       s.moveTo(...P(cz + 0.0, cy - 0.01)); s.bezierCurveTo(...P(cz + 0.2, cy + 0.01), ...P(cz + 0.38, cy - 0.0), ...P(cz + 0.47, cy - 0.06));
@@ -7272,14 +7278,14 @@ const CARS3D = (() => {
       const cup = new T.Mesh(new T.CylinderGeometry(0.03, 0.026, 0.045, 24, 1, true), sh); cup.rotation.x = Math.PI / 2; cup.material.side = T.DoubleSide; gg.add(cup);
       const bez = new T.Mesh(new T.TorusGeometry(0.029, 0.004, 8, 28), ch); bez.position.z = 0.022; gg.add(bez);
       const face = new T.Mesh(new T.CircleGeometry(0.027, 28), new T.MeshBasicMaterial({ map: tex })); face.position.z = 0.02; gg.add(face);
-      const foot = new T.Mesh(new T.BoxGeometry(0.02, 0.03, 0.02), sh); foot.position.set(0, -0.03, -0.005); gg.add(foot);
+      const tampa = new T.Mesh(new T.CircleGeometry(0.026, 20), sh); tampa.rotation.y = Math.PI; tampa.position.z = -0.022; gg.add(tampa);
       gg.traverse((o) => { if (o.isMesh) { o.userData.cat = 'sonda'; o.castShadow = false; } });
       // em cima do painel, do lado esquerdo do volante: entre a coluna do para-brisa e a tela da injeção (que fica atrás do volante),
       // um pouco mais alto que o aro para a mão às 10 horas não tapar, virado para o piloto
-      const gy = Math.max(cy + 0.05, e.y - 0.17), gx = e.x < 0 ? Math.max(e.x - 0.3, -(inner - 0.1)) : Math.min(e.x + 0.3, inner - 0.1);
+      const gy = Math.max(cy + 0.05, e.y - 0.17), gx = e.x + (e.x < 0 ? 0.3 : -0.3);   // do lado do carona: os da coluna ficam do lado da porta
       gg.position.set(gx, gy, Math.max(cz + 0.1, e.z - 0.56));
       gg.lookAt(e.x, e.y, e.z);
-      { const hgt = Math.max(0.03, gy - cy + 0.01), st = new T.Mesh(new T.CylinderGeometry(0.006, 0.012, hgt, 10), sh); st.position.set(gx, gy - hgt / 2 - 0.02, gg.position.z - 0.01); st.userData.cat = 'sonda'; g.add(st); }   // pezinho até o painel
+      { const hgt = Math.max(0.03, gy - cy + 0.01), st = new T.Mesh(new T.CylinderGeometry(0.006, 0.012, hgt, 10), sh); st.position.set(gx, gy - hgt / 2 - 0.02, gg.position.z - 0.01); st.userData.cat = 'sonda'; st.visible = false; g.add(st); }   // v124: o suporte de verdade é feito depois (apoia), preso no painel do carro
       g.add(gg);
       let last = -1; wb = { gg, stalk: g.children[g.children.length - 2], update(lam) { const v = Math.round(lam * 100) / 100; if (v !== last) { last = v; draw(v); } } };
     }
@@ -7526,6 +7532,22 @@ const CARS3D = (() => {
     const [m, f] = MODELS.anota(() => { const q = makeCar0(carId, color, look);
       if (novo && look && look.engine) { const c = P.carById(id); MODELS.has('pontas'); MODELS.has(look.volD && VOL3D[look.volD] ? VOL3D[look.volD] : parseInt(c && c.ano) < 1980 ? 'v_antigo' : 'v_esp3'); }   // já pede junto o que só descobriria na segunda montagem
       return q; }); m.falta = f; return m; }
+  // v124: a escada do Uno (blend/escada.py). As travessas esticam na largura do teto e a garra desce até a borda
+  const pecaEsc = (n) => { const q = MODELS.scenes.escada.getObjectByName(n); if (!q) return null; const o = new T.Group(); o.add(q.clone(true)); return o; };
+  function tetoEscada(env, v, len) {
+    if (typeof MODELS === 'undefined' || !MODELS.has('escada')) return null;
+    const top = (x, z) => { const t = env ? env.topAt(x, z) : -1; return t > 0.5 ? t : -1; };
+    let H = -1; for (let z = -len / 2; z < len / 2; z += 0.05) H = Math.max(H, top(0, z)); if (H < 0.8) return null;
+    let a = null, b = null; for (let z = -len / 2; z < len / 2; z += 0.03) if (top(0, z) > H - 0.07) { if (a == null) a = z; b = z; }
+    const g = new T.Group(), zs = [a + (b - a) * 0.2, a + (b - a) * 0.8], bx = zs.map((z) => { let x = 0.35; for (let q = 0.35; q < 0.8; q += 0.01) if (top(q, z) > H - 0.15) x = q; return x - 0.01; });
+    const y = H + 0.055, add = (n, x, yy, z, f) => { const o = pecaEsc(n); if (!o) return; o.position.set(x, yy, z); if (f) f(o); g.add(o); };
+    zs.forEach((z, i) => { const x = bx[i]; add('esc_travessa', 0, y, z, (o) => { o.scale.x = 2 * x + 0.05; });
+      for (const s of [-1, 1]) add('esc_garra', s * x, y + 0.012, z, (o) => { const h = y + 0.012 - Math.max(top(x, z), H - 0.16); o.scale.set(s, P.clamp(h / 0.06, 0.8, 2.6), 1); if (s < 0) o.rotation.set(0, 0, 0); });
+      add('esc_cinta', 0, y + 0.024, z); });
+    const zc = (zs[0] + zs[1]) / 2 - 0.02; add('esc_escada', 0, y + 0.026, zc); add('esc_pano', 0.1, y + 0.05, zc + 1.66);
+    g.traverse((o) => { if (o.isMesh) { o.userData.cat = 'teto'; o.castShadow = true; if (o.scale.x * (o.parent && o.parent.scale.x) < 0) o.material.side = T.DoubleSide; } });
+    return g;
+  }
   function makeCar0(carId, color, look = {}) { carId = BID(carId);
     const car = P.carById(carId), v = VIS[car.id] || VIS.opala;
     const { len, w, wb } = v;
@@ -7627,7 +7649,7 @@ const CARS3D = (() => {
             if (car.id === 'gtr') { gg.position.x -= sx * 0.02; gg.position.y += 0.1; gg.position.z -= 0.08; }   // no GT-R ele tapava a tela da central: vai para cima do painel
             kit.group.updateMatrixWorld(true); gg.lookAt(body.localToWorld(new T.Vector3(e.x, e.y, e.z))); }
           gg.scale.setScalar(Math.max(0.5, Math.min(1, Math.hypot(gg.position.x - e.x, gg.position.y - e.y, gg.position.z - e.z) / 0.72)));
-          gg.visible = true; if (st && !best) st.visible = true;
+          gg.visible = true;
         } catch (er) { if (kit.wb.gg) kit.wb.gg.visible = true; }
         // lataria de fibra ou carbono: pinos de capô (e capô/tampa de carbono)
         if (false && (look.lat === 'fibra' || look.lat === 'carbono')) try {   // tirado na v91: a placa de carbono por cima do capô (com os pinos) não encaixava direito em vários carros
@@ -7967,6 +7989,7 @@ const CARS3D = (() => {
     } catch (er) { console.warn('alavanca do paraquedas', er && er.message); }
     // v106: peças de interior modeladas no Blender (blend/inter.py): extintor no assoalho do carona, rede na janela do piloto,
     // manômetros na coluna (turbo) e painel de chaves com tampa vermelha no túnel (injeção programável ou gaiola)
+    if (!look.low && kit && kit.wb && kit.wb.gg) try { apoia(kit.wb.gg, new T.Vector3(0, 0, -0.022), real, kit.group, body, cE, real && real.env, car.id + 'wb', kit.group); } catch (er) { console.warn('suporte da sonda', er && er.message); }
     const gaugesH = { boost: null, oil: null };   // v108: manômetros da coluna (ponteiros ao vivo)
     if (!look.low) BLEND.load('inter', (gl) => { try {
       const env = real && real.env, eyeW = () => { body.updateMatrixWorld(true); return body.localToWorld(new T.Vector3(cE.x, cE.y, cE.z)); };
@@ -7980,7 +8003,8 @@ const CARS3D = (() => {
       }
       if (look.turbo && look.turbo !== 'na') {   // dois relógios de 52 mm na base da coluna do piloto, virados para o olho
         const pod = cl('manometros', 'painel'), y = cE.y - 0.2, z = cE.z - 0.62, x = inX(y, z, Math.abs(cE.x) + 0.28) - 0.04;
-        if (pod) { pod.position.set(-side * x, y, z); body.add(pod); if (real) try { assenta(pod, real, body, new T.Vector3(cE.x, cE.y, cE.z), new T.Vector3(-side * x, y, z), car.id + 'mano'); if (real.env && real.env.out) { const inv = new T.Matrix4(); for (let i = 0; i < 8; i++) { body.updateMatrixWorld(true); const q = real.env.out(pod, inv.copy(body.matrixWorld).invert()); if (!q || Math.max(q.up, q.side) <= 0) break; pod.position.lerp(new T.Vector3(cE.x, cE.y - 0.06, cE.z), 0.05); } } } catch (er) { /* fica onde estava */ } pod.lookAt(eyeW());
+        if (pod) { pod.position.set(-side * x, y, z); body.add(pod);
+          { const pl = new T.Mesh(roundBox(0.064, 0.126, 0.01, 0.012), mSup('base', 0x15171a, 0.6, 0.3)); pl.position.set(0, 0.031, -0.024); pod.add(pl); for (const yy of [0, 0.062]) { const an = new T.Mesh(new T.TorusGeometry(0.0268, 0.0024, 8, 30), mSup('aro', 0xc4c8cc, 0.22, 0.95)); an.position.set(0, yy, 0.0085); pod.add(an); } pod.children.forEach((q) => { q.castShadow = false; }); } if (real) try { assenta(pod, real, body, new T.Vector3(cE.x, cE.y, cE.z), new T.Vector3(-side * x, y, z), car.id + 'mano'); if (real.env && real.env.out) { const inv = new T.Matrix4(); for (let i = 0; i < 8; i++) { body.updateMatrixWorld(true); const q = real.env.out(pod, inv.copy(body.matrixWorld).invert()); if (!q || Math.max(q.up, q.side) <= 0) break; pod.position.lerp(new T.Vector3(cE.x, cE.y - 0.06, cE.z), 0.05); } } } catch (er) { /* fica onde estava */ } apoia(pod, new T.Vector3(0, 0.031, -0.02), real, kit && kit.group, body, cE, real && real.env, car.id + 'mano');
           for (const [k, lab, mx] of [[0, 'BOOST', 4], [1, 'OIL', 10]]) { const f = cl('mano_face' + k, 'painel'); if (!f) continue;
             const cv = document.createElement('canvas'); cv.width = cv.height = 128; const c = cv.getContext('2d'); c.fillStyle = '#0b0b0d'; c.beginPath(); c.arc(64, 64, 64, 0, 7); c.fill();
             c.strokeStyle = '#e8e8e8'; c.lineWidth = 3; for (let i = 0; i <= 10; i++) { const a = Math.PI * (0.75 + i * 0.15), r0 = i % 5 ? 50 : 44; c.beginPath(); c.moveTo(64 + Math.cos(a) * r0, 64 + Math.sin(a) * r0); c.lineTo(64 + Math.cos(a) * 58, 64 + Math.sin(a) * 58); c.stroke(); }
@@ -8007,6 +8031,8 @@ const CARS3D = (() => {
         jet.add(outer); jet.add(core); jet.add(ball); jet.userData.ball = ball; flame.add(jet);
       }
     }
+    // v124: escada no teto (só o Uno): duas travessas presas na borda do teto, a escada por cima e a cinta em cada travessa
+    if (look.teto === 'escada' && car.id === 'uno') try { const e = tetoEscada(real && real.env, v, len); if (e) body.add(e); } catch (er) { console.warn('escada', er && er.message); }
     // v109: purge do nitro como na vida real: tubinho de 3/16" saindo na base do para-brisa, um em cada canto de trás do capô.
     // O nitro líquido sai num jato fino e rápido, vira névoa branca a poucos centímetros e se espalha e some em menos de um segundo.
     let purgeS = null;
@@ -8014,8 +8040,8 @@ const CARS3D = (() => {
     const purgeJets = [];
     if (look.nitro && look.nitro !== 'none' && !look.low) {
       const zC = -len / 2 + v.cowl, e = real && real.env;
-      const nH = { n75: 1, n150: 2, n250: 4 }[look.nitro] || 2;   // v109: mais nitro, mais saídas de purge (1, 2 ou 4 furos no capô)
-      const spots = nH === 1 ? [[0.18, 0.5]] : nH === 2 ? [[-0.3, 0.5], [0.3, 0.5]] : [[-0.3, 0.45], [0.3, 0.45], [-0.36, 0.85], [0.36, 0.85]];
+      const nH = look.nitro === 'n75' ? 1 : 2;   // v124: no máximo dois furos, um de cada lado (antes o kit de 250 cv tinha quatro)
+      const spots = nH === 1 ? [[0.18, 0.5]] : [[-0.3, 0.5], [0.3, 0.5]];
       for (const [sx0, back] of spots) { const sd = Math.sign(sx0) || 1; let x = sx0, z = zC - back, y = v.hood || 0.9, ny = new T.Vector3(0, 1, 0);
         if (e) { const sw = e.sideAt(y - 0.1, z); if (sw > 0.3) x = sd * Math.min(Math.abs(sx0) + 0.04, sw * (Math.abs(sx0) > 0.33 ? 0.55 : Math.abs(sx0) < 0.2 ? 0.25 : 0.42)); const t0 = e.topAt(x, z), t1 = e.topAt(x, z - 0.1), t2 = e.topAt(x + 0.05 * sd, z);
           if (t0 > 0.3) { y = t0; const gx = t2 > 0.3 ? (t2 - t0) / (0.05 * sd) : 0, gz = t1 > 0.3 ? (t0 - t1) / 0.1 : 0; ny.set(-Math.max(-0.4, Math.min(0.4, gx)), 1, -Math.max(-0.4, Math.min(0.4, gz))).normalize(); } }
@@ -8466,6 +8492,39 @@ const CARS3D = (() => {
         for (const D of Ds) { const px = D.y * e2z - D.z * e2y, py = D.z * e2x - D.x * e2z, pz = D.x * e2y - D.y * e2x, det = e1x * px + e1y * py + e1z * pz; if (Math.abs(det) < 1e-12) continue; const f = 1 / det, u = (sx * px + sy * py + sz * pz) * f; if (u < 0 || u > 1) continue;
           const qx = sy * e1z - sz * e1y, qy = sz * e1x - sx * e1z, qz = sx * e1y - sy * e1x, w = (D.x * qx + D.y * qy + D.z * qz) * f; if (w < 0 || u + w > 1) continue; const tt = (e2x * qx + e2y * qy + e2z * qz) * f; if (tt > 0.3 && tt < best) best = tt; } } });
     if (VAOS.size > 200) VAOS.clear(); VAOS.set(chave, best); return best;   // fração do caminho olho -> alvo até bater
+  }
+  // v124: ponto do painel ou da coluna mais perto de um relógio, para prender o suporte (guardado por carro). Nunca do lado do piloto, nem no teto, nem na lataria de fora
+  const ANCS = new Map(), MSUP = {}, mSup = (k, c, r, m) => (MSUP[k] = MSUP[k] || new T.MeshStandardMaterial({ color: c, roughness: r, metalness: m }));
+  function ancora(roots, body, p, eye, env, chave) {
+    const kk = chave + '|' + [p.x, p.y, p.z].map((v) => Math.round(v * 200)).join(); if (ANCS.has(kk)) return ANCS.get(kk);
+    body.updateMatrixWorld(true); const inv = new T.Matrix4().copy(body.matrixWorld).invert(), mm = new T.Matrix4(), R = 0.5, f = p.clone().sub(eye).normalize(), v = new T.Vector3(), tri = new T.Triangle(), q = new T.Vector3(), n = new T.Vector3(); let best = null, bc = 1e9;
+    for (const root of roots) if (root) root.traverse((o) => { if (!o.isMesh || !o.geometry || o.isInstancedMesh) return; const mt = o.material || {}; if (Array.isArray(mt) || (mt.userData && mt.userData.glass) || mt.transparent) return;
+      for (let u = o; u; u = u.parent) { if (u.visible === false || u.userData.mostrador) return; if (/^(volante|gaiola|sonda|piloto|banco|cambio|som)$/.test(u.userData.cat || '')) return; if (u === root) break; }
+      const g = o.geometry, a = g.attributes.position; if (!a) return; const ar = a.isInterleavedBufferAttribute ? a.data.array : a.array, k = !a.normalized ? 1 : ar instanceof Int16Array ? 1 / 32767 : ar instanceof Uint16Array ? 1 / 65535 : ar instanceof Int8Array ? 1 / 127 : ar instanceof Uint8Array ? 1 / 255 : 1;
+      mm.multiplyMatrices(inv, o.matrixWorld); const P = new Float32Array(a.count * 3); for (let i = 0; i < a.count; i++) { v.set(a.getX(i) * k, a.getY(i) * k, a.getZ(i) * k).applyMatrix4(mm); P[i * 3] = v.x; P[i * 3 + 1] = v.y; P[i * 3 + 2] = v.z; }
+      const ix = g.index ? g.index.array : null, nn = ix ? ix.length : a.count, pintada = /^PAINT/i.test(mt.name || '');
+      for (let t = 0; t + 2 < nn; t += 3) { const A = (ix ? ix[t] : t) * 3, B = (ix ? ix[t + 1] : t + 1) * 3, C = (ix ? ix[t + 2] : t + 2) * 3;
+        if (Math.max(P[A], P[B], P[C]) < p.x - R || Math.min(P[A], P[B], P[C]) > p.x + R || Math.max(P[A + 1], P[B + 1], P[C + 1]) < p.y - R || Math.min(P[A + 1], P[B + 1], P[C + 1]) > p.y + 0.12 || Math.max(P[A + 2], P[B + 2], P[C + 2]) < p.z - R || Math.min(P[A + 2], P[B + 2], P[C + 2]) > p.z + 0.2) continue;
+        tri.a.fromArray(P, A); tri.b.fromArray(P, B); tri.c.fromArray(P, C); if (tri.getArea() < 2e-5) continue; tri.closestPointToPoint(p, q); const d = q.distanceTo(p); if (d > R || d < 0.004) continue; v.copy(q).sub(p).divideScalar(d);
+        if (v.dot(f) < -0.15 || q.y > p.y + 0.08) continue; const c = d * (1 + Math.max(0, v.y) + (pintada ? 0.5 : 0) + 1.1 * Math.max(0, v.dot(f)));   // prefere prender por baixo ou de lado: o braço aparece
+         if (c >= bc) continue;
+        if (env) { const t0 = env.topAt(q.x, q.z), s0 = env.sideAt(q.y, q.z); if ((t0 > 0 && q.y > t0 - 0.012 && q.y < t0 + 0.1) || (pintada && s0 > 0 && Math.abs(q.x) > s0 - 0.02)) continue; }
+        tri.getNormal(n); if (n.dot(v) > 0) n.negate(); bc = c; best = { q: q.clone(), n: n.clone(), d }; } });
+    if (ANCS.size > 300) ANCS.clear(); ANCS.set(kk, best); return best;
+  }
+  // chega o relógio perto do painel e prende com um braço curto e uma base parafusada
+  function apoia(grp, meio, real, kitG, body, eye, env, chave, pai) {
+    const roots = [real && real.group, kitG], e = new T.Vector3(eye.x, eye.y, eye.z), p = grp.position.clone(), p0 = p.clone(); grp.userData.mostrador = 1;
+    if (real) { const L = p.distanceTo(e), b = vaoLivre(real, body, e, p, chave + 'v'); if (b < 1) p.copy(e).lerp(p0, Math.max(0.36 / L, b - 0.07 / L)); }   // estava enterrado no painel: sai para onde o piloto enxerga
+    let a = ancora(roots, body, p, e, env, chave); if (a && a.d > 0.085) { for (const k of [1, 0.6, 0.3]) { const q = p.clone().lerp(a.q, (1 - 0.075 / a.d) * k); q.y = Math.max(q.y, p.y - 0.16); if (q.distanceTo(e) < 0.36) continue; if (real && vaoLivre(real, body, e, q, chave + 'w' + k) < 1.0) continue; const b = ancora(roots, body, q, e, env, chave); if (b && b.d < a.d) { p.copy(q); a = b; break; } } }
+    grp.position.copy(p); body.updateMatrixWorld(true); grp.lookAt(body.localToWorld(e.clone())); grp.updateMatrixWorld(true); if (!a) return null;
+    const S = grp.scale.x, f = p.clone().sub(e).normalize(), sai = p.clone().add(meio.clone().multiplyScalar(S).applyQuaternion(grp.quaternion)).addScaledVector(f, 0.022 * S); a = ancora(roots, body, sai, e, env, chave + 's') || a;
+    const m = mSup('braco', 0x24272c, 0.42, 0.55), mb = mSup('base', 0x15171a, 0.6, 0.3), mp = mSup('paraf', 0xb9bec4, 0.35, 0.85), G = new T.Group(), D = sai.distanceTo(a.q), up = new T.Vector3(0, 1, 0);
+    const cv = new T.CubicBezierCurve3(sai, sai.clone().addScaledVector(f, Math.min(0.05, D * 0.45)), a.q.clone().addScaledVector(a.n, Math.min(0.06, D * 0.5)), a.q.clone());
+    G.add(new T.Mesh(new T.TubeGeometry(cv, 12, 0.0062, 8, false), m)); const bola = new T.Mesh(new T.SphereGeometry(0.0125, 12, 8), m); bola.position.copy(sai); G.add(bola);
+    const base = new T.Mesh(new T.CylinderGeometry(0.019, 0.022, 0.009, 20), mb); base.position.copy(a.q).addScaledVector(a.n, 0.003); base.quaternion.setFromUnitVectors(up, a.n); G.add(base);
+    for (let i = 0; i < 3; i++) { const s = new T.Mesh(new T.CylinderGeometry(0.0028, 0.0028, 0.003, 6), mp), t = i * 2.094; s.position.set(Math.cos(t) * 0.0145, 0.0055, Math.sin(t) * 0.0145); base.add(s); }
+    G.userData.fpv = true; G.userData.mostrador = 1; G.traverse((o) => { if (o.isMesh) { o.castShadow = false; o.userData.cat = 'painel'; } }); (pai || body).add(G); return G;
   }
   function assenta(o, real, body, eye, alvo, chave) { const L = alvo.distanceTo(eye), b = vaoLivre(real, body, eye, alvo, chave), f = Math.max(0.42 / L, Math.min(1, b - 0.075 / L)); o.position.copy(eye).lerp(alvo, f); o.scale.setScalar(Math.max(0.5, Math.min(1, f * L / 0.72))); }
   function dashProfile(roots, inv, x0, yMax, z0, z1) {
@@ -9437,7 +9496,8 @@ const PARTART = (() => {
     adm: (o) => intake(o), esc: (o) => exhaust(o), coletorA: (o) => intakeManifold(o), coletorE: (o) => exhaustManifold(o), alim: (o) => fuel(o), regulador: (o) => regulator(o),
     sonda: (o) => o2(o), turbo: (o) => turbo(o), mancal: (o) => bearing(o), boostc: (o) => boostCtl(o), wg: (o) => wastegate(o), bov: (o) => bov(o), tubo: (o) => piping(o),
     ic: (o) => intercooler(o), nitro: (o) => nitro(o), cilN: (o) => bottle({ c5: 5, c10: 10, c15: 15 }[o] || 10, o === 'c15'), cambio: (o) => gearbox(o), rel: (o) => gearKit(o),
-    embr: (o) => clutch(o), cardan: (o) => driveshaft(o), dif: (o) => diff(o), susp: (o) => coilover(o), gaiola: (o) => cage(o), banco: (o) => seat(o), freio: (o) => brake(o),
+    embr: (o) => clutch(o), cardan: (o) => driveshaft(o), dif: (o) => diff(o), susp: (o) => coilover(o), gaiola: (o) => cage(o),
+    teto: (o) => { if (o === 'none' || typeof MODELS === 'undefined' || !MODELS.has('escada')) return null; const q = MODELS.scenes.escada.getObjectByName('esc_escada'); if (!q) return null; const g = grp(q.clone(true)); g.rotation.set(0.25, 0.95, 0); return g; }, banco: (o) => seat(o), freio: (o) => brake(o),
     agua: (o) => bottle(5, false), acess: (o) => flywheel('alu'), cubos: (o) => brake('orig'), nctl: (o) => ecu('remap'), gelo: (o) => intercooler('aa'), carter: (o) => block('orig'), eixo: (o) => diff('bloc'), linha: (o) => brake('disco'), bkt: (o) => ecu('prog'),
     peso: (o) => weight(o), lat: (o, ctx) => panel(o, ctx), volD: (o) => { if (typeof CARS3D === 'undefined' || !CARS3D.steerModel) return null; const g = new T.Group(); g.add(CARS3D.steerModel(o === 'orig' ? 'esp3' : o).g); g.scale.setScalar(1.9); g.rotation.set(-0.35, 0.5, 0); return g; },
     motor: (o, ctx) => { if (typeof ENGINE3D === 'undefined') return null; const e = ENGINE3D.build(o, { parts: { motor: o }, internals: false }); const g = grp(e.group); g.rotation.y = -0.9; const E = typeof PHYS !== 'undefined' && PHYS.ENGINES[o]; if (E) { const lb = label(E.disp.toFixed(1).replace('.', ',') + ' L · ' + E.cil + ' cil', 0.5); at(lb, 0, 0.62, 0); g.add(lb); } return g; },
@@ -12389,7 +12449,7 @@ const WORLD = (() => {
         for (const [a, b2, c] of [[H.x0 + 0.18, null, null]]) { M.box(0.04, 1.2, d - 0.4, a, 0.6, hz, 0x3c4148); M.box(0.04, 0.12, d - 0.4, a, 1.26, hz, 0xd01818); }
         for (const z of [H.z0 - 0.18, H.z1 + 0.18]) { M.box(w - 0.4, 1.2, 0.04, hx, 0.6, z, 0x3c4148); M.box(w - 0.4, 0.12, 0.04, hx, 1.26, z, 0xd01818); }
         // frente aberta: testeira grande com o letreiro, colunas e o portão, pisca-pisca e guirlanda
-        M.box(0.35, 2.6, d + 0.4, H.x1, Hh - 1.3, hz, 0xf1f2f4); M.box(0.36, 0.5, d + 0.4, H.x1, 0.25, hz, 0x3c4148);
+        M.box(0.35, 2.6, d + 0.4, H.x1, Hh - 1.3, hz, 0xf1f2f4);   // v124: a soleira que fechava a entrada (e o carro atravessava) saiu
         for (const z of [H.z0 - 0.2, H.z1 + 0.2, hz + 2.75, hz - 8]) { M.box(0.4, Hh - 2.6, 0.4, H.x1, (Hh - 2.6) / 2, z, 0x2b2f35); col(H.x1 - 0.2, H.x1 + 0.2, z - 0.2, z + 0.2, Hh); }
         const ms = board(15, 2.3, 1500, 230, (c, ww, hh) => { c.clearRect(0, 0, ww, hh); c.fillStyle = '#d81920'; c.font = `900 200px ${FONT}`; c.textAlign = 'center'; c.fillText('MECÂNICA', ww / 2, 195); }, { transparent: true, double: true });
         ms.position.set(H.x1 + 0.2, Hh - 1.3, hz); ms.rotation.y = Math.PI / 2; scene.add(ms);
@@ -13020,13 +13080,20 @@ const NUVEM = (() => {
   function profToSave() { if (!emp.key || !prof.cars[emp.key]) return prof; const cars = Object.assign({}, prof.cars); delete cars[emp.key]; return Object.assign({}, prof, { cars, current: emp.own ? emp.own.key : prof.current }); }
   const lookOf0 = (parts) => ({ pneu: parts.pneu, pneuD: parts.pneuD, roda: parts.roda, rodaD: parts.rodaD, acab: parts.acab, susp: parts.susp, turbo: parts.turbo, ic: parts.ic, ecu: parts.ecu,
                                peso: parts.peso, nitro: parts.nitro, gaiola: parts.gaiola, banco: parts.banco, motor: parts.motor, chute: parts.chute && parts.chute !== 'none' ? parts.chute : parts.freio === 'para' ? 'cruz' : null, wbar: parts.wbar && parts.wbar !== 'none' ? parts.wbar : parts.susp === 'arrwb' ? 'fixa' : null,
-                               esc: parts.esc, kit: parts.rep === 'shark' ? 'cowl' : 'orig', kitCor: parts.rep === 'shark' ? 'preto' : parts.kitCor, rep: parts.rep, pont: parts.pont, vidro: parts.vidro, volD: parts.volD, engate: parts.engate, cambio: parts.cambio, letra: parts.letra, tracao: parts.tracao, blower: parts.blower, sonda: parts.sonda, chuteCor: parts.chuteCor, ades: parts.ades, som: parts.som, cilN: parts.cilN, lat: parts.lat, capo: parts.capo, freio: parts.freio, dif: parts.dif, cardan: parts.cardan });
+                               esc: parts.esc, kit: parts.rep === 'shark' ? 'cowl' : 'orig', kitCor: parts.rep === 'shark' ? 'preto' : parts.kitCor, rep: parts.rep, pont: parts.pont, vidro: parts.vidro, teto: parts.teto, volD: parts.volD, engate: parts.engate, cambio: parts.cambio, letra: parts.letra, tracao: parts.tracao, blower: parts.blower, sonda: parts.sonda, chuteCor: parts.chuteCor, ades: parts.ades, som: parts.som, cilN: parts.cilN, lat: parts.lat, capo: parts.capo, freio: parts.freio, dif: parts.dif, cardan: parts.cardan });
   const lookOf = lookOf0; if (W.setLookFn) W.setLookFn(lookOf0);
 
   let D = null;
+  // v124: Uno com escada no teto. Fora da pista ele anda como no meme: 3 g de arrancada, mais de 900 km/h e pneu grudado. Na pista não larga
+  const ESC = { g: 3, F: 30, P: 3.1e6, CdA: 0.24, vmax: 268 };
+  const comEscada = () => !!(D && D.roam && D.roam.d.escada);
+  function escadaAcerto(r) { const t = r.t = Object.assign({}, r.t), d = r.d = Object.assign({}, r.d), n = t.gears.length;
+    t.final = d.redline * Math.PI / 30 * d.r / (ESC.vmax * t.gears[n - 1]); d.CdA = ESC.CdA; }   // relação alongada: a última marcha corta lá perto da velocidade final
+  function escadaBarra() { if (!comEscada()) return false; toast('Uno com escada no teto não compete: seria covardia. Tire a escada em Oficina → Carroceria para correr.', 5200); return true; }
   function rederive() {
     const c = cur();
     D = { race: S.derive(prof.current, c.parts, c.tune, prof.settings.track, 1, { dano: c.dano }), roam: S.derive(prof.current, c.parts, c.tune, 'prep', 1 / 1.15, { dano: c.dano }) };
+    if (D.roam.d.escada) escadaAcerto(D.roam);
     D.pk = P.peakPower(D.race.d, D.race.t.boost);
   }
   function estimate(carId, parts, tune, dt = 0.002) {
@@ -13232,7 +13299,7 @@ const NUVEM = (() => {
   const ACOES = [
     ['acel', 'KeyW', 'Acelerar (a pé: andar)'], ['freio', 'KeyS', 'Frear e ré (na passada, tira o pé)'], ['esq', 'KeyA', 'Virar à esquerda'], ['dir', 'KeyD', 'Virar à direita'],
     ['two', 'KeyX', '2-step: segure, aperte o acelerador junto e solte só ele no verde. Fora da corrida, parado com X + W e soltando o X faz a arrancada livre (marca 60 ft, 201 m e 402 m). Andando vira anti-lag'], ['fm', 'Space', 'Freio de mão (acima de 30 km/h sai de lado). Parado com o acelerador faz burnout (na fila e fora da corrida)'],
-    ['nitro', 'ShiftLeft', 'Nitro (segure com o pé no fundo). A pé: correr'], ['sobe', 'KeyE', 'Subir marcha no manual'], ['desce', 'KeyQ', 'Reduzir marcha no manual (R, N, 1ª, 2ª...)'],
+    ['nitro', 'ShiftLeft', 'Nitro (segure com o pé no fundo). Parado na marcha lenta: purge. A pé: correr'], ['sobe', 'KeyE', 'Subir marcha no manual'], ['desce', 'KeyQ', 'Reduzir marcha no manual (R, N, 1ª, 2ª...)'],
     ['neutro', 'KeyB', 'Neutro na hora: acelera à vontade parado. De novo engata'], ['embreagem', 'ControlLeft', 'Embreagem: segurando, o motor solta das rodas (acelera à vontade e troca marcha sem tranco). Soltando com giro alto, o carro sai patinando'], ['cambio', 'KeyM', 'Câmbio automático ou manual'],
     ['partida', 'KeyK', 'Partida no motor apagado. Com o motor ligado e o carro parado: chama um racha na rodovia de qualquer lugar'], ['pq', 'KeyZ', 'Paraquedas: aperta uma vez abre, aperta de novo recolhe'],
     ['sair', 'KeyY', 'Sair do carro e andar a pé. Perto da porta: entrar'], ['chamar', 'Semicolon', 'Chamar um carro seu (mesmo com o outro guardado na vaga): ele aparece do seu lado'], ['som', 'KeyJ', 'Ligar e desligar o som automotivo'],
@@ -13400,7 +13467,7 @@ const NUVEM = (() => {
   canvas.addEventListener('pointermove', (e) => { if (!cam.drag) pickPart(e, false); });
   const ray = new T.Raycaster(), tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true; document.body.appendChild(tip);
   let lastPick = 0;
-  const PART_NAME = { pintura: 'Pintura', pneu: 'Pneu', pneuD: 'Pneu da frente', roda: 'Rodas', rodaD: 'Rodas dianteiras', freio: 'Freios', banco: 'Bancos', gaiola: 'Gaiola', nitro: 'Nitro', bloco: 'Bloco', cabecote: 'Cabeçote',
+  const PART_NAME = { pintura: 'Pintura', pneu: 'Pneu', pneuD: 'Pneu da frente', roda: 'Rodas', rodaD: 'Rodas dianteiras', freio: 'Freios', banco: 'Bancos', gaiola: 'Gaiola', teto: 'Escada no teto', nitro: 'Nitro', bloco: 'Bloco', cabecote: 'Cabeçote',
                       coletorA: 'Coletor de admissão', adm: 'Admissão', coletorE: 'Coletor de escape', turbo: 'Turbina', tubo: 'Pressurização', wg: 'Wastegate', bov: 'Válvula de alívio', esc: 'Escapamento',
                       alim: 'Bicos e flauta', ignicao: 'Ignição', cambio: 'Câmbio', pistao: 'Pistões', biela: 'Bielas', vira: 'Virabrequim', comando: 'Comando', volante: 'Volante do motor', peso: 'Carroceria e peso', lat: 'Lataria', motor: 'Motor' };
   function pickPart(e, click) {
@@ -13839,18 +13906,18 @@ const NUVEM = (() => {
     me.cranking = 0.001; dragSnd('crank', 1);
   }
   // purge do nitro: segurar o botão do nitro solta o jato branco. Tira o gás da linha e a primeira pancada entra cheia (sem purge, ela começa fraca).
-  // v117: vale parado, no 2-step e dando ré (jato cheio); andando para a frente sai bem menos, e o vento leva a névoa para trás
+  // v124: só com o motor na marcha lenta. Subiu o giro (acelerou, 2-step, carro engrenado andando), a válvula fecha na hora
   function purgeTick(dt) {
     const m = me.mesh, c = cur(); if (!m || !m.purge) return;
     const has = c && c.parts.nitro && c.parts.nitro !== 'none', key = held('ShiftLeft', 'ShiftRight') || !!touch.KeyN;
     const inRace = race && me.mode === 'race', rs = inRace ? race.sim : null, v = (inRace && rs ? rs.v : me.v) || 0;
-    const cheio = has && (inRace ? !!(rs && rs.held) : !!me.two || Math.abs(v) < 1.5 || v < -0.3), tem = inRace ? !!rs && rs.nitroLeft > 0.05 : (me.nosLeft == null || me.nosLeft > 0.05);
-    const thr = !inRace && !me.two && !me.burn && v > -0.3 && (held('KeyW', 'ArrowUp') || touch.ArrowUp);
-    const ok = has && key && !foot && !me.engOff && tem, k = !ok ? 0 : cheio && !thr ? 1 : 0.28;
-    if (ok) { me.purgeK = (me.purgeK || 0) + dt * k; const gasta = dt * (k === 1 ? 0.3 : 0.05);
-      if (inRace) { rs.nitroLeft = Math.max(0, rs.nitroLeft - gasta); if (rs.held && me.purgeK > 0.25) rs.purged = true; }
-      else { if (me.nosLeft != null) me.nosLeft = Math.max(0, me.nosLeft - gasta); if (k === 1 && me.purgeK > 0.25) me.purgedAt = performance.now(); }
-      if (k === 1 && !me.purging && !me.purgeTip) { me.purgeTip = true; toast('Purge! A linha do nitro está cheia: a primeira pancada entra forte', 2200); } }
+    const tem = inRace ? !!rs && rs.nitroLeft > 0.05 : (me.nosLeft == null || me.nosLeft > 0.05), ds = inRace && rs ? rs.d : D.roam && D.roam.d, lenta = (ds && ds.idle) || 900;
+    const pe = inRace ? !!(rs && (rs.thr > 0.05 || !rs.held)) : !!me.burn || !!(me.two && me.twoW) || (me.thr || 0) > 0.05 || !!(held('KeyW', 'ArrowUp') || touch.ArrowUp);
+    const ok = has && key && !foot && !me.engOff && tem && !pe && (me.rpm || 0) <= lenta * 1.12 + 120, k = ok ? 1 : 0;
+    if (ok) { me.purgeK = (me.purgeK || 0) + dt; const gasta = dt * 0.3;
+      if (inRace) { rs.nitroLeft = Math.max(0, rs.nitroLeft - gasta); if (me.purgeK > 0.25) rs.purged = true; }
+      else { if (me.nosLeft != null) me.nosLeft = Math.max(0, me.nosLeft - gasta); if (me.purgeK > 0.25) me.purgedAt = performance.now(); }
+      if (!me.purging && !me.purgeTip) { me.purgeTip = true; toast('Purge! A linha do nitro está cheia: a primeira pancada entra forte', 2200); } }
     else me.purgeK = 0;
     me.purging = ok ? k : 0; m.purge(me.purging, v);
   }
@@ -14190,7 +14257,7 @@ const NUVEM = (() => {
       } else {               // batida de frente ou por trás
         const sg = Math.sign(al) || 1; me.x -= fx * sg * pa; me.z -= fz * sg * pa;
         if (rel * sg > 0) {
-          const hit = Math.abs(rel); dentMe(sg * L1 * 0.48, clamp(sd * 0.5, -W1 * 0.35, W1 * 0.35), -fx * sg, -fz * sg, clamp(hit * 0.005, 0.012, 0.12), sg > 0); me.v = tv + rel * -0.15; W.trafficHit(c, hit * 0.45 * sg * Math.sign(tv || 1), [0, 0], (Math.random() - 0.5) * Math.min(0.8, hit * 0.03));
+          const hit = Math.abs(rel); dentMe(sg * L1 * 0.48, clamp(sd * 0.5, -W1 * 0.35, W1 * 0.35), -fx * sg, -fz * sg, clamp(hit * 0.005, 0.012, 0.12), sg > 0); me.v = tv - clamp(rel * 0.15, -10, 10); W.trafficHit(c, Math.min(hit, 60) * 0.45 * sg * Math.sign(tv || 1), [0, 0], (Math.random() - 0.5) * Math.min(0.8, hit * 0.03));
           if (hit > 4) me.crashT = now(); if (hit > 4 && now() - trafT > 1.2) { trafT = now(); toast(hit > 15 ? 'Bateu feio no carro da frente!' : 'Bateu no carro!', 1800); }
         }
       }
@@ -14311,7 +14378,7 @@ const NUVEM = (() => {
     }
     // andando, o X vira anti-lag: corta a injeção, estoura no escape e segura a pressão da turbina
     me.als = two;
-    if (me.two && !two) { me.two = false; if (me.mesh) me.mesh.fire(false); if (me.twoW && up && Math.abs(me.v) < 2.5 && !race && !racha && !me.q) freeStart(); }
+    if (me.two && !two) { me.two = false; if (me.mesh) me.mesh.fire(false); if (me.twoW && up && Math.abs(me.v) < 2.5 && !race && !racha && !me.q && !d.escada) freeStart(); }
     if (!two) me.twoW = false;
     if ((me.q || !race) && hb && up && Math.abs(me.v) < (me.burnOn ? 3.2 : 1.2)) {   // burnout na fila (e em qualquer lugar fora da corrida)
       // v117: o carro não fica travado no lugar: o pneu patinando empurra e ele vai se arrastando para a frente, com a traseira sambando um pouco.
@@ -14373,6 +14440,7 @@ const NUVEM = (() => {
     }
     let Fd = 0;
     if (!neu && thr > 0 && me.shiftT <= 0 && !(limiter && Math.random() < 0.7)) Fd = P.tqAt(d, Math.min(erpm, d.redline), me.boost) * Gr * d.eta / d.r * (d.dano >= 1 ? 0.12 : 1);
+    const esc = d.escada && !rev; if (esc && Fd > 0) Fd = Math.min(m * ESC.F, ESC.P / Math.max(1, Math.abs(me.v)));   // v124: a escada
     // nitro também na rua: N com o pé no fundo, a partir de 2.500 rpm; o cilindro enche de novo devagar
     if (me.nosLeft == null || me.nosCap !== (d.nitroCap || 0)) { me.nosCap = d.nitroCap || 0; me.nosLeft = me.nosCap; }
     me.nos = false;
@@ -14388,8 +14456,8 @@ const NUVEM = (() => {
     else if (limiter && thr && Math.random() < 0.25) roamFire(true, 0.4 + Math.random() * 0.4);
     // ---------- dinâmica: modelo de bicicleta com pneus que escorregam ----------
     const L = d.L, a = L * (1 - d.wf), b = L * d.wf, hcg = d.h || 0.5, Iz = m * a * b * 1.05;
-    const mu = clamp(0.85 + 0.12 * (d.mu - 1), 0.85, 1.08) * sg;
-    const drive = d.drive === 'FWD' ? 'F' : d.drive === 'AWD' ? 'A' : 'R';
+    const gx = d.escada ? ESC.g : 1, mu = clamp(0.85 + 0.12 * (d.mu - 1), 0.85, 1.08) * sg * gx;
+    const drive = d.escada ? 'A' : d.drive === 'FWD' ? 'F' : d.drive === 'AWD' ? 'A' : 'R';
     // v102: freio de serviço com pedal progressivo (pisa em ~0,2 s), aquecimento (perde força depois de várias freadas fortes seguidas),
     // repartição frente/trás e ABS nos carros mais novos (nos antigos a roda trava: a da frente travada não esterça, a de trás deixa o carro solto)
     // sem ABS: quando a roda trava o pé alivia um pouco sozinho (o piloto sente) e volta a apertar — trava, solta, trava
@@ -14397,16 +14465,16 @@ const NUVEM = (() => {
     { const want = dn && me.v > 0.4 ? me.bLim : 0; me.brk = (me.brk || 0) + (want - (me.brk || 0)) * Math.min(1, dt * (want > (me.brk || 0) ? 7 : 12)); if (!want && me.brk < 0.02) me.brk = 0; }
     const brkCap = 1 + Math.max(0, (d.decel || 6.5) - 6.5) * 0.55;   // disco de corrida aguenta mais calor; carbono-cerâmica muito mais
     me.bHeat = Math.max(0, (me.bHeat || 0) - dt * (0.035 + Math.abs(me.v) / 600) * (1 + (me.bHeat || 0) * 0.3));
-    const fade = 1 - clamp(((me.bHeat || 0) - 2.2 * brkCap) * 0.22, 0, 0.45); me.bFade = fade;
+    const fade = d.escada ? 1 : 1 - clamp(((me.bHeat || 0) - 2.2 * brkCap) * 0.22, 0, 0.45); me.bFade = fade;
     const carAbs = (() => { const c = P.carById(P.baseId(prof.current)), y = parseInt(String(c.ano || '').match(/\d{4}/) || 0, 10); return y >= 1993; })();
-    const brakeT = me.brk > 0 && me.v > 0.4 ? m * G * (carAbs ? 1.3 : 0.95) * clamp((d.decel || 6.5) / 6.5, 1, 1.12) * me.brk * fade : 0;   // com ABS o pedal pede mais e o ABS segura no limite
+    const brakeT = me.brk > 0 && me.v > 0.4 ? m * G * (carAbs ? 1.3 : 0.95) * clamp((d.decel || 6.5) / 6.5, 1, 1.12) * me.brk * fade * gx : 0;   // com ABS o pedal pede mais e o ABS segura no limite
     const hbFast = hb && Math.abs(me.v) > 8.3;                                // freio de mão acima de 30 km/h: traseira trava e sai de lado
     // o carro só fica solto (modo drift) depois que o freio de mão é puxado; fora disso ele gruda no chão
     if (hbFast) me.driftOn = true;
     else if (me.driftOn && !hb && (Math.abs(me.v) < 4 || Math.abs(Math.atan2(me.vy, Math.max(1, Math.abs(me.v)))) < 0.07)) me.driftOn = false;
     const loose = !!me.driftOn;
     const engBrake = thr === 0 && !dn && !me.als && !neu ? m * (0.18 + 0.45 * Gr / (t.gears[0] * t.final)) * (wheelRpm > d.idle ? 1 : 0.3) : 0;
-    let Fres = 0.5 * 1.2 * d.CdA * P.aeroK(me.v) * me.v * me.v + (d.crr + (asph ? 0 : 0.05)) * m * G;
+    let Fres = 0.5 * 1.2 * d.CdA * (d.escada ? 1 : P.aeroK(me.v)) * me.v * me.v + (d.crr + (asph ? 0 : 0.05)) * m * G;
     if (me.chute && me.chute.open && !me.chute.ground && d.chute) Fres += 0.5 * 1.2 * d.chute.cd * d.chute.A * d.chute.n * Math.min(1, me.chute.k) * me.v * me.v;
     let spinF = false, spinR = false, slideR = false;
     // cambagem negativa ajuda o pneu de fora na curva (até uns −3°); positiva atrapalha
@@ -14421,7 +14489,7 @@ const NUVEM = (() => {
       const Fzf = Math.max(m * G * 0.12, m * G * d.wf - dW), Fzr = Math.max(m * G * 0.12, m * G * (1 - d.wf) + dW);
       const capF = mu * Fzf, capR = mu * Fzr * (d.drive === 'FWD' ? 1 : 1.06);
       // tração longitudinal: pneu de arrancada segura mais em linha reta do que de lado
-      const kL = clamp(d.mu * 1.15, 1.45, 1.8) * sg / Math.max(0.3, mu), capFL = capF * kL, capRL = capR * kL;
+      const kL = clamp(d.mu * 1.15, 1.45, 1.8) * sg * gx / Math.max(0.3, mu), capFL = capF * kL, capRL = capR * kL;
       // forças longitudinais por eixo
       let Fxf = 0, Fxr = 0;
       if (Fd > 0) {
@@ -14492,8 +14560,10 @@ const NUVEM = (() => {
     // posição: velocidade para a frente + velocidade lateral (esquerda do carro)
     me.h -= me.yaw * dt;
     const [fx, fz] = fwd(me.h), [rx, rz] = rightV(me.h);
-    me.x += (fx * me.v - rx * me.vy) * dt; me.z += (fz * me.v - rz * me.vy) * dt;
-    collideCar(me, me.mesh.len); collideTraffic();
+    // muito rápido o carro anda mais de um metro por quadro: divide o caminho para não atravessar muro fino (v124)
+    { const px = (fx * me.v - rx * me.vy) * dt, pz = (fz * me.v - rz * me.vy) * dt, np = Math.min(24, Math.max(1, Math.ceil(Math.hypot(px, pz) / 0.9))), vA = me.v;
+      for (let i = 0; i < np; i++) { me.x += px / np; me.z += pz / np; collideCar(me, me.mesh.len); if (me.v !== vA) break; } }
+    collideTraffic();
     // giro do motor: no limite ele bate no corte
     let tgt = erpm; if (man && (wheelRpm > d.redline || (neu && thr))) tgt = d.redline + 120 - Math.random() * 380;
     if (off) tgt = me.cranking > 0 ? 180 + Math.sin(me.cranking * 40) * 60 : 0;
@@ -14539,6 +14609,7 @@ const NUVEM = (() => {
     const aligned = Math.cos(me.h) > 0.8;
     const stopped = (Math.abs(me.v) < 0.7 || me.burn) && aligned;
     if (!lane || !stopped) { if (me.q) { me.q = null; netDirty(); } me.qT = 0; return; }
+    if (comEscada()) { if (me.q) { me.q = null; netDirty(); } me.qT = 0; return; }   // o aviso aparece no prompt da tela
     if (me.q !== lane) { me.q = lane; me.qT = 0; netDirty(); }
     if (me.burn) { setPrompt(`<span class="big wait">Burnout!</span>Pneu a ${Math.round(20 + me.tireT * 60)} °C`); return; }
     me.qT += dt;
@@ -14590,6 +14661,7 @@ const NUVEM = (() => {
   function hashRoll(id) { let h = 2166136261; for (let i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return (h / 4294967296) * 2 - 1; }
   function cpuLabel(id) { const [lvl, nome] = S.CPU[id].nome.split(': '); return `${nome} (${lvl.toLowerCase()})`; }
   function startRace(o) {
+    if (escadaBarra()) return;
     hideSlip();
     const st = prof.settings;
     const dist = o.dist || st.dist, track = o.track || st.track, tree = o.tree || st.tree;
@@ -14950,6 +15022,7 @@ const NUVEM = (() => {
     cam.fh = me.h; flash(); netDirty();
   }
   function goQueue() {
+    if (escadaBarra()) return;
     if (racha) rachaCancel('Racha cancelado');
     if (race && me.mode !== 'race') { if (!race.result) forceFinish(); endRace(); }
     const taken = others().some((p) => p.presence.q === 'green' && (p.presence.strip | 0) === LAY.stripIdx);
@@ -15403,7 +15476,7 @@ const NUVEM = (() => {
              rodaD: one(l.rodaD, ['igual', 'fina'], 'igual'), pneuD: one(l.pneuD, ['padrao', 'igual'].concat(Object.keys(P.TIRES)), 'padrao'), acab: one(l.acab, Object.keys(CARS3D.FIN).concat('padrao'), 'padrao'), gaiola: one(l.gaiola, ['none', 'meia', 'full'], 'none'),
              nitro: one(l.nitro, ['none', 'n75', 'n150', 'n250'], 'none'), ecu: one(l.ecu, ['orig', 'remap', 'prog'], 'orig'), peso: one(l.peso, ['orig', 's1', 's2', 's3'], 'orig'), capo: one(l.capo, ['orig', 'sem', 'semfrente'], 'orig'), lat: one(l.lat, ['orig', 'fibra', 'carbono'], 'orig'), freio: one(l.freio, ['orig', 'disco', 'para', 'carbono'], 'orig'), cilN: one(l.cilN, ['c5', 'c10', 'c15'], 'c5'), dif: one(l.dif, ['aberto', 'bloc'], 'aberto'), tracao: one(l.tracao, ['orig', 'awd', 'rwd', 'fwd'], 'orig'), cardan: one(l.cardan, ['orig', 'alu'], 'orig'),
              banco: one(l.banco, ['orig', 'concha', 'semi', 'carbono', 'alu'], 'orig'), motor: P.ENGINES[l.motor] ? l.motor : null, chute: l.chute === true ? 'cruz' : one(l.chute, ['cruz', 'duplo', 'quad', 'red'], null), wbar: one(l.wbar, ['fixa', 'mola'], null),
-             esc: one(l.esc, ['orig', 'esp', 'dp', 'lateral', 'pchoque', 'pdiant', 'capo'], 'orig'), kit: one(l.kit, Object.keys(BODYKIT.KITS), 'orig'), kitCor: one(l.kitCor, Object.keys(BODYKIT.KITCOR), 'carro'), pont: one(l.pont, Object.keys(BODYKIT.PONT), 'auto'), vidro: one(l.vidro, Object.keys(CARS3D.VIDRO), 'orig'), volD: one(l.volD, Object.keys(CARS3D.VOLANTES || {}), 'orig'), engate: one(l.engate, ['orig', 'curto', 'dentes', 'pneu'], 'orig'), cambio: one(l.cambio, ['stock', 'seq5', 'pg2', 'dct6'], 'stock'), neon: one(l.neon, Object.keys(CARS3D.NEON || {}), 'none'), letra: one(l.letra, ['auto', 'relevo', 'branca', 'amarela', 'vermelha', 'faixa'], 'auto'), rep: one(l.rep, ['', 'shark'], ''),
+             esc: one(l.esc, ['orig', 'esp', 'dp', 'lateral', 'pchoque', 'pdiant', 'capo'], 'orig'), kit: one(l.kit, Object.keys(BODYKIT.KITS), 'orig'), kitCor: one(l.kitCor, Object.keys(BODYKIT.KITCOR), 'carro'), pont: one(l.pont, Object.keys(BODYKIT.PONT), 'auto'), vidro: one(l.vidro, Object.keys(CARS3D.VIDRO), 'orig'), teto: one(l.teto, ['none', 'escada'], 'none'), volD: one(l.volD, Object.keys(CARS3D.VOLANTES || {}), 'orig'), engate: one(l.engate, ['orig', 'curto', 'dentes', 'pneu'], 'orig'), cambio: one(l.cambio, ['stock', 'seq5', 'pg2', 'dct6'], 'stock'), neon: one(l.neon, Object.keys(CARS3D.NEON || {}), 'none'), letra: one(l.letra, ['auto', 'relevo', 'branca', 'amarela', 'vermelha', 'faixa'], 'auto'), rep: one(l.rep, ['', 'shark'], ''),
              fin: one(l.fin, Object.keys(CARS3D.PFIN), 'metal'), rcor: typeof l.rcor === 'string' && /^#[0-9a-f]{6}$/i.test(l.rcor) ? l.rcor : null, rfin: one(l.rfin, Object.keys(CARS3D.RFIN), 'brilho'),
              vis: l.vis && typeof l.vis === 'object' ? (() => { const o = { camF: +l.vis.camF || 0, camR: +l.vis.camR || 0, alt: +l.vis.alt || 0, altF: +l.vis.altF || 0, altR: +l.vis.altR || 0 };
                for (const k of ['aro', 'perfil', 'larg']) for (const a of ['', 'F', 'R']) if (l.vis[k + a] != null && isFinite(+l.vis[k + a])) o[k + a] = +l.vis[k + a];
@@ -15937,6 +16010,7 @@ const NUVEM = (() => {
         else if (W.CITY && W.CITY.kiosk && Math.hypot(me.x - W.CITY.kiosk.x, me.z - W.CITY.kiosk.z) < 14) setPrompt('<b>Central de Trabalhos</b>. Aperte <b>G</b> para ver os trabalhos (funciona em qualquer lugar da cidade)');
         else if (!job && (() => { const c = cityAt(me.x, me.z); return c && c !== W.CITY && Math.hypot(me.x - c.cx, me.z - c.cz) < 90; })()) { const c = cityAt(me.x, me.z); setPrompt(`<b>${cityName(c)}</b>: aperte <b>G</b> para ver os trabalhos da cidade (viagem, entrega, malote, aplicativo…)`); }
         else if (nearPremium()) setPrompt('<b>Concessionária Aurora Premium</b>. Pare e aperte <b>G</b> para ver os carros top de linha');
+        else if (comEscada()) setPrompt(nearQueue() ? '<span class="big wait">Com escada não vale</span>Uno com escada no teto não compete: seria covardia. Tire a escada em Oficina → Carroceria para correr' : '');
         else if (nearQueue()) setPrompt('Pare dentro do retângulo <b>verde</b> ou <b>azul</b>, de frente para a reta');
         else if (Math.hypot(me.x, me.z - 64) > 60 && !inBox() && !(PADD && me.x < -60 && me.x > -170 && me.z < 0 && me.z > -130) && !inCity(me.x, me.z) && !job) setPrompt('Aperte <b>V</b> para ir direto para a fila ou siga o <b>F</b> verde no radar');
         else if (me.z < -950 && Math.abs(me.x) < 90) setPrompt('Volte pela pista de retorno, à esquerda, até o paddock');
@@ -16097,6 +16171,7 @@ const NUVEM = (() => {
     c.parts[cat] = opt;
     if (cat === 'turbo' && opt === 'na') { c.parts.mancal = 'mancal'; c.parts.boostc = 'mola'; c.parts.ic = 'none'; }
     afterPartsChange(cat);
+    if (cat === 'teto' && opt === 'escada') toast('Escada no teto! Agora sai para a rodovia e pisa. Na arrancada ele não larga: seria covardia.', 6500);
   }
   // ---------- loja da oficina: por sistema do carro ----------
   const SYSTEMS = [
@@ -16107,7 +16182,7 @@ const NUVEM = (() => {
     { id: 'trans', col: '#a77bff', nome: 'Transmissão', ico: 'C', desc: 'Câmbio, relação, embreagem e diferencial. Decide se a força chega no chão sem patinar.', cats: ['cambio', 'engate', 'rel', 'embr', 'volante', 'cardan', 'tracao', 'dif', 'eixo'] },
     { id: 'susp', col: '#1ee38c', nome: 'Suspensão e freios', ico: 'S', desc: 'Transferência de peso na largada, barra anti-empinamento, freios e paraquedas no fim da reta.', cats: ['susp', 'wbar', 'freio', 'linha', 'chute'] },
     { id: 'rodas', col: '#ffd21a', nome: 'Rodas e pneus', ico: 'R', desc: 'Tração na largada. Slick, drag radial e rodas leves, todas em 3D.', cats: ['pneu', 'pneuD', 'roda', 'rodaD', 'acab', 'cubos'] },
-    { id: 'carro', col: '#ff4fd8', nome: 'Carroceria e segurança', ico: 'P', desc: 'Lataria de fibra ou carbono, alívio de peso, banco concha e gaiola. Carro leve larga melhor.', cats: ['capo', 'lat', 'peso', 'banco', 'volD', 'gaiola'] },
+    { id: 'carro', col: '#ff4fd8', nome: 'Carroceria e segurança', ico: 'P', desc: 'Lataria de fibra ou carbono, alívio de peso, banco concha e gaiola. Carro leve larga melhor.', cats: ['capo', 'lat', 'peso', 'banco', 'volD', 'gaiola', 'teto'] },
     { id: 'troca', col: '#ff7a3d', nome: 'Troca de motor', ico: 'X', desc: 'Tira o motor original e põe outro no lugar.', cats: ['motor'] },
   ];
   { const all = new Set(SYSTEMS.flatMap((x) => x.cats)), rest = S.CATS.map((c) => c.id).filter((id) => !all.has(id)); if (rest.length) SYSTEMS.push({ id: 'outros', col: '#9aa6d8', nome: 'Outros', ico: '+', desc: 'Demais peças.', cats: rest }); }
@@ -16158,6 +16233,7 @@ const NUVEM = (() => {
     acab: 'Acabamento das rodas: polida, preta, dourada e outras.',
     susp: 'Suspensão. A de arrancada transfere peso para trás e o carro larga sem patinar.',
     gaiola: 'Gaiola de proteção. Obrigatória para slick e deixa o chassi mais firme.',
+    teto: 'Todo brasileiro sabe: nada na estrada anda mais que um Uno de firma com escada no teto. Serve para rodar e brincar; na arrancada ele fica de fora.',
     banco: 'Banco concha: quatro modelos (preta, semi-concha vermelha, carbono e alumínio de arrancada). Mais leve e segura o piloto.',
     freio: 'Freios. Ajuda a parar no fim da reta e pode tirar peso. O de carbono-cerâmica é o mais forte.',
     linha: 'Freio de linha: trava a frente no burnout e o pneu de trás esquenta bem mais rápido.',
@@ -16436,6 +16512,7 @@ const NUVEM = (() => {
     const c = cur();
     if (!modal.cat || !S.CAT[modal.cat]) modal.cat = 'turbo';
     const stock = S.stockParts(prof.current);
+    if (!S.catOk(modal.cat, prof.current)) { modal.cat = 'capo'; modal.preview = null; }   // trocou de carro com a escada do Uno aberta
     const sysId = sysOf(modal.cat), sys = SYSTEMS.find((x) => x.id === sysId);
     body.style.setProperty('--c', sys.col || '#ffd21a');
     const cat = S.CAT[modal.cat], base = estCache;
@@ -16446,7 +16523,7 @@ const NUVEM = (() => {
     // 2) sistemas: trilho de ícones
     const rail = el('div', 'sysr'); rail.setAttribute('role', 'tablist');
     for (const x of SYSTEMS) {
-      const cats = x.cats.filter((id) => S.CAT[id]), changed = cats.filter((id) => c.parts[id] !== stock[id]).length;
+      const cats = x.cats.filter((id) => S.catOk(id, prof.current)), changed = cats.filter((id) => c.parts[id] !== stock[id]).length;
       const b = el('button', 'sysb'); b.setAttribute('role', 'tab'); b.setAttribute('aria-selected', String(x.id === sysId)); b.style.setProperty('--c', x.col || '#ffd21a'); b.title = x.nome;
       b.innerHTML = `${sysIcon(x.id)}<b>${esc(x.nome)}</b><small>${changed}/${cats.length}</small>`;
       b.onclick = () => { modal.cat = cats[0]; modal.preview = null; applyXray(); rebuildMesh(); renderOficina(); };
@@ -16458,7 +16535,7 @@ const NUVEM = (() => {
     const hd = el('div', 'syshd'); hd.innerHTML = `<i>${sysIcon(sys.id)}</i><div><h3>${esc(sys.nome)}</h3><p>${esc(sys.desc)}</p></div>`; body.appendChild(hd);
     const chips = el('div', 'chips ctabs');
     for (const id of sys.cats) {
-      if (!S.CAT[id]) continue;
+      if (!S.catOk(id, prof.current)) continue;
       const b = el('button', 'chip' + (c.parts[id] !== stock[id] ? ' up' : '')); b.setAttribute('aria-selected', String(modal.cat === id));
       b.append(el('span', '', catName(id)), el('small', '', optName(id, c.parts[id])));
       b.onclick = () => { modal.cat = id; applyXray(); renderOficina(); };
@@ -17518,7 +17595,7 @@ const NUVEM = (() => {
   function cpuDial(id, track, dist) { const k = id + track + dist; cpuDial.c = cpuDial.c || {}; if (cpuDial.c[k] == null) { const c = S.CPU[id]; cpuDial.c[k] = Math.floor((fineEt(c.car, c.parts, c.tune, track, dist) - 0.02) * 100) / 100; } return cpuDial.c[k]; }
   function cpuEt(id, track, dist) { const k = id + track + dist; cpuEt.c = cpuEt.c || {}; if (cpuEt.c[k] == null) { const c = S.CPU[id]; cpuEt.c[k] = estAt(c.car, c.parts, c.tune, track, dist); } return cpuEt.c[k]; }
   function evStart(id) {
-    const E = EVENTS.find((e) => e.id === id); if (!E) return;
+    const E = EVENTS.find((e) => e.id === id); if (!E || escadaBarra()) return;
     const c = cur(), mine = estAt(prof.current, c.parts, c.tune, E.track, E.dist);
     // os 7 adversários mais parecidos com o seu carro (uns mais rápidos, outros mais lentos)
     const field = Object.keys(S.CPU).map((k) => [k, cpuEt(k, E.track, E.dist)]).sort((a, b) => Math.abs(a[1] - mine) - Math.abs(b[1] - mine)).slice(0, 7).map(([k]) => k);
@@ -17681,6 +17758,7 @@ const NUVEM = (() => {
   // racha: K chama de qualquer lugar (parado, no carro); a largada é levada para a rodovia na hora
   function rachaZone() { return me.mode === 'roam' && !race && !racha && !foot && !me.free && Math.abs(me.v) < 1.5; }
   function openRacha() {
+    if (escadaBarra()) return;
     openModal('racha', true); head('Racha na <span>rodovia</span>');
     const b = el('div', 'mbody'); mbox.appendChild(b);
     b.appendChild(el('p', 'note', `Uma volta no circuito da rodovia (${(RACHA_LAP() / 1000).toFixed(1).replace('.', ',')} km): reta, curva grande, estrada de cima e curva de volta. Quem completar a volta primeiro leva o dinheiro da aposta e mais ${brl(RACHA_BONUS)} de prêmio. Saiu do asfalto para cortar caminho, a volta não conta. Clima agora: ${wxTxt()}.`));
@@ -17697,6 +17775,7 @@ const NUVEM = (() => {
       bt.onclick = () => { if (st.bet > prof.money) { toast('Dinheiro insuficiente'); return; } closeModal(); rachaStart(k, st.bet); }; bt.onpointerenter = () => MODELS.load(S.CPU[k].car); rv.appendChild(bt); }
   }
   function rachaStart(id, bet) {
+    if (escadaBarra()) return;
     const L = W.LOOP, H = W.HWY, c = S.CPU[id];
     me.x = L.startX - 3; me.z = H.lanes.leste[0]; me.h = Math.PI / 2; me.v = 0; me.vy = 0; me.yaw = 0; me.steer = 0; me.gear = 1; me.neutral = false;
     const { d, t } = S.derive(c.car, c.parts, c.tune, 'noprep', 1);
@@ -17815,7 +17894,7 @@ const NUVEM = (() => {
   let cityPolKmh = 0;
   function cityUpdate(dt) {
     try { if (POLICIA) cityPolUpdate(dt, !racha && !race && me.mode === 'roam' && inCity(me.x, me.z)); } catch (e) { console.warn('polícia cidade', e); if (cityPol) polGone(cityPol); cityPol = null; }
-    if (racha || race || foot || replay.on || me.mode !== 'roam' || !inCity(me.x, me.z)) { if (cityRun) cityBank(); return; }
+    if (racha || race || foot || replay.on || me.mode !== 'roam' || comEscada() || !inCity(me.x, me.z)) { if (cityRun) cityBank(); return; }   // com a escada o dinheiro da cidade não conta
     const kmh = Math.abs(me.v) * 3.6, t = now();
     if (!cityRun) { cityRun = { pend: 0, dist: 0, lowT: 0, slow: t, miss: new Map(), crash: me.crashT || 0, bonus: '', bonusT: 0 };
       toast('Santa Aurora: quanto mais rápido, mais dinheiro. Pare um pouco para guardar. Se bater, perde metade.', 5500); }
@@ -18230,4 +18309,4 @@ const NUVEM = (() => {
 
 
 </script>
-<script src="site.js?v=123"></script></body></html>
+<script src="site.js?v=124"></script></body></html>
