@@ -80,7 +80,7 @@ body.showroom.gfull #tl, body.showroom.gfull #tr, body.showroom.gfull #prompt, b
 .modal.gfull .gnav:hover { background: #ffb01f; color: #1a1206; }
 .modal.gfull .gnav.prev { left: 14px; } .modal.gfull .gnav.next { right: 14px; }
 .modal.gfull .gcount { display: block; position: fixed; left: 50%; transform: translateX(-50%); bottom: 186px; font-family: var(--f-display); font-size: 13px; letter-spacing: 0.14em; color: #e9d7b6; background: rgba(12,11,18,0.7); padding: 3px 12px; border-radius: 999px; }
-</style><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#0b0d12"><meta name="description" content="Reta 43: jogo de arrancada com carros brasileiros, no navegador. Prepare o carro na oficina e corra com os amigos."><script>window.R43_SITE="122"</script></head><body><title>Reta 43</title>
+</style><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#0b0d12"><meta name="description" content="Reta 43: jogo de arrancada com carros brasileiros, no navegador. Prepare o carro na oficina e corra com os amigos."><script>window.R43_SITE="123"</script></head><body><title>Reta 43</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -913,7 +913,7 @@ addEventListener('unhandledrejection', function (e) { window.__showErr('promise:
     <p>Arrancada com clássicos brasileiros. Saia do box, pare no retângulo verde ou azul, segure o 2-step e solte no verde. O dinheiro das passadas vira peça na oficina.</p>
     <button class="btn pri" id="enter">Entrar no autódromo</button>
     <div><button class="lnk" id="contaBt" type="button">Entrar na minha conta</button></div>
-    <div class="ver" id="verTag">Versão 122 · se aparecer número menor, aperte F5</div>
+    <div class="ver" id="verTag">Versão 123 · se aparecer número menor, aperte F5</div>
     <div class="load" id="loadMsg"><span id="loadTxt">Carregando os modelos 3D…</span><i><b id="loadBar"></b></i></div>
     <div class="err" id="startErr" hidden></div>
     <details class="cred"><summary>Créditos dos modelos 3D</summary><p id="credList"></p></details>
@@ -13256,6 +13256,7 @@ const NUVEM = (() => {
   let started = false, capturando = null;
   addEventListener('keydown', (e) => {
     if (capturando) { e.preventDefault(); e.stopImmediatePropagation(); const f = capturando; capturando = null; f(e.code); return; }
+    if (window.R43_PRESO) return;   // tela de atualização aberta
     if (typing(e)) { if (e.code === 'Escape') e.target.blur(); return; }
     if (!started) { if (e.code === 'Enter' || e.code === 'Space') { e.preventDefault(); $('#enter').click(); } return; }
     const c = canon(e.code);
@@ -18223,9 +18224,10 @@ const NUVEM = (() => {
   initNet(); initCloud();
   requestAnimationFrame(frame);
   // gancho para testes automatizados
+  window.R43_OCUPADO = () => !!(race || racha);   // o site só interrompe para atualizar fora da corrida
   window.__r43 = { openConta: () => openConta(), save: () => save(), conta: () => [conta, contaSt, cloud], carga, mini: { carThumb, partThumb, lookOf }, useCar: (k) => { const o = prof.current; prof.current = k; padSwap(o); save(); rederive(); rebuildMesh(); }, job: () => job, startJob: (i) => startJob(i), foot: () => foot, toggleFoot: () => toggleFoot(), polMake: (l) => polMake(l), city: () => cityRun, cpol: () => cityPol, cpolGo: () => { cityFast = 3; }, net: () => ({ mode: net.mode, why: net.why, connected: net.connected, myPeer: net.myPeer, meshes: net.meshes.size, peers: others().map((p) => ({ peer: p.peer, nm: nameOf(p), x: p.presence.x, z: p.presence.z, mode: p.presence.mode, off: Math.round(clockOff(p.peer)) })), remote: [...net.meshes.values()].map((o) => [+o.x.toFixed(1), +o.z.toFixed(1)]) }), me, scene, keys, renderer, camera, W, oficina: (t) => openOficina(t), step: (dt) => { roamStep(dt); groundStep(dt); }, rederive: () => rederive(), race: () => race, prof: () => prof, rebuild: () => rebuildMesh(), evStart: (id) => evStart(id), openEventos: () => openEventos(), openMetas: () => openMetas(), goQueue: () => goQueue(), partThumb: (cat, opt) => partThumb(cat, opt, prof.cars[prof.current]), put(x, z, h) { me.x = x; me.z = z; me.h = h || 0; me.v = 0; me.vy = 0; me.yaw = 0; }, foot: () => foot, dent: (...a) => dentMe(...a), racha: (id, bet) => rachaStart(id || Object.keys(S.CPU)[0], bet || 1000), rachaSt: () => racha, roamPol: () => roamPol, emp: () => ({ key: emp.key, from: emp.from, auth: emp.auth, own: emp.own ? emp.own.key : null, lent: emp.lent ? { peer: emp.lent.peer, auth: emp.lent.auth } : null, walkers: net.walkers.size, parked: net.parked.size, id: net.room && net.room.id }), openEcu: () => openEcu(), radios: () => [...rRadio.entries()].map(([k, r]) => [k, r.key, +r.g.gain.value.toFixed(3), r.h.P.mute]), som: () => ({ on: som.on, radio: !!som.radio, nome: som.nome }), somToggle: () => somToggle(), remotePil: () => [...net.meshes.values()].map((o) => !!(o.mesh.pilot && o.mesh.pilot())) };
 })();
 
 
 </script>
-<script src="site.js"></script></body></html>
+<script src="site.js?v=123"></script></body></html>
