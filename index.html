@@ -80,7 +80,7 @@ body.showroom.gfull #tl, body.showroom.gfull #tr, body.showroom.gfull #prompt, b
 .modal.gfull .gnav:hover { background: #ffb01f; color: #1a1206; }
 .modal.gfull .gnav.prev { left: 14px; } .modal.gfull .gnav.next { right: 14px; }
 .modal.gfull .gcount { display: block; position: fixed; left: 50%; transform: translateX(-50%); bottom: 186px; font-family: var(--f-display); font-size: 13px; letter-spacing: 0.14em; color: #e9d7b6; background: rgba(12,11,18,0.7); padding: 3px 12px; border-radius: 999px; }
-</style><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#0b0d12"><meta name="description" content="Reta 43: jogo de arrancada com carros brasileiros, no navegador. Prepare o carro na oficina e corra com os amigos."><script>window.R43_SITE="126"</script></head><body><title>Reta 43</title>
+</style><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#0b0d12"><meta name="description" content="Reta 43: jogo de arrancada com carros brasileiros, no navegador. Prepare o carro na oficina e corra com os amigos."><script>window.R43_SITE="127"</script></head><body><title>Reta 43</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -793,7 +793,7 @@ body:has(#ov:not([hidden])) #dock, body:has(#start:not([hidden])) #dock { displa
 .dkmenu { background: rgba(16, 18, 24, 0.95); }
 .dkmenu h5 { color: var(--amber); }
 .pgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-@media (max-height: 480px) { #ft, #ft.ft550, body.touch #ft, body.touch #ft.ft550 { width: 230px; padding: 6px 10px 5px; } #ft .ftname { font-size: 11px; margin-bottom: 2px; } #ft .ftfoot { height: 14px; margin-top: 3px; } #tl { transform: scale(0.8); transform-origin: left top; } body.touch #ft, body.touch #ft.ft550 { bottom: 76px; width: 200px; } #dock .dkmenu { top: -104px; max-height: 86vh; box-sizing: border-box; } body:has(#ov:not([hidden])) #ft { display: none; } }
+@media (max-height: 480px) { #ft, #ft.ft550, body.touch #ft, body.touch #ft.ft550 { width: 230px; padding: 6px 10px 5px; } #ft .ftname { font-size: 11px; margin-bottom: 2px; } #ft .ftfoot { height: 14px; margin-top: 3px; } #tl { transform: scale(0.8); transform-origin: left top; } body.touch #ft, body.touch #ft.ft550 { bottom: 76px; width: 200px; } #dock .dkmenu { top: 0; max-height: calc(100vh - 20px); box-sizing: border-box; } body:has(#ov:not([hidden])) #ft { display: none; } }
 .pgrid .btn { white-space: normal; width: 100%; min-height: 42px; font-size: 14px; line-height: 1.15; } .pgrid .pfull { grid-column: 1 / -1; min-height: 50px; font-size: 19px; }
 @media (min-width: 900px) { .pgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .pgrid .btn { font-size: 13px; padding: 6px 8px; min-height: 38px; } }
 .psec { margin: 14px 0 7px; color: var(--amber); }
@@ -839,6 +839,11 @@ body.temAr #arPan.open { display: block; }
 #vivo .vf { display: flex; justify-content: space-between; font-weight: 800; font-size: 14px; } #vivo .vp { color: #ffd21a; } #vivo .vc { color: #9fb3c8; font-variant-numeric: tabular-nums; } #vivo .vb { display: flex; gap: 8px; margin-top: 10px; } #vivo .vb .btn { flex: 1; padding: 8px 6px; font-size: 12.5px; }
 @media (max-height: 640px) { #vivo { width: 280px; padding: 9px 11px 10px; } #vivo p { margin: 5px 0 6px; font-size: 12px; line-height: 1.32; } #vivo .vt b { font-size: 14px; } #vivo .vb { margin-top: 7px; } #vivo .vb .btn { padding: 6px 4px; font-size: 11.5px; } }
 body.mapOn #vivo { right: 222px; }
+#dock { align-items: flex-end; } #dock > #dkCp { display: none; width: auto; height: 40px; padding: 0 13px; font: 700 13px/1 inherit; white-space: nowrap; background: linear-gradient(180deg, #ffc24a, #f39a16); color: #18140a; border-color: #ffd98a; } body.temCopia #dock > #dkCp { display: block; }
+.cpc { display: grid; grid-template-columns: minmax(120px, 210px) 1fr; gap: 14px; align-items: center; } .cpc img { width: 100%; border-radius: 10px; background: #10141d; } .cpc h3 { margin: 0 0 4px; font-size: 19px; } .cpc p { margin: 0; font-size: 13px; color: #b9c4d2; }
+.cpn { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; } .cpn div { background: rgba(255,255,255,.06); border-radius: 10px; padding: 9px 11px; } .cpn b { display: block; font-size: 17px; } .cpn span { font-size: 12px; color: #9fb3c8; }
+.cpl { list-style: none; margin: 0 0 8px; padding: 0; } .cpl li { display: flex; justify-content: space-between; gap: 14px; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,.08); font-size: 13px; } .cpl span { color: #9fb3c8; flex: none; } .cpl b { text-align: right; font-weight: 600; }
+.mbody > .lb { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; } .cpr { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 7px 10px; margin: 6px 0; background: rgba(255,255,255,.05); border-radius: 10px; font-size: 14px; }
 @media (max-height: 480px) { #dock { top: 8px; } #tr, #vivo { right: 62px; } body.mapOn #vivo { right: 212px; } #arPan { position: fixed; right: 66px; top: 6px; bottom: auto; width: 214px; padding: 7px 10px 8px; } #arPan header { margin-bottom: 4px; } #arPan .arc button { height: 34px; } #arPan .arc.g button { height: 42px; } #arPan .arp { margin-top: 6px; } #arPan .arp button { height: 30px; } #arPan small { margin-top: 5px; } }
 .lista .lb .btn { white-space: normal; text-align: center; }
 body:has(#ov:not([hidden])) #vivo { display: none; }
@@ -874,6 +879,7 @@ addEventListener('unhandledrejection', function (e) { window.__showErr('promise:
   <button id="dkTp" type="button" title="Teleporte: cidades e lugares"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5c-7.2 0-13 5.6-13 12.6C11 27 24 43 24 43s13-16 13-25.4C37 10.6 31.2 5 24 5z" fill="currentColor"/><circle cx="24" cy="17.5" r="5" fill="#10151c"/></svg></button>
   <button id="dkEng" type="button" title="Ligar / desligar o motor"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12.5a15 15 0 1 0 14 0" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/><path d="M24 6v17" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg></button>
   <button id="dkAr" type="button" title="Suspensão a ar"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l8 9H16zM24 44l8-9H16z" fill="currentColor"/><path d="M15 18h18M15 24h18M15 30h18" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></button>
+  <button id="dkCp" type="button" title="Comprar uma cópia do carro do amigo (Enter)">Comprar cópia</button>
   <div id="arPan"><header><b>Suspensão a ar</b><button type="button" data-a="x" aria-label="Fechar">×</button></header>
     <div class="arq"><div class="arc"><button type="button" data-a="f,1" aria-label="Levantar a frente">▲</button><div class="arb" id="arF"><i></i></div><button type="button" data-a="f,-1" aria-label="Abaixar a frente">▼</button><span>Frente</span></div>
       <div class="arc g"><button type="button" data-a="t,1" aria-label="Levantar tudo">▲</button><em>Tudo</em><button type="button" data-a="t,-1" aria-label="Abaixar tudo">▼</button><span>Quatro rodas</span></div>
@@ -945,7 +951,7 @@ addEventListener('unhandledrejection', function (e) { window.__showErr('promise:
     <p>Arrancada com clássicos brasileiros. Saia do box, pare no retângulo verde ou azul, segure o 2-step e solte no verde. O dinheiro das passadas vira peça na oficina.</p>
     <button class="btn pri" id="enter">Entrar no autódromo</button>
     <div><button class="lnk" id="contaBt" type="button">Entrar na minha conta</button></div>
-    <div class="ver" id="verTag">Versão 126 · se aparecer número menor, aperte F5</div>
+    <div class="ver" id="verTag">Versão 127 · se aparecer número menor, aperte F5</div>
     <div class="load" id="loadMsg"><span id="loadTxt">Carregando os modelos 3D…</span><i><b id="loadBar"></b></i></div>
     <div class="err" id="startErr" hidden></div>
     <details class="cred"><summary>Créditos dos modelos 3D</summary><p id="credList"></p></details>
@@ -14364,7 +14370,7 @@ const NUVEM = (() => {
       const c = cur(); if (!c || !c.emp || c.emp.peer !== from) return;
       c.emp.auth = !!e.ok; emp.auth = !!e.ok;
       toast(e.ok ? `${nm} autorizou: pode mexer na pressão e no acerto (${tk('oficina')} ou Shift + ${tk('painel')}).` : `${nm} não autorizou mexer no carro dele.`, 4000);
-    }
+    } else if (e.t.startsWith('cp')) copiaEvento(e, from, nm);
   }
   // amigo saiu da sala: se estava com meu carro, ele volta; se eu estava com o dele, fica comigo até eu descer
   function empPeerLeft(p) {
@@ -15583,7 +15589,7 @@ const NUVEM = (() => {
         for (const k of Object.keys(prof.cars)) { const c = prof.cars[k], id = k.indexOf('~') > 0 ? k.slice(0, k.indexOf('~')) : k, b = el('button');
           const vg = ex.indexOf(k), atual = !foot && k === prof.current;
           b.appendChild(carImg(id, c.color, Object.assign(lookOf(c.parts), { fin: c.fin, rcor: c.rcor, rfin: c.rfin, vis: visOf(c) })));
-          const t = el('span'); t.appendChild(document.createTextNode(carLabel(k))); t.appendChild(el('small', null, atual ? 'você está nele' : vg >= 0 ? `guardado na vaga ${String(vg + 1).padStart(2, '0')}` : 'chamar para cá')); b.appendChild(t);
+          const t = el('span'); t.appendChild(document.createTextNode(carLabel(k))); t.appendChild(el('small', null, atual ? 'você está nele' : vg >= 0 ? `guardado na vaga ${String(vg + 1).padStart(2, '0')}` : c.feito ? 'cópia do carro de ' + c.feito : 'chamar para cá')); b.appendChild(t);
           b.disabled = atual; b.onclick = (e) => { e.stopPropagation(); close(); chamarCarro(k); }; mn.appendChild(b); }
       }
       mn.classList.add('open');
@@ -15609,7 +15615,7 @@ const NUVEM = (() => {
     b.appendChild(el('p', 'note', 'Escolha um carro seu: ele aparece do seu lado, pronto para andar. O que estiver guardado na vaga continua lá.'));
     const ex = padExpo(), list = el('div'); list.style.display = 'grid'; list.style.gap = '6px'; list.style.maxHeight = '56vh'; list.style.overflowY = 'auto';
     for (const k of Object.keys(prof.cars)) { const row = el('div'); row.style.display = 'flex'; row.style.alignItems = 'center'; row.style.gap = '10px'; row.style.padding = '6px 8px'; row.style.background = 'rgba(255,255,255,.05)'; row.style.borderRadius = '8px';
-      const vg = ex.indexOf(k), st = !foot && k === prof.current ? 'você está nele' : vg >= 0 ? `guardado na vaga ${String(vg + 1).padStart(2, '0')}` : k === prof.current ? 'estacionado aqui' : 'na garagem';
+      const c0 = prof.cars[k], vg = ex.indexOf(k), st = !foot && k === prof.current ? 'você está nele' : vg >= 0 ? `guardado na vaga ${String(vg + 1).padStart(2, '0')}` : k === prof.current ? 'estacionado aqui' : c0.feito ? 'na garagem · cópia do carro de ' + c0.feito : 'na garagem';
       const nm = el('div'); nm.style.flex = '1'; nm.appendChild(el('b', null, carLabel(k))); nm.appendChild(el('div', 'note', st)); row.appendChild(nm);
       const bt = el('button', 'btn pri', 'Chamar'); bt.disabled = !foot && k === prof.current; bt.onclick = () => chamarCarro(k); row.appendChild(bt); list.appendChild(row); }
     b.appendChild(list);
@@ -15721,6 +15727,7 @@ const NUVEM = (() => {
     if (net.mode === 'mq') st.textContent = net.connected ? `Você está online na sala "${net.room.sala}". ${n ? 'Na pista agora: ' + others().map(nameOf).join(', ') + '.' : 'Ninguém mais nessa sala por enquanto.'}` : 'Conectando ao servidor do multijogador. Precisa de internet.';
     else if (net.mode === 'sala') st.textContent = net.connected ? (n ? 'Na pista agora: ' + others().map(nameOf).join(', ') + '.' : 'Ninguém mais com o jogo aberto agora.') : 'Conectando à sala do Claude…';
     else st.textContent = 'O multijogador não ligou nesta janela.';
+    if (evOk()) for (const p of others()) { const c = copiaCarroDe(p.presence); if (!c || p.presence.empDe) continue; const d = el('div', 'cpr'); d.append(el('span', '', `${nameOf(p)} · ${c.nome}`)); const q = el('button', 'btn', 'Comprar cópia'); q.onclick = () => { closeModal(); copiaPede(p.peer); }; d.appendChild(q); b.appendChild(d); }
     if (net.mode === 'mq' || !window.claude) {
       b.appendChild(el('p', 'note', 'Todo mundo que abrir o arquivo Reta43.html e entrar na mesma sala se vê na pista, cada um no seu PC. Para correr junto, parem nas duas faixas da mesma reta (verde e azul).'));
       const row = (lab, val, max) => { const d = el('label', 'fld'); d.style.cssText = 'display:flex;flex-direction:column;gap:4px;margin:10px 0;font-size:14px'; d.append(el('span', '', lab)); const i = document.createElement('input'); i.value = val; i.maxLength = max; i.style.cssText = 'font-size:16px;padding:8px 10px;border-radius:8px;border:1px solid #3a404f;background:#141a3d;color:#fff'; d.appendChild(i); b.appendChild(d); i.addEventListener('keydown', (e) => e.stopPropagation()); return i; };
@@ -18139,7 +18146,7 @@ const NUVEM = (() => {
     try { arTick(dt); } catch (e) { if (!AR.err) { AR.err = 1; console.warn('ar', e && e.message); } } sujaTick(dt); lavaTick(dt); carretaTick(dt); fanSolto();
     if (job && job.ev) { const d = Math.hypot(me.x - job.lx, me.z - job.lz); if (d > 60) { const E = job.ev; if (E.tipo === 'relogio') { endJob(); evJobPerde('Teleporte não vale no contra o relógio. Fica para o próximo evento.'); return; } } job.lx = me.x; job.lz = me.z; }
     const A = ev43.ativo; if (A && A.t0 && !race && me.mode === 'roam' && (now() - A.t0 > 240 || (!me.q && now() - A.t0 > 45 && Math.hypot(me.x - LAY.lane.green, me.z - 64) > 220))) { ev43.ativo = null; toast(`${A.nome}: você saiu da fila e o evento foi cancelado`, 3500); }
-    if ((ev43.tk = (ev43.tk || 0) + dt) < 0.25) return; ev43.tk = 0;
+    if ((ev43.tk = (ev43.tk || 0) + dt) < 0.25) return; ev43.tk = 0; copiaTick();
     // resultado dos amigos no mesmo evento
     if (ev43.res) for (const p of others()) { const r = p.presence.vv; if (Array.isArray(r) && r[0] === ev43.res.s && isFinite(+r[1]) && !ev43.amig.has(p.peer)) { ev43.amig.add(p.peer); const un = ev43.res.u, v = +r[1]; toast(`${esc(nameOf(p))} fez ${un === 'pt' ? v + ' pontos' : fmt(v, 3) + ' s'} no mesmo evento. Você: ${un === 'pt' ? ev43.res.v + ' pontos' : fmt(ev43.res.v, 3) + ' s'}`, 6000); } }
     const E0 = ev43.at, livre = vivoLivre();
@@ -18160,7 +18167,7 @@ const NUVEM = (() => {
     if (result === 'win') evPaga(E, E.premio, 'você ganhou!'); else { save(); toast(`${E.nome}: não foi dessa vez. Daqui a pouco aparece outro.`, 4500); }
   }
   function vivoRacha(rc, win) { const E = rc.vivo; if (!E) return; ev43.ativo = null; prof.vivo = prof.vivo || { n: 0, g: 0 }; prof.vivo.n++; if (win) evPaga(E, E.premio, 'você ganhou o racha!'); }
-  function vivoEnter() { if (lavaAqui && !lava && Math.abs(me.v) < 3 && sujDe(cur()) >= 0.04) { lavaStart(); return; } if (ev43.at) evAceita(); }
+  function vivoEnter() { if (lavaAqui && !lava && Math.abs(me.v) < 3 && sujDe(cur()) >= 0.04) { lavaStart(); return; } if (ev43.at) { evAceita(); return; } if (copia.perto) copiaPede(copia.perto.peer); }
   { const pe = $('#prompt'); if (pe) pe.addEventListener('click', () => { if (lavaAqui && !lava) lavaStart(); }); }
 
   // ---------- A Lista dos 10 (a antiga escada): 17 pilotos e você; os 10 mais rápidos são a Lista ----------
@@ -18255,6 +18262,74 @@ const NUVEM = (() => {
   async function renderSemana(b) { const w = semanaN(), Q = desafDe(w), m = cloudMsg(); semCartao(b); if (m) b.appendChild(el('p', 'note', m)); const L = docsTodos().filter((x) => x.d.sem && x.d.sem.w === w && isFinite(+x.d.sem.et) && P.CARS.find((c) => c.id === x.d.sem.car)).sort((a, c) => a.d.sem.et - c.d.sem.et), nm = await nomesDe(L.map((x) => x.id)); if (modal.kind !== 'rank' || rk.view !== 'semana' || !b.isConnected) return;
     if (!L.length) { b.appendChild(el('p', 'note', 'Ninguém marcou tempo nesta semana. O primeiro lugar está livre.')); return; }
     tabela(b, [['#', 0], ['Piloto', 0], ['Carro', 0], ['cv', 1], ['Reação', 1], ['Tempo', 1], ['Medalha', 1]], L.slice(0, 50).map((x, i) => { const s = x.d.sem, k = Q.alvo.findIndex((t) => s.et <= t); return [x.eu, [i + 1, nm(x.id), P.carById(s.car).nome, Math.round(+s.cv) || '—', fmt(+s.rt || 0), fmt(+s.et), k >= 0 ? MED[k] : '—']]; })); }
+  // ---------- v127: comprar uma cópia do carro do amigo. O dono escolhe o preço (ou dá de graça), recebe o dinheiro e continua com o carro ----------
+  // recados: cp? (quero comprar) · cp (o carro, em pedaços, com o preço) · cpn (não) · cpv (comprei)
+  const copia = { perto: null, pede: null, of: null, vendas: new Map(), nao: new Map(), aviso: new Set() };
+  const copiaValor = (id, parts) => clamp(Math.round(((S.CAR_PRICE[id] || 20000) + S.partsValue(id, parts)) * 0.25 / 500) * 500, 2000, 150000);
+  function copiaMonta(c) {   // só o que faz o carro ser o que é: peças, acerto, pintura e rodas. Sujeira, amassado e desgaste ficam com o dono
+    const o = {}; for (const k of ['parts', 'tune', 'color', 'fin', 'rcor', 'rfin', 'vis']) if (c[k] != null) o[k] = JSON.parse(JSON.stringify(c[k])); return o; }
+  function copiaLimpa(id, q) {   // o que chega pela internet só entra se for peça e número que o jogo conhece
+    if (!P.CARS.find((c) => c.id === id) || !q || typeof q !== 'object' || !q.parts || typeof q.parts !== 'object') return null;
+    const st = S.stockParts(id), parts = {}, L = safeLook(q.parts);
+    for (const k of Object.keys(st)) { const cat = S.CAT[k], v = q.parts[k]; parts[k] = cat ? (cat.opts.find((o) => o.id === v) ? v : st[k]) : L[k] != null ? L[k] : st[k]; }
+    for (const cat of S.CATS) if (parts[cat.id] === undefined && cat.opts.find((o) => o.id === q.parts[cat.id])) parts[cat.id] = q.parts[cat.id];   // categorias que não vêm de fábrica (som, por exemplo)
+    for (const k of ['ades', 'chuteCor', 'neon']) if (parts[k] == null && L[k] != null && q.parts[k] != null) parts[k] = L[k];
+    const val = (v, n) => (typeof v === 'number' ? (isFinite(v) && Math.abs(v) < 1e6 ? v : undefined) : typeof v === 'boolean' || v === null ? v : typeof v === 'string' ? (/^[\w .+-]{0,24}$/.test(v) ? v : undefined) : Array.isArray(v) && n < 2 && v.length <= 80 ? v.map((x) => { const y = val(x, n + 1); return y === undefined ? null : y; }) : undefined);
+    const obj = (o, mx) => { const r = {}; let i = 0; if (o && typeof o === 'object' && !Array.isArray(o)) for (const k of Object.keys(o)) { if (++i > mx) break; if (!/^[a-z]\w{0,20}$/i.test(k)) continue; const v = val(o[k], 0); if (v !== undefined) r[k] = v; } return r; };
+    const c = { parts, owned: {}, tune: obj(q.tune, 90), vis: obj(q.vis, 40), color: q.color, fin: q.fin, rcor: q.rcor, rfin: q.rfin, v115: 1 };
+    const p = validProfile({ cars: { [id]: c }, money: 0, current: id }); if (!p) return null; const r = p.cars[id];
+    r.livre = S.CATS.filter((k) => S.reqFor(k.id, r.parts[k.id], id, r.parts)).map((k) => k.id + ':' + r.parts[k.id]);
+    try { const { d, t } = S.derive(id, r.parts, r.tune, 'prep', 1); const x = P.peakPower(d, t.boost); if (!isFinite(x.kw) || !isFinite(d.mass)) throw 0; } catch (e) { r.tune = {}; } return r;
+  }
+  const copiaCarroDe = (pr) => P.CARS.find((c) => c.id === P.baseId(String(pr.car || '')));
+  function copiaPede(peer) {
+    const p = peerById(peer); if (!p) { toast('Esse amigo saiu da sala', 2000); return; } if (!evOk()) { toast('Sem conexão com a sala (P)', 2500); return; }
+    if (race || racha || me.mode === 'race') { toast('Termine a corrida antes', 1800); return; }
+    if (copia.pede && Date.now() - copia.pede.t < 4000) return; const nm = nameOf(p), car = copiaCarroDe(p.presence); copia.pede = { peer, nm, t: Date.now(), d: null, part: [] }; copia.of = null; const q = copia.pede;
+    evSend(peer, { t: 'cp?' }); toast(`Pedido enviado: ${nm} vai escolher o preço da cópia do ${car ? car.nome : 'carro'} dele.`, 4000);
+    setTimeout(() => { if (copia.pede === q) { copia.pede = null; toast(`${nm} não respondeu. Tente de novo daqui a pouco.`, 3000); } }, 40000);
+  }
+  function copiaEvento(e, from, nm) {
+    if (e.t === 'cp?') {
+      const nega = (why) => evSend(from, { t: 'cpn', why }), b = $('#pedido'); if (race || racha || me.mode === 'race' || !prof || !started) { nega('corrida'); return; }
+      if (Date.now() - (copia.nao.get(from) || 0) < 20000) { nega('nao'); return; } if (b && b.style.display !== 'none' && b.innerHTML) { nega('ocupado'); return; }
+      const key = emp.key ? emp.own && emp.own.key : prof.current, c = prof.cars[key]; if (!c) { nega('nao'); return; } const id = P.baseId(key), v = copiaValor(id, c.parts);
+      const vende = (pr) => { const d = Math.random().toString(36).slice(2, 10), s = JSON.stringify(Object.assign({ id }, copiaMonta(c))), n = Math.ceil(s.length / 3000); if (n > 8) { nega('nao'); toast('Não deu para mandar esse carro.', 2500); return; }
+        copia.vendas.set(d, { peer: from, nm, pr, nome: P.carById(id).nome, t: Date.now() }); for (let i = 0; i < n; i++) setTimeout(() => evSend(from, { t: 'cp', d, i, n, pr, s: s.slice(i * 3000, i * 3000 + 3000) }), i * 60); toast(`Proposta enviada para ${nm}: ${pr ? brl(pr) : 'de graça'}.`, 3000); };
+      showPedido(`<b>${escapeHtml(nm)}</b> quer comprar uma cópia do seu <b>${escapeHtml(P.carById(id).nome)}</b>, com as peças, o acerto e a pintura. Você recebe o dinheiro e continua com o carro.`, [[`Vender por ${brl(v)}`, () => vende(v)], [`Fazer por ${brl(Math.round(v / 2))}`, () => vende(Math.round(v / 2))], ['Dar de graça', () => vende(0)], ['Não vender', () => { copia.nao.set(from, Date.now()); nega('nao'); }]], 30000);
+      const el2 = $('#pedido'); if (el2 && el2.lastChild) el2.lastChild.style.flexWrap = 'wrap'; evSino(); return;
+    }
+    if (e.t === 'cpn') { if (!copia.pede || copia.pede.peer !== from) return; copia.pede = null; toast(e.why === 'corrida' ? `${nm} está correndo agora. Tente quando ele terminar.` : e.why === 'ocupado' ? `${nm} está respondendo outro pedido. Tente de novo daqui a pouco.` : `${nm} não quis vender.`, 3500); return; }
+    if (e.t === 'cp') {
+      const q = copia.pede, n = e.n | 0, i = e.i | 0, pr = Math.round(+e.pr); if (!q || q.peer !== from || typeof e.s !== 'string' || typeof e.d !== 'string' || !(n >= 1 && n <= 8) || !(i >= 0 && i < n) || !(pr >= 0 && pr <= 150000)) return;
+      if (q.d !== e.d) { q.d = e.d; q.part = []; } q.part[i] = e.s; for (let k = 0; k < n; k++) if (typeof q.part[k] !== 'string') return;
+      copia.pede = null; let car = null, id = ''; try { const o = JSON.parse(q.part.join('')); id = P.baseId(String(o.id)); car = copiaLimpa(id, o); } catch (er) { car = null; } if (!car) { toast('O carro chegou com defeito. Peça de novo.', 3000); return; }
+      copia.of = { peer: from, nm, d: e.d, pr, id, car, t: Date.now() }; return;   // a tela abre no copiaTick, quando der
+    }
+    if (e.t === 'cpv') { const v = copia.vendas.get(e.d); if (!v || v.peer !== from) return; copia.vendas.delete(e.d); prof.money += v.pr; save(); renderHudTop(); ding(); goalHit('vendeu'); toast(v.pr ? `${nm} comprou a cópia do seu ${v.nome}: +${brl(v.pr)}` : `${nm} pegou a cópia do seu ${v.nome} que você deu.`, 6000); }
+  }
+  function openCopia() {
+    const O = copia.of; if (!O) return; openModal('copia', true); head(`Carro de <span>${escapeHtml(O.nm)}</span>`); const b = el('div', 'mbody'); mbox.appendChild(b); const car = P.carById(O.id), c = O.car, e = estimate(O.id, c.parts, c.tune, 0.003), w = el('div', 'cpc'); b.appendChild(w);
+    w.appendChild(carImg(O.id, c.color, Object.assign(lookOf(c.parts), { fin: c.fin, rcor: c.rcor, rfin: c.rfin, vis: visOf(c) }))); const x = el('div'); w.appendChild(x); x.append(el('h3', '', car.nome), el('p', '', P.ENGINES[c.parts.motor].nome + ' · tração ' + { FWD: 'dianteira', RWD: 'traseira', AWD: '4x4' }[S.driveOf(car, c.parts)]));
+    const nums = el('div', 'cpn'); for (const [v, t] of [[Math.round(e.cv).toLocaleString('pt-BR') + ' cv', 'potência'], [Math.round(e.d.mass) + ' kg', 'peso'], [e.et ? fmt(e.et, 2) + ' s' : '—', prof.settings.dist + ' m']]) { const q = el('div'); q.append(el('b', '', v), el('span', '', t)); nums.appendChild(q); } b.appendChild(nums);
+    const falta = O.pr - prof.money, g = el('div', 'lb'), b1 = el('button', 'btn pri', O.pr ? `Comprar por ${brl(O.pr)}` : 'Pegar de graça'), b2 = el('button', 'btn', 'Não quero'); b1.disabled = falta > 0; b1.onclick = () => { b1.disabled = true; copiaCompra(); }; b2.onclick = () => { copia.of = null; closeModal(); }; g.append(b1, b2);
+    g.style.marginBottom = '10px'; b.appendChild(g); b.appendChild(el('p', 'note', falta > 0 ? `Faltam ${brl(falta)} para comprar. Você tem ${brl(prof.money)}.` : `A cópia vem pronta, com as peças, o acerto e a pintura. ${O.nm} continua com o carro dele.`));
+    const st = S.stockParts(O.id), L = S.CATS.filter((k) => c.parts[k.id] !== st[k.id] && k.id !== 'motor').map((k) => [k.nome, S.opt(k.id, c.parts[k.id])]).filter((q) => q[1]).sort((a, d) => (d[1].preco || 0) - (a[1].preco || 0));
+    if (L.length) { const u = el('ul', 'cpl'); for (const [n, o] of L.slice(0, 6)) { const li = el('li'); li.append(el('span', '', n), el('b', '', o.nome)); u.appendChild(li); } b.appendChild(u); if (L.length > 6) b.appendChild(el('p', 'note', `E mais ${L.length - 6} ${L.length === 7 ? 'peça' : 'peças'}.`)); } else b.appendChild(el('p', 'note', 'Está original, sem peça trocada.'));
+  }
+  function copiaCompra() {
+    const O = copia.of; if (!O || prof.money < O.pr) return; if (O.pr && (!peerById(O.peer) || !evOk())) { toast(`${O.nm} saiu da sala. A compra não foi feita.`, 3000); copia.of = null; closeModal(); return; }
+    copia.of = null; const k = newKey(O.id); prof.money -= O.pr; O.car.feito = cleanNick(O.nm); prof.cars[k] = O.car; save(); renderHudTop(); evSend(O.peer, { t: 'cpv', d: O.d }); closeModal(); goalHit('copia');
+    if (!emp.key && me.mode === 'roam' && !job && !me.q) chamarCarro(k); toast(`${carLabel(k)} é seu! ${prof.current === k ? '' : 'Ele está em Meus carros.'}`, 5000);
+  }
+  function copiaTick() {   // 4 vezes por segundo: tem carro de amigo parado aqui do lado?
+    if (copia.of && Date.now() - copia.of.t > 180000) copia.of = null;
+    const livre = prof && started && me.mode === 'roam' && !race && !racha && !me.q && !modal.open && !replay.on && !foto.on && !lava && document.body.classList.contains('pre') === false;
+    if (copia.of && livre && !copia.of.viu) { copia.of.viu = 1; openCopia(); return; }
+    let best = null; if (livre && evOk() && (foot || Math.abs(me.v) < 1.2)) { const x = foot ? foot.x : me.x, z = foot ? foot.z : me.z; for (const p of others()) { const o = net.meshes.get(p.peer), pr = p.presence; if (!o || pr.mode !== 'roam' || pr.emp || pr.empDe || Math.abs(+pr.sp || 0) > 1.2 || !copiaCarroDe(pr)) continue; const d = Math.hypot(o.x - x, o.z - z); if (d < 7.5 && (!best || d < best.d)) best = { d, peer: p.peer, nm: nameOf(p) }; } }
+    copia.perto = best; document.body.classList.toggle('temCopia', !!best); if (best && !copia.aviso.has(best.peer)) { copia.aviso.add(best.peer); toast(`Gostou do carro de ${best.nm}? Aperte Enter ou toque em "Comprar cópia".`, 4500); }
+  }
+  { const bt = $('#dkCp'); if (bt) bt.onclick = (e) => { e.preventDefault(); e.stopPropagation(); bt.blur(); if (copia.perto) copiaPede(copia.perto.peer); }; }
 
   // ---------- metas ----------
   const GOALS = [
@@ -18278,7 +18353,7 @@ const NUVEM = (() => {
     { id: 'trabalho', nome: 'Faça 10 trabalhos em Santa Aurora', pr: 5000 },
     { id: 'aposta', nome: 'Ganhe uma aposta contra um amigo no multijogador', pr: 8000 },
     { id: 'vivo', nome: 'Ganhe um evento ao vivo', pr: 5000 }, { id: 'vivo10', nome: 'Ganhe 10 eventos ao vivo', pr: 25000 }, { id: 'lista', nome: 'Entre na Lista dos 10', pr: 20000 }, { id: 'numero1', nome: 'Seja o número 1 da Lista', pr: 60000 },
-    { id: 'semana', nome: 'Ganhe uma medalha no desafio da semana', pr: 8000 }, { id: 'ouro', nome: 'Ganhe a medalha de ouro no desafio da semana', pr: 25000 }, { id: 'fantasma', nome: 'Vença o fantasma de outro piloto', pr: 10000 }, { id: 'lavado', nome: 'Lave o carro no lava-jato', pr: 2000 }, { id: 'encontro', nome: 'Tire nota 10 no encontro de som e rebaixados', pr: 15000 },
+    { id: 'semana', nome: 'Ganhe uma medalha no desafio da semana', pr: 8000 }, { id: 'ouro', nome: 'Ganhe a medalha de ouro no desafio da semana', pr: 25000 }, { id: 'fantasma', nome: 'Vença o fantasma de outro piloto', pr: 10000 }, { id: 'copia', nome: 'Compre uma cópia do carro de um amigo', pr: 5000 }, { id: 'vendeu', nome: 'Venda uma cópia do seu carro para um amigo', pr: 5000 }, { id: 'lavado', nome: 'Lave o carro no lava-jato', pr: 2000 }, { id: 'encontro', nome: 'Tire nota 10 no encontro de som e rebaixados', pr: 15000 },
   ];
   function goalHit(id) {
     prof.goals = prof.goals || {}; if (prof.goals[id]) return;
@@ -18876,10 +18951,10 @@ const NUVEM = (() => {
   requestAnimationFrame(frame);
   // gancho para testes automatizados
   window.R43_OCUPADO = () => !!(race || racha);   // o site só interrompe para atualizar fora da corrida
-  window.__r43vv = { ev43, DESAF, desafDe, semanaN, evMonta, evAceita, AR, arDe, get lava() { return lava; }, lavaStart, get carreta() { return minhaCarreta; }, fanGrava, fanPos, get fanSel() { return fanSel; }, set fanSel(v) { fanSel = v; }, fanLista, geralConta, listaPos, semMinha, fichaCarro, get job() { return job; }, som };
+  window.__r43vv = { copia, copiaPede, copiaLimpa,  ev43, DESAF, desafDe, semanaN, evMonta, evAceita, AR, arDe, get lava() { return lava; }, lavaStart, get carreta() { return minhaCarreta; }, fanGrava, fanPos, get fanSel() { return fanSel; }, set fanSel(v) { fanSel = v; }, fanLista, geralConta, listaPos, semMinha, fichaCarro, get job() { return job; }, som };
   window.__r43 = { openConta: () => openConta(), save: () => save(), conta: () => [conta, contaSt, cloud], carga, mini: { carThumb, partThumb, lookOf }, useCar: (k) => { const o = prof.current; prof.current = k; padSwap(o); save(); rederive(); rebuildMesh(); }, job: () => job, startJob: (i) => startJob(i), foot: () => foot, toggleFoot: () => toggleFoot(), polMake: (l) => polMake(l), city: () => cityRun, cpol: () => cityPol, cpolGo: () => { cityFast = 3; }, net: () => ({ mode: net.mode, why: net.why, connected: net.connected, myPeer: net.myPeer, meshes: net.meshes.size, peers: others().map((p) => ({ peer: p.peer, nm: nameOf(p), x: p.presence.x, z: p.presence.z, mode: p.presence.mode, off: Math.round(clockOff(p.peer)) })), remote: [...net.meshes.values()].map((o) => [+o.x.toFixed(1), +o.z.toFixed(1)]) }), me, scene, keys, renderer, camera, W, oficina: (t) => openOficina(t), step: (dt) => { roamStep(dt); groundStep(dt); }, rederive: () => rederive(), race: () => race, prof: () => prof, rebuild: () => rebuildMesh(), evStart: (id) => evStart(id), openEventos: () => openEventos(), openMetas: () => openMetas(), goQueue: () => goQueue(), partThumb: (cat, opt) => partThumb(cat, opt, prof.cars[prof.current]), put(x, z, h) { me.x = x; me.z = z; me.h = h || 0; me.v = 0; me.vy = 0; me.yaw = 0; }, foot: () => foot, dent: (...a) => dentMe(...a), racha: (id, bet) => rachaStart(id || Object.keys(S.CPU)[0], bet || 1000), rachaSt: () => racha, roamPol: () => roamPol, emp: () => ({ key: emp.key, from: emp.from, auth: emp.auth, own: emp.own ? emp.own.key : null, lent: emp.lent ? { peer: emp.lent.peer, auth: emp.lent.auth } : null, walkers: net.walkers.size, parked: net.parked.size, id: net.room && net.room.id }), openEcu: () => openEcu(), radios: () => [...rRadio.entries()].map(([k, r]) => [k, r.key, +r.g.gain.value.toFixed(3), r.h.P.mute]), som: () => ({ on: som.on, radio: !!som.radio, nome: som.nome }), somToggle: () => somToggle(), remotePil: () => [...net.meshes.values()].map((o) => !!(o.mesh.pilot && o.mesh.pilot())) };
 })();
 
 
 </script>
-<script src="site.js?v=126"></script></body></html>
+<script src="site.js?v=127"></script></body></html>
